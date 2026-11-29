@@ -18,24 +18,29 @@
         {
           "id": 1,
           "text": "More cities around the world are now growing fresh vegetables inside tall buildings.",
-          "ja": "世界中のより多くの都市が、今や高い建物の中で新鮮な野菜を育てています。"
+          "ja": "世界中のより多くの都市が、今や高い建物の中で新鮮な野菜を育てています。",
+          "audio": "data/audio/2026-11-29/en-1.mp3"
         },
         {
           "id": 2,
           "text": "These indoor farms use bright LED lights and clean recycled water instead of soil.",
-          "ja": "これらの屋内農園は、土の代わりに明るいLEDライトときれいな循環水を使います。"
+          "ja": "これらの屋内農園は、土の代わりに明るいLEDライトときれいな循環水を使います。",
+          "audio": "data/audio/2026-11-29/en-2.mp3"
         },
         {
           "id": 3,
           "text": "Because food grows near local shops, delivery trucks do not need to drive far.",
-          "ja": "食べ物が地元のお店の近くで育つため、配送トラックは遠くまで走る必要がありません。"
+          "ja": "食べ物が地元のお店の近くで育つため、配送トラックは遠くまで走る必要がありません。",
+          "audio": "data/audio/2026-11-29/en-3.mp3"
         },
         {
           "id": 4,
           "text": "City residents can enjoy fresh, healthy food every day while helping protect our planet.",
-          "ja": "都市の住民は、地球を守りながら毎日新鮮で健康的な食べ物を味わうことができます。"
+          "ja": "都市の住民は、地球を守りながら毎日新鮮で健康的な食べ物を味わうことができます。",
+          "audio": "data/audio/2026-11-29/en-4.mp3"
         }
-      ]
+      ],
+      "audioVoice": "Jenny (en-US)"
     },
     "fr": {
       "id": "fr-20261129-night-trains",
@@ -53,24 +58,29 @@
         {
           "id": 1,
           "text": "Les trains de nuit font leur grand retour en Europe alors que les voyageurs cherchent des alternatives écologiques à l'avion.",
-          "ja": "旅行者が飛行機に代わる環境に優しい移動手段を求める中、ヨーロッパで夜行列車が大きく復活しています。"
+          "ja": "旅行者が飛行機に代わる環境に優しい移動手段を求める中、ヨーロッパで夜行列車が大きく復活しています。",
+          "audio": "data/audio/2026-11-29/fr-1.mp3"
         },
         {
           "id": 2,
           "text": "Plusieurs compagnies ont ouvert de nouvelles lignes directes reliant Paris à des capitales comme Vienne, Berlin et Milan.",
-          "ja": "複数の鉄道会社が、パリとウィーン、ベルリン、ミラノなどの主要都市を結ぶ新たな直通路線を開設しました。"
+          "ja": "複数の鉄道会社が、パリとウィーン、ベルリン、ミラノなどの主要都市を結ぶ新たな直通路線を開設しました。",
+          "audio": "data/audio/2026-11-29/fr-2.mp3"
         },
         {
           "id": 3,
           "text": "En voyageant dans des cabines modernisées pendant la nuit, les passagers économisent une nuit d'hôtel tout en réduisant leurs émissions.",
-          "ja": "近代化された寝台個室で夜間に移動することで、乗客は排出量を抑えつつホテル1泊分の費用を節約できます。"
+          "ja": "近代化された寝台個室で夜間に移動することで、乗客は排出量を抑えつつホテル1泊分の費用を節約できます。",
+          "audio": "data/audio/2026-11-29/fr-3.mp3"
         },
         {
           "id": 4,
           "text": "Malgré le coût élevé des nouveaux wagons, la forte demande confirme l'intérêt croissant des Européens pour le voyage durable.",
-          "ja": "新車両の高いコストにもかかわらず、強い需要は持続可能な旅に対するヨーロッパの人々の関心の高まりを裏付けています。"
+          "ja": "新車両の高いコストにもかかわらず、強い需要は持続可能な旅に対するヨーロッパの人々の関心の高まりを裏付けています。",
+          "audio": "data/audio/2026-11-29/fr-4.mp3"
         }
-      ]
+      ],
+      "audioVoice": "Denise (fr-FR)"
     },
     "es": {
       "id": "es-20261129-bike-lanes",
@@ -88,24 +98,29 @@
         {
           "id": 1,
           "text": "La ciudad abre hoy nuevos carriles bici y parques verdes cerca del centro.",
-          "ja": "市は今日、中心部の近くに新しい自転車道と緑の公園をオープンします。"
+          "ja": "市は今日、中心部の近くに新しい自転車道と緑の公園をオープンします。",
+          "audio": "data/audio/2026-11-29/es-1.mp3"
         },
         {
           "id": 2,
           "text": "Muchas familias y estudiantes usan sus bicicletas cada mañana para ir al trabajo o a la escuela.",
-          "ja": "多くの家族や学生が、毎朝仕事や学校へ行くために自転車を使います。"
+          "ja": "多くの家族や学生が、毎朝仕事や学校へ行くために自転車を使います。",
+          "audio": "data/audio/2026-11-29/es-2.mp3"
         },
         {
           "id": 3,
           "text": "Los caminos son muy anchos, seguros y tienen muchos árboles, flores y bancos para descansar.",
-          "ja": "道はとても広くて安全で、休むための木々や花、ベンチがたくさんあります。"
+          "ja": "道はとても広くて安全で、休むための木々や花、ベンチがたくさんあります。",
+          "audio": "data/audio/2026-11-29/es-3.mp3"
         },
         {
           "id": 4,
           "text": "Los vecinos están muy contentos porque ahora hay menos coches y menos ruido en las calles.",
-          "ja": "今は通りの車や騒音が少なくなったので、近所の人たちはとても喜んでいます。"
+          "ja": "今は通りの車や騒音が少なくなったので、近所の人たちはとても喜んでいます。",
+          "audio": "data/audio/2026-11-29/es-4.mp3"
         }
-      ]
+      ],
+      "audioVoice": "Elvira (es-ES)"
     }
   }
 }

@@ -8,6 +8,8 @@
 *.swp
 *.tmp
 
-# Node.js / ビルド成果物（将来の拡張用）
+# Node.js / Python / ビルド成果物（将来の拡張用）
 node_modules/
 dist/
+.venv/
+__pycache__/

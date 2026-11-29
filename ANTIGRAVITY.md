@@ -31,10 +31,10 @@
 
 ## 3. 技術スタック
 
-- **フロントエンド**：HTML / CSS / Vanilla JavaScript（iOS Safari / PWA 最適化、Web Speech API による TTS / SpeechRecognition）
-  - 既存プロトタイプ（[reference_prototype.html](./reference_prototype.html)）の厳格な音声選択ロジック（日本語・ノベルティ音声除外、`utterance.lang` 同期、GC防止）を完全継承。
-- **データ形式**：静的JSON（`data/news/index.json` および `data/news/YYYY-MM-DD.json`）
-- **自動記事生成パイプライン**：Node.js（標準 `fetch` のみ・外部依存ゼロ）＋ GitHub Actions ＋ Gemini API（APIキーは GitHub Secrets で安全管理）
+- **フロントエンド**：HTML / CSS / Vanilla JavaScript（iOS Safari / PWA 最適化、HTML5 `<audio>` MP3再生 ＋ Web Speech API フォールバック、SpeechRecognition による発音チェック）
+  - iPhone の物理マナーモードONのままでも確実に音が出るよう、事前生成された高音質MP3音声を優先再生し、MP3未存在時のみ厳格なブラウザ音声選択（日本語・ノベルティ除外）へ自動フォールバック。
+- **データ形式**：静的JSON（`data/news/index.json` および `data/news/YYYY-MM-DD.json`）＋ 軽量MP3音声（`data/audio/YYYY-MM-DD/{lang}-{1..4}.mp3`、直近30日分を自動保持）
+- **自動記事・音声生成パイプライン**：Node.js（RSS取得＋Gemini API 4文生成）＋ Python `edge-tts`（ニューラルMP3生成）＋ GitHub Actions（APIキーは GitHub Secrets で安全管理）
 - **ホスティング**：GitHub Pages（HTTPS無料配信、リポジトリ：`andoonside-byte/kotoba-walk`）
   - ※ 静的ファイル構成のため、将来的に Cloudflare Pages 等への移行も容易。
 
