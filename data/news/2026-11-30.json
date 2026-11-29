@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T06:43:15+09:00",
+  "articles": {
+    "en": {
+      "id": "en-20261130-netanyahu-eisenkot-talks",
+      "date": "2026-11-30",
+      "langPrefix": "en",
+      "langCode": "en-US",
+      "langLabel": "英語",
+      "cefr": "A2-B1",
+      "title": "Israeli Leaders Discuss Differences",
+      "titleJa": "イスラエルの指導者らが相違点について協議",
+      "placeholder": "聞こえた英文をここに入力してください...",
+      "sourceName": "BBC News",
+      "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Israeli leaders recently held a meeting to discuss their important political differences.",
+          "ja": "イスラエルの指導者たちが最近、重要な政治的意見の相違について話し合うため会談を開きました。",
+          "audio": "data/audio/2026-11-30/en-1.mp3"
+        },
+        {
+          "id": 2,
+          "text": "Caretaker Prime Minister Benjamin Netanyahu talked with opposition leader Gadi Eisenkot.",
+          "ja": "ベンヤミン・ネタニヤフ暫定首相が、野党指導者のガディ・アイゼンコット氏と対話しました。",
+          "audio": "data/audio/2026-11-30/en-2.mp3"
+        },
+        {
+          "id": 3,
+          "text": "Both politicians tried to find common ground but could not bridge their big gaps.",
+          "ja": "両政治家は共通点を見出そうとしましたが、大きな溝を埋めることはできませんでした。",
+          "audio": "data/audio/2026-11-30/en-3.mp3"
+        },
+        {
+          "id": 4,
+          "text": "Local reports indicate that no further discussions are planned at this moment.",
+          "ja": "現地報道によると、現時点でさらなる協議の予定はないということです。",
+          "audio": "data/audio/2026-11-30/en-4.mp3"
+        }
+      ],
+      "audioVoice": "Jenny (en-US)"
+    },
+    "fr": {
+      "id": "fr-20261130-africa-europe-economic-alliance",
+      "date": "2026-11-30",
+      "langPrefix": "fr",
+      "langCode": "fr-FR",
+      "langLabel": "フランス語",
+      "cefr": "B1-B2",
+      "title": "Vers une nouvelle alliance économique entre l'Afrique et l'Europe",
+      "titleJa": "アフリカとヨーロッパの間で新たな経済同盟へ向けて",
+      "placeholder": "聞こえたフランス語をここに入力してください...",
+      "sourceName": "France 24",
+      "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261129-afrique-europe-vers-une-nouvelle-alliance-dans-un-monde-en-trois-verticales",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Face aux mutations de la mondialisation actuelle, l'économiste Jean-Louis Guigou propose un nouveau modèle de développement.",
+          "ja": "現在のグローバル化の変化に直面し、経済学者のジャン・ルイ・ギグー氏は新しい発展モデルを提案しています。",
+          "audio": "data/audio/2026-11-30/fr-1.mp3"
+        },
+        {
+          "id": 2,
+          "text": "Son ouvrage suggère d'organiser l'économie mondiale en trois grands blocs verticaux du nord vers le sud.",
+          "ja": "彼の著書は、世界経済を北から南へ向かう3つの大きな垂直ブロックに組織することを提案しています。",
+          "audio": "data/audio/2026-11-30/fr-2.mp3"
+        },
+        {
+          "id": 3,
+          "text": "Il plaide en particulier pour un partenariat stratégique renforcé entre les pays européens et le continent africain.",
+          "ja": "彼は特に、ヨーロッパ諸国とアフリカ大陸の間の強化された戦略的パートナーシップを主張しています。",
+          "audio": "data/audio/2026-11-30/fr-3.mp3"
+        },
+        {
+          "id": 4,
+          "text": "Cette coopération doit se baser sur la coproduction industrielle et un partage équitable de la valeur ajoutée.",
+          "ja": "この協力は、産業上の共同生産と付加価値の公平な分配に基づかなければなりません。",
+          "audio": "data/audio/2026-11-30/fr-4.mp3"
+        }
+      ],
+      "audioVoice": "Denise (fr-FR)"
+    },
+    "es": {
+      "id": "es-20261130-spain-election-results",
+      "date": "2026-11-30",
+      "langPrefix": "es",
+      "langCode": "es-ES",
+      "langLabel": "スペイン語",
+      "cefr": "A1-A2",
+      "title": "Elecciones generales en España",
+      "titleJa": "スペインの総選挙",
+      "placeholder": "聞こえたスペイン語をここに入力してください...",
+      "sourceName": "BBC News Mundo",
+      "sourceUrl": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Hoy los ciudadanos de España participan en una nueva jornada de votación importante.",
+          "ja": "本日、スペインの市民たちが重要な投票の日に参加しています。",
+          "audio": "data/audio/2026-11-30/es-1.mp3"
+        },
+        {
+          "id": 2,
+          "text": "El recuento rápido de los votos muestra una ventaja clara de los partidos de derecha.",
+          "ja": "迅速な開票作業は、右派政党の明確な優勢を示しています。",
+          "audio": "data/audio/2026-11-30/es-2.mp3"
+        },
+        {
+          "id": 3,
+          "text": "El Partido Popular y Vox podrían conseguir la mayoría absoluta en el parlamento.",
+          "ja": "国民党とボックスが議会で過半数を獲得する可能性があります。",
+          "audio": "data/audio/2026-11-30/es-3.mp3"
+        },
+        {
+          "id": 4,
+          "text": "Los resultados finales de estas elecciones importantes se conocerán muy pronto.",
+          "ja": "これら重要な選挙の最終結果はまもなく判明するでしょう。",
+          "audio": "data/audio/2026-11-30/es-4.mp3"
+        }
+      ],
+      "audioVoice": "Elvira (es-ES)"
+    }
+  }
+}
