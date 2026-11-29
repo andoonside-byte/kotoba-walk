@@ -1686,6 +1686,10 @@
          ===================================================================== */
       var activeUtterance = null; // iOS SafariのGCによる再生途中停止を防止
       var playbackSessionId = 0;  // 停止・切替時の古いonend誤発火を防止
+      var startWatchTimer = null; // iOS Safariの無音ハング検知・自動リトライ用タイマー
+      var nextSpeakTimer = null;  // 連続再生・cancel後の安全な実行用タイマー
+      var audioCtxUnlocked = false;
+      var sharedAudioCtx = null;
       var toastTimer = null;
 
       var state = {
@@ -2008,7 +2012,87 @@
           return String(a.name || "").localeCompare(String(b.name || ""));
         });
 
-        return { voice: pool[0], deviceVoiceCount: voices.length, supported: true };
+        return {
+          voice: pool[0],
+          candidates: pool,
+          deviceVoiceCount: voices.length,
+          supported: true
+        };
+      }
+
+      function isInAppBrowser() {
+        try {
+          var ua = navigator.userAgent || "";
+          return /Line\/|FBAN|FBAV|Instagram|MicroMessenger|KAKAOTALK/i.test(ua);
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function isIOSDevice() {
+        try {
+          var ua = navigator.userAgent || "";
+          var isTouchMac = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+          return /iPhone|iPad|iPod/i.test(ua) || isTouchMac;
+        } catch (err) {
+          return false;
+        }
+      }
+
+      /**
+       * iOS Safariのオーディオセッションをユーザー操作内で安全に起動する
+       */
+      function unlockIOSAudioSession() {
+        if (audioCtxUnlocked) return;
+        try {
+          var AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (!AudioCtx) return;
+          if (!sharedAudioCtx) {
+            sharedAudioCtx = new AudioCtx();
+          }
+          if (sharedAudioCtx.state === "suspended" && typeof sharedAudioCtx.resume === "function") {
+            sharedAudioCtx.resume();
+          }
+          var buffer = sharedAudioCtx.createBuffer(1, 1, 22050);
+          var source = sharedAudioCtx.createBufferSource();
+          source.buffer = buffer;
+          source.connect(sharedAudioCtx.destination);
+          source.start(0);
+          audioCtxUnlocked = true;
+        } catch (err) {
+          // オーディオコンテキスト非対応・制限時はそのままTTSへ進む
+        }
+      }
+
+      function clearSpeechTimers() {
+        if (startWatchTimer) {
+          clearTimeout(startWatchTimer);
+          startWatchTimer = null;
+        }
+        if (nextSpeakTimer) {
+          clearTimeout(nextSpeakTimer);
+          nextSpeakTimer = null;
+        }
+      }
+
+      function setVoiceStatusDiagnostic(dotClass, text) {
+        el.voiceStatusText.innerHTML = "";
+        var dot = document.createElement("span");
+        dot.className = "voice-status-dot" + (dotClass ? " " + dotClass : "");
+        el.voiceStatusText.appendChild(dot);
+        el.voiceStatusText.appendChild(document.createTextNode(text));
+      }
+
+      function showAudioTroubleBanner(detailMsg) {
+        el.voiceWarningBanner.innerHTML =
+          '<div class="voice-warning-title">⚠ 音声の再生が開始できませんでした' + (detailMsg ? '（' + detailMsg + '）' : '') + '</div>' +
+          '<div>iPhone / iPad で音が出ない場合は、以下をお試しください：</div>' +
+          '<ul class="voice-warning-steps">' +
+            '<li>本体側面の消音モードをオフにし、音量を上げて再度タップする</li>' +
+            '<li>LINE等ではなく <strong>Safari</strong> で開き直す（開いているタブを一度閉じて開き直す）</li>' +
+            '<li>設定 ＞ アクセシビリティ ＞ 読み上げコンテンツ ＞ 声 で該当言語の音声が再生できるか確認する</li>' +
+          '</ul>';
+        el.voiceWarningBanner.classList.remove("hidden");
       }
 
       /**
@@ -2031,17 +2115,17 @@
         if (result.voice) {
           var vName = result.voice.name || "Native Voice";
           var vLang = result.voice.lang || article.langCode;
-          el.voiceStatusText.innerHTML = "";
+          setVoiceStatusDiagnostic("", "音声: " + vName + " (" + vLang + ")");
 
-          var dot = document.createElement("span");
-          dot.className = "voice-status-dot";
-          el.voiceStatusText.appendChild(dot);
-          el.voiceStatusText.appendChild(
-            document.createTextNode("音声: " + vName + " (" + vLang + ")")
-          );
-
-          el.voiceWarningBanner.classList.add("hidden");
-          el.voiceWarningBanner.innerHTML = "";
+          if (isInAppBrowser()) {
+            el.voiceWarningBanner.innerHTML =
+              '<div class="voice-warning-title">アプリ内ブラウザで開いています</div>' +
+              '<div>音声読み上げがブロックされる場合があります。画面メニューから <strong>Safari で開く</strong> と安定して再生できます。</div>';
+            el.voiceWarningBanner.classList.remove("hidden");
+          } else {
+            el.voiceWarningBanner.classList.add("hidden");
+            el.voiceWarningBanner.innerHTML = "";
+          }
           return result;
         }
 
@@ -2053,13 +2137,7 @@
         }
 
         // 端末の getVoices() に該当言語の音声が1つも存在しない場合
-        el.voiceStatusText.innerHTML = "";
-        var warnDot = document.createElement("span");
-        warnDot.className = "voice-status-dot warn";
-        el.voiceStatusText.appendChild(warnDot);
-        el.voiceStatusText.appendChild(
-          document.createTextNode("音声: " + article.langLabel + "（" + article.langPrefix + "系）の音声が端末にありません")
-        );
+        setVoiceStatusDiagnostic("warn", "音声: " + article.langLabel + "（" + article.langPrefix + "系）の音声が端末にありません");
 
         el.voiceWarningBanner.innerHTML =
           '<div class="voice-warning-title">⚠ ' + article.langLabel + '音声が端末にないため、日本語音声で代替される状態です</div>' +
@@ -2087,27 +2165,32 @@
 
       function stopAudio() {
         playbackSessionId += 1;
+        clearSpeechTimers();
         state.isPlaying = false;
         state.isPlayAll = false;
         activeUtterance = null;
 
         if (isTTSSupported()) {
           try {
-            window.speechSynthesis.cancel();
+            if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+              window.speechSynthesis.cancel();
+            }
           } catch (err) {
             // 無視
           }
         }
         updatePlayAllButtonUI();
+        refreshVoiceStatusUI();
       }
 
       /**
-       * 指定した文を読み上げる（Safari/Chromeの日本語フォールバック徹底防止）
+       * 指定した文を読み上げる（iOS Safari無音バグ対策 + 日本語フォールバック徹底防止）
        */
       function speakAtIndex(index, options) {
         var opts = options || {};
         var playAll = Boolean(opts.playAll);
         var rate = typeof opts.rate === "number" ? opts.rate : state.speed;
+        var retryStep = typeof opts.retryStep === "number" ? opts.retryStep : 0;
 
         if (!isTTSSupported()) {
           refreshVoiceStatusUI();
@@ -2120,8 +2203,12 @@
           return;
         }
 
+        // ユーザー操作の同期タイミングでiOSオーディオセッションを起動
+        unlockIOSAudioSession();
+
         playbackSessionId += 1;
         var currentSession = playbackSessionId;
+        clearSpeechTimers();
 
         state.sentenceIndex = index;
         state.isPlaying = true;
@@ -2132,73 +2219,155 @@
         highlightActiveCard(true);
         updatePlayAllButtonUI();
 
+        // 再生中・待機中のときだけ cancel() を実行（初回停止状態での不要なcancelによるiOS無音バグを防止）
+        var needsCancel = false;
         try {
           if (window.speechSynthesis.paused) {
             window.speechSynthesis.resume();
           }
-          window.speechSynthesis.cancel();
+          needsCancel = Boolean(window.speechSynthesis.speaking || window.speechSynthesis.pending);
+          if (needsCancel) {
+            window.speechSynthesis.cancel();
+          }
         } catch (err) {
-          // 無視
+          needsCancel = false;
+        }
+
+        var voiceResult = refreshVoiceStatusUI();
+        var candidates = voiceResult.candidates || [];
+        var selectedVoice = null;
+
+        if (retryStep === 0 && candidates.length > 0) {
+          selectedVoice = candidates[0];
+        } else if (retryStep === 1 && candidates.length > 1) {
+          // 第1候補ボイスがiOS側で無応答の場合、別のネイティブ候補で再試行
+          selectedVoice = candidates[1];
+        } else {
+          // 最終フォールバック: voice未指定＋langコードのみでOS既定の該当言語音声を使用
+          selectedVoice = null;
         }
 
         var sentence = article.sentences[index];
-        var utterance = new window.SpeechSynthesisUtterance(sentence.text);
-        utterance.rate = rate;
-        utterance.pitch = 1.0;
 
-        // 再生直前に毎回 getVoices() を再取得して最適音声を選定
-        var voiceResult = refreshVoiceStatusUI();
-        var selectedVoice = voiceResult.voice;
-
-        if (selectedVoice && !isJapaneseVoice(selectedVoice)) {
-          // 最重要対策：voice と、そのvoice自身が持つ lang 文字列をそのまま代入する
-          // （例: fr-FR と fr_FR / fr-CA の不一致によるSafariの日本語フォールバックを防止）
-          utterance.voice = selectedVoice;
-          utterance.lang = selectedVoice.lang || article.langCode;
-        } else {
-          utterance.lang = article.langCode;
-        }
-
-        // ガベージコレクションによる途中停止を防ぐためグローバル変数に保持
-        activeUtterance = utterance;
-
-        utterance.onend = function () {
+        function executeSpeak() {
           if (currentSession !== playbackSessionId) return;
 
-          if (state.isPlayAll && state.sentenceIndex + 1 < article.sentences.length) {
-            speakAtIndex(state.sentenceIndex + 1, { playAll: true });
+          var utterance = new window.SpeechSynthesisUtterance(sentence.text);
+          utterance.rate = rate;
+          utterance.pitch = 1.0;
+          utterance.volume = 1.0;
+
+          if (selectedVoice && !isJapaneseVoice(selectedVoice)) {
+            // 最重要対策：voice と、そのvoice自身が持つ lang 文字列をそのまま代入する
+            utterance.voice = selectedVoice;
+            utterance.lang = selectedVoice.lang || article.langCode;
           } else {
-            var finishedAll = state.isPlayAll && state.sentenceIndex + 1 >= article.sentences.length;
+            utterance.lang = article.langCode;
+          }
+
+          var hasStarted = false;
+          // ガベージコレクションによる途中停止を防ぐためグローバル変数に保持
+          activeUtterance = utterance;
+
+          utterance.onstart = function () {
+            if (currentSession !== playbackSessionId) return;
+            hasStarted = true;
+            clearSpeechTimers();
+            var activeLabel = selectedVoice ? selectedVoice.name : (article.langLabel + " 標準");
+            setVoiceStatusDiagnostic("", "再生中: " + activeLabel + " (" + utterance.lang + ")");
+          };
+
+          utterance.onend = function () {
+            if (currentSession !== playbackSessionId) return;
+            clearSpeechTimers();
+
+            if (state.isPlayAll && state.sentenceIndex + 1 < article.sentences.length) {
+              // 次の文へ移る前にごく短い間を置き、iOS Safariの連続再生詰まりを防ぐ
+              nextSpeakTimer = setTimeout(function () {
+                if (currentSession !== playbackSessionId) return;
+                speakAtIndex(state.sentenceIndex + 1, { playAll: true });
+              }, 120);
+            } else {
+              var finishedAll = state.isPlayAll && state.sentenceIndex + 1 >= article.sentences.length;
+              state.isPlaying = false;
+              state.isPlayAll = false;
+              activeUtterance = null;
+              updatePlayAllButtonUI();
+              refreshVoiceStatusUI();
+              if (finishedAll) {
+                el.topProgressFill.classList.add("completed");
+                showToast("✦ 記事を最後まで聴き終えました");
+              }
+            }
+          };
+
+          utterance.onerror = function (event) {
+            if (currentSession !== playbackSessionId) return;
+            clearSpeechTimers();
+            var errCode = event && event.error ? String(event.error) : "unknown";
+            if (errCode === "canceled" || errCode === "interrupted") {
+              return;
+            }
+
+            // 初回エラー時は別ボイス／標準フォールバックで1回だけ自動リトライ
+            if (retryStep < 2 && errCode !== "not-allowed") {
+              var nextRetry = (retryStep === 0 && candidates.length > 1) ? 1 : 2;
+              speakAtIndex(index, { playAll: playAll, rate: rate, retryStep: nextRetry });
+              return;
+            }
+
             state.isPlaying = false;
             state.isPlayAll = false;
             activeUtterance = null;
             updatePlayAllButtonUI();
-            if (finishedAll) {
-              el.topProgressFill.classList.add("completed");
-              showToast("✦ 記事を最後まで聴き終えました");
+            setVoiceStatusDiagnostic("warn", "再生エラー (" + errCode + ")");
+            showToast("音声の再生に失敗しました（" + errCode + "）");
+            showAudioTroubleBanner(errCode);
+          };
+
+          try {
+            window.speechSynthesis.speak(utterance);
+            // iOS Safariで稀に paused 状態のまま止まる不具合を解除
+            if (window.speechSynthesis.paused) {
+              window.speechSynthesis.resume();
             }
-          }
-        };
 
-        utterance.onerror = function (event) {
-          if (currentSession !== playbackSessionId) return;
-          var errCode = event && event.error ? String(event.error) : "";
-          if (errCode === "canceled" || errCode === "interrupted") {
-            return;
-          }
-          state.isPlaying = false;
-          state.isPlayAll = false;
-          activeUtterance = null;
-          updatePlayAllButtonUI();
-        };
+            // 1.5秒経っても再生開始しない場合、別ボイスまたはlangのみ指定で自動リトライ
+            startWatchTimer = setTimeout(function () {
+              if (currentSession !== playbackSessionId || hasStarted) return;
+              if (window.speechSynthesis.speaking) return;
 
-        try {
-          window.speechSynthesis.speak(utterance);
-        } catch (err) {
-          state.isPlaying = false;
-          state.isPlayAll = false;
-          activeUtterance = null;
-          updatePlayAllButtonUI();
+              if (retryStep < 2) {
+                var nextRetry = (retryStep === 0 && candidates.length > 1) ? 1 : 2;
+                try {
+                  window.speechSynthesis.cancel();
+                } catch (e) {
+                  // 無視
+                }
+                speakAtIndex(index, { playAll: playAll, rate: rate, retryStep: nextRetry });
+              } else if (isIOSDevice()) {
+                state.isPlaying = false;
+                state.isPlayAll = false;
+                activeUtterance = null;
+                updatePlayAllButtonUI();
+                setVoiceStatusDiagnostic("warn", "音声が開始できませんでした");
+                showAudioTroubleBanner("応答なし");
+              }
+            }, 1500);
+          } catch (err) {
+            state.isPlaying = false;
+            state.isPlayAll = false;
+            activeUtterance = null;
+            updatePlayAllButtonUI();
+            showAudioTroubleBanner("例外");
+          }
+        }
+
+        // 既存再生をキャンセルして切り替える場合のみごく短時間待って競合を回避
+        if (needsCancel && isIOSDevice()) {
+          nextSpeakTimer = setTimeout(executeSpeak, 60);
+        } else {
+          executeSpeak();
         }
       }
 
