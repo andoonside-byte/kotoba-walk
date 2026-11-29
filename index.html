@@ -1711,6 +1711,7 @@
         isLoadingNews: false,
 
         isPlaying: false,
+        isPaused: false,
         isPlayAll: false,
         activeAudioMode: "", // "mp3" | "tts" | ""
         activePlaybackRate: 1.0,
@@ -2270,14 +2271,76 @@
 
       function updatePlayAllButtonUI() {
         document.body.classList.toggle("is-playing-audio", state.isPlaying);
-        if (state.isPlaying && state.isPlayAll) {
+        if (state.isPlaying) {
           el.btnPlayAll.classList.add("playing");
-          el.playAllIcon.textContent = "■";
-          el.playAllLabel.textContent = "停止";
+          el.playAllIcon.textContent = "⏸";
+          el.playAllLabel.textContent = "一時停止";
+          el.btnPlayAll.setAttribute("aria-label", "音声を一時停止");
+        } else if (state.isPaused) {
+          el.btnPlayAll.classList.remove("playing");
+          el.playAllIcon.textContent = "▶";
+          el.playAllLabel.textContent = "再開";
+          el.btnPlayAll.setAttribute("aria-label", "一時停止した位置から再生を再開");
         } else {
           el.btnPlayAll.classList.remove("playing");
           el.playAllIcon.textContent = "▶";
           el.playAllLabel.textContent = "全体再生";
+          el.btnPlayAll.setAttribute("aria-label", "全体再生を開始");
+        }
+      }
+
+      function pauseAudio() {
+        if (!state.isPlaying) return;
+
+        // HTML5 <audio>（MP3）は現在位置を保持したまま確実に一時停止できる
+        if (state.activeAudioMode === "mp3" && sharedAudioPlayer) {
+          try {
+            sharedAudioPlayer.pause();
+          } catch (err) {
+            // 無視
+          }
+          state.isPlaying = false;
+          state.isPaused = true;
+          updatePlayAllButtonUI();
+
+          var article = getCurrentArticle();
+          var voiceCaption = article && article.audioVoice ? article.audioVoice : (article ? article.langLabel : "");
+          setVoiceStatusDiagnostic("loading", "一時停止中: " + voiceCaption + " (MP3)");
+          return;
+        }
+
+        // MP3がない過去記事（Web Speech APIフォールバック時）は安全に停止
+        stopAudio();
+      }
+
+      function resumeAudio() {
+        if (!state.isPaused || state.activeAudioMode !== "mp3" || !sharedAudioPlayer || !sharedAudioPlayer.src) {
+          speakAtIndex(state.sentenceIndex, { playAll: true });
+          return;
+        }
+
+        var currentSession = playbackSessionId;
+        state.isPlaying = true;
+        state.isPaused = false;
+        applyPlayerPlaybackRate(sharedAudioPlayer, state.activePlaybackRate);
+        updatePlayAllButtonUI();
+
+        try {
+          var playPromise = sharedAudioPlayer.play();
+          if (playPromise && typeof playPromise.then === "function") {
+            playPromise.then(function () {
+              if (currentSession !== playbackSessionId) return;
+              applyPlayerPlaybackRate(sharedAudioPlayer, state.activePlaybackRate);
+            }).catch(function (err) {
+              if (currentSession !== playbackSessionId) return;
+              var errName = err && err.name ? String(err.name) : "";
+              if (errName === "AbortError") return;
+              // 再開に失敗した場合は現在の文の頭から安全に再スタート
+              speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
+            });
+          }
+        } catch (err) {
+          speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
         }
       }
 
@@ -2285,6 +2348,7 @@
         playbackSessionId += 1;
         clearSpeechTimers();
         state.isPlaying = false;
+        state.isPaused = false;
         state.isPlayAll = false;
         state.activeAudioMode = "";
         stopHtmlAudioOnly();
@@ -2405,6 +2469,7 @@
 
         state.sentenceIndex = index;
         state.isPlaying = true;
+        state.isPaused = false;
         state.isPlayAll = playAll;
         el.topProgressFill.classList.remove("completed");
 
@@ -3430,8 +3495,10 @@
 
         el.btnPlayAll.addEventListener("click", function () {
           stopRecognition();
-          if (state.isPlaying && state.isPlayAll) {
-            stopAudio();
+          if (state.isPlaying) {
+            pauseAudio();
+          } else if (state.isPaused) {
+            resumeAudio();
           } else {
             speakAtIndex(state.sentenceIndex, { playAll: true });
           }
@@ -3439,7 +3506,7 @@
 
         el.speedSlider.addEventListener("input", function () {
           applySpeed(this.value, false);
-          if (state.isPlaying && state.activeAudioMode === "mp3" && sharedAudioPlayer) {
+          if ((state.isPlaying || state.isPaused) && state.activeAudioMode === "mp3" && sharedAudioPlayer) {
             state.activePlaybackRate = state.speed;
             applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
           }
@@ -3447,11 +3514,11 @@
 
         el.speedSlider.addEventListener("change", function () {
           applySpeed(this.value, true);
-          if (state.isPlaying) {
+          if (state.isPlaying || state.isPaused) {
             if (state.activeAudioMode === "mp3" && sharedAudioPlayer) {
               state.activePlaybackRate = state.speed;
               applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
-            } else {
+            } else if (state.isPlaying) {
               speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
             }
           }
@@ -3460,11 +3527,11 @@
         el.btnSpeedReset.addEventListener("click", function () {
           applySpeed(1.0, true);
           showToast("再生速度を 1.00x にリセットしました");
-          if (state.isPlaying) {
+          if (state.isPlaying || state.isPaused) {
             if (state.activeAudioMode === "mp3" && sharedAudioPlayer) {
               state.activePlaybackRate = state.speed;
               applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
-            } else {
+            } else if (state.isPlaying) {
               speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
             }
           }
