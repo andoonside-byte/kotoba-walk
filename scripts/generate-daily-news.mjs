@@ -25,7 +25,7 @@ const ROOT_DIR = path.resolve(__dirname, "..");
 const NEWS_DIR = path.join(ROOT_DIR, "data", "news");
 const INDEX_FILE = path.join(NEWS_DIR, "index.json");
 
-const DEFAULT_GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-2.5-flash";
+const DEFAULT_GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 const REQUEST_TIMEOUT_MS = 20000;
 
 /**

@@ -35,6 +35,8 @@
   - iPhone の物理マナーモードONのままでも確実に音が出るよう、事前生成された高音質MP3音声を優先再生し、MP3未存在時のみ厳格なブラウザ音声選択（日本語・ノベルティ除外）へ自動フォールバック。
 - **データ形式**：静的JSON（`data/news/index.json` および `data/news/YYYY-MM-DD.json`）＋ 軽量MP3音声（`data/audio/YYYY-MM-DD/{lang}-{1..4}.mp3`、直近30日分を自動保持）
 - **自動記事・音声生成パイプライン**：Node.js（RSS取得＋Gemini API 4文生成）＋ Python `edge-tts`（ニューラルMP3生成）＋ GitHub Actions（APIキーは GitHub Secrets で安全管理）
+- **AI発音・滑らかさコーチングAPI**：Cloudflare Workers（`worker/`・`kotoba-walk-speech-coach`）＋ Gemini 音声マルチモーダル採点（CORS厳格制限・サイズ上限・Secret管理）
+  - 録音音声から文全体の滑らかさ・リズム・フランス語のリエゾン／英語のリンキング・発音の明瞭さを3観点スコアと日本語アドバイスで評価（音声のサーバー保存なし）。
 - **ホスティング**：GitHub Pages（HTTPS無料配信、リポジトリ：`andoonside-byte/kotoba-walk`）
   - ※ 静的ファイル構成のため、将来的に Cloudflare Pages 等への移行も容易。
 

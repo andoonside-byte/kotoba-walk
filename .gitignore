@@ -8,8 +8,10 @@
 *.swp
 *.tmp
 
-# Node.js / Python / ビルド成果物（将来の拡張用）
+# Node.js / Python / Cloudflare / ビルド成果物
 node_modules/
 dist/
 .venv/
 __pycache__/
+.wrangler/
+.cloudflare/

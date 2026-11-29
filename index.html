@@ -1275,6 +1275,173 @@
     .legend-miss { color: var(--terracotta-deep); font-weight: 700; }
 
     /* =========================================================================
+       AI滑らかさ・リエゾン発音チェック（ノート風コーチングUI）
+       ========================================================================= */
+    .speak-mode-switch {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+      padding: 4px;
+      border-radius: 999px;
+      background: var(--surface-cream);
+      border: 1px solid var(--hairline);
+    }
+
+    .speak-mode-btn {
+      min-height: 40px;
+      padding: 6px 10px;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.16s, color 0.16s, box-shadow 0.16s;
+    }
+
+    .speak-mode-btn.active {
+      background: var(--surface);
+      color: var(--forest);
+      box-shadow: 0 1px 3px rgba(35, 70, 56, 0.1);
+    }
+
+    .ai-recording-playback {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface-tint);
+      border: 1px solid var(--hairline-soft);
+    }
+
+    .ai-recording-playback-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+    }
+
+    .ai-recording-audio {
+      width: 100%;
+      height: 36px;
+    }
+
+    .ai-loading-box {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-border);
+      color: var(--forest);
+      font-size: 0.86rem;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .ai-metrics-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--surface-tint);
+      border: 1px solid var(--hairline-soft);
+    }
+
+    .ai-metric-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .ai-metric-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .ai-metric-val {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .ai-metric-track {
+      height: 7px;
+      border-radius: 999px;
+      background: var(--surface-cream);
+      overflow: hidden;
+    }
+
+    .ai-metric-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: var(--sage);
+      transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .ai-metric-fill.mid { background: var(--ochre); }
+    .ai-metric-fill.low { background: var(--terracotta); }
+
+    .ai-note-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      font-size: 0.86rem;
+      line-height: 1.6;
+    }
+
+    .ai-note-card.good {
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-border);
+      color: var(--ink);
+    }
+
+    .ai-note-card.linking {
+      background: var(--surface-butter);
+      border: 1px solid var(--ochre-border);
+      color: var(--ink);
+    }
+
+    .ai-note-card.advice {
+      background: var(--slate-blue-soft);
+      border: 1px solid rgba(88, 120, 138, 0.25);
+      color: var(--ink);
+    }
+
+    .ai-note-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 5px;
+      color: var(--forest);
+    }
+
+    .ai-note-card.linking .ai-note-title { color: var(--ochre-deep); }
+    .ai-note-card.advice .ai-note-title { color: var(--slate-blue); }
+
+    .ai-good-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .ai-heard-note {
+      font-size: 0.78rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    /* =========================================================================
        ノートの奥付（利用案内・免責・プライバシーの控えめなフッター）
        ========================================================================= */
     .notebook-footer {
@@ -1637,32 +1804,109 @@
       <div id="speakGuideBox" class="guide-box hidden"></div>
 
       <div class="paper-sheet">
+        <div class="speak-mode-switch" role="group" aria-label="発音チェック方式の切り替え">
+          <button type="button" id="btnSpeakModeAi" class="speak-mode-btn active" data-speak-mode="ai" aria-pressed="true">滑らかさチェック (AI)</button>
+          <button type="button" id="btnSpeakModeWord" class="speak-mode-btn" data-speak-mode="word" aria-pressed="false">単語チェック</button>
+        </div>
+
         <div class="speak-prompt-box">
           <div class="speak-prompt-caption">音読する文</div>
           <p id="speakTargetOrig" class="orig-text"></p>
           <p id="speakTargetJa" class="ja-text"></p>
         </div>
 
-        <div class="grid-2">
-          <button type="button" id="speakModelBtn" class="btn btn-soft">お手本を再生</button>
-          <button type="button" id="speakMicBtn" class="btn btn-primary">🎤 マイクで音読開始</button>
+        <!-- モードA：AI滑らかさ・リエゾン発音チェック（録音） -->
+        <div id="speakAiArea" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="grid-2">
+            <button type="button" id="speakModelBtnAi" class="btn btn-soft">お手本を再生</button>
+            <button type="button" id="speakAiRecordBtn" class="btn btn-primary">🎤 録音して採点</button>
+          </div>
+          <div class="helper-note">※ 文全体の滑らかさ・リズム・リエゾン（音のつながり）をAIが音声から直接採点します（最大20秒）。</div>
+
+          <div id="aiRecordingWrap" class="ai-recording-playback hidden">
+            <div class="ai-recording-playback-head">
+              <span>あなたの録音（お手本と聴き比べ）</span>
+              <button type="button" id="aiRetryEvalBtn" class="btn hidden" style="min-height:32px; padding:4px 10px; font-size:0.76rem;">再採点する</button>
+            </div>
+            <audio id="aiPlaybackAudio" class="ai-recording-audio" controls playsinline></audio>
+          </div>
+
+          <div id="aiLoadingBox" class="ai-loading-box hidden">
+            AI先生が発話の滑らかさ・音のつながりを聴いています...
+          </div>
+
+          <div id="aiResultSection" class="result-section hidden">
+            <div class="result-top">
+              <strong style="font-size:0.9rem;">AI 滑らかさチェック結果</strong>
+              <span id="aiOverallBadge" class="score-badge">総合 0点</span>
+            </div>
+
+            <div class="ai-metrics-grid">
+              <div class="ai-metric-row">
+                <div class="ai-metric-head">
+                  <span>文全体の滑らかさ・リズム</span>
+                  <span id="aiFluencyVal" class="ai-metric-val">0点</span>
+                </div>
+                <div class="ai-metric-track"><div id="aiFluencyBar" class="ai-metric-fill"></div></div>
+              </div>
+              <div class="ai-metric-row">
+                <div class="ai-metric-head">
+                  <span>音のつながり（リエゾン等）</span>
+                  <span id="aiLinkingVal" class="ai-metric-val">0点</span>
+                </div>
+                <div class="ai-metric-track"><div id="aiLinkingBar" class="ai-metric-fill"></div></div>
+              </div>
+              <div class="ai-metric-row">
+                <div class="ai-metric-head">
+                  <span>発音の明瞭さ</span>
+                  <span id="aiPronVal" class="ai-metric-val">0点</span>
+                </div>
+                <div class="ai-metric-track"><div id="aiPronBar" class="ai-metric-fill"></div></div>
+              </div>
+            </div>
+
+            <div id="aiGoodCard" class="ai-note-card good hidden">
+              <div class="ai-note-title">良かった点</div>
+              <ul id="aiGoodList" class="ai-good-list"></ul>
+            </div>
+
+            <div id="aiLinkingCard" class="ai-note-card linking hidden">
+              <div class="ai-note-title">音のつながり・リエゾンのポイント</div>
+              <div id="aiLinkingText"></div>
+            </div>
+
+            <div id="aiAdviceCard" class="ai-note-card advice hidden">
+              <div class="ai-note-title">次の1回へのアドバイス</div>
+              <div id="aiAdviceText"></div>
+            </div>
+
+            <div id="aiHeardNote" class="ai-heard-note hidden"></div>
+          </div>
         </div>
 
-        <div id="speakRecognizedWrap" class="recognized-card hidden">
-          <div style="font-size:0.74rem; font-weight:700; color:var(--ink-muted); margin-bottom:4px;">認識されたテキスト</div>
-          <div id="speakRecognizedText"></div>
-        </div>
+        <!-- モードB：従来のリアルタイム単語一致チェック -->
+        <div id="speakWordArea" class="hidden" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="grid-2">
+            <button type="button" id="speakModelBtn" class="btn btn-soft">お手本を再生</button>
+            <button type="button" id="speakMicBtn" class="btn btn-primary">🎤 マイクで音読開始</button>
+          </div>
 
-        <div id="speakResultSection" class="result-section hidden">
-          <div class="result-top">
-            <strong style="font-size:0.9rem;">発音チェック結果</strong>
-            <span id="speakScoreBadge" class="score-badge">一致率 0%</span>
+          <div id="speakRecognizedWrap" class="recognized-card hidden">
+            <div style="font-size:0.74rem; font-weight:700; color:var(--ink-muted); margin-bottom:4px;">認識されたテキスト</div>
+            <div id="speakRecognizedText"></div>
           </div>
-          <div class="helper-note">
-            <span class="legend-ok">緑＝認識OK</span> /
-            <span class="legend-miss">テラコッタ＝要確認</span>
+
+          <div id="speakResultSection" class="result-section hidden">
+            <div class="result-top">
+              <strong style="font-size:0.9rem;">単語チェック結果</strong>
+              <span id="speakScoreBadge" class="score-badge">一致率 0%</span>
+            </div>
+            <div class="helper-note">
+              <span class="legend-ok">緑＝認識OK</span> /
+              <span class="legend-miss">テラコッタ＝要確認</span>
+            </div>
+            <div id="speakDiffBox" class="diff-box"></div>
           </div>
-          <div id="speakDiffBox" class="diff-box"></div>
         </div>
       </div>
     </section>
@@ -1674,7 +1918,7 @@
         <strong>利用案内・免責：</strong>掲載ニュースは各メディアの公開トピックをもとにAIが語学学習用に書き起こした4文教材です。事実の正確性・最新性は参考元メディアにてご確認ください。
       </div>
       <div>
-        <strong>プライバシー：</strong>言語設定・文字サイズ・再生速度や学習時の入力内容はすべてお使いの端末ブラウザ内のみで処理・保存され、外部サーバーへ個人情報を収集・送信することはありません。
+        <strong>プライバシー：</strong>言語設定・文字サイズ・再生速度や学習時の入力内容はすべてお使いの端末ブラウザ内のみで保存されます。「滑らかさチェック (AI)」実行時のみ、録音音声を採点のため一時的にAIサーバーへ送信しますが、音声データの保存・学習利用は行いません。
       </div>
     </footer>
   </main>
@@ -1690,6 +1934,8 @@
          1. 外部ニュースデータ設定（data/news/index.json & YYYY-MM-DD.json）
          ===================================================================== */
       var NEWS_DATA_BASE = "./data/news";
+      var SPEECH_COACH_API_URL = "https://kotoba-walk-speech-coach.ando-onside.workers.dev/api/evaluate-speech";
+      var AI_RECORD_MAX_SECONDS = 20;
       var LANG_META = {
         en: {
           langPrefix: "en",
@@ -1806,7 +2052,21 @@
         recognition: null,
         isRecording: false,
         finalTranscript: "",
-        interimTranscript: ""
+        interimTranscript: "",
+
+        // AI滑らかさ・リエゾン発音チェック状態
+        speakMode: "ai", // "ai" | "word"
+        isAiRecording: false,
+        isAiEvaluating: false,
+        aiMediaRecorder: null,
+        aiMediaStream: null,
+        aiAudioChunks: [],
+        aiLastBlob: null,
+        aiLastMimeType: "",
+        aiPlaybackUrl: "",
+        aiRecordTimer: null,
+        aiRecordStartedAt: 0,
+        aiEvalSessionId: 0
       };
 
       /* =====================================================================
@@ -1879,8 +2139,33 @@
         speakNextBtn: document.getElementById("speakNextBtn"),
         speakProgress: document.getElementById("speakProgress"),
         speakGuideBox: document.getElementById("speakGuideBox"),
+        btnSpeakModeAi: document.getElementById("btnSpeakModeAi"),
+        btnSpeakModeWord: document.getElementById("btnSpeakModeWord"),
+        speakAiArea: document.getElementById("speakAiArea"),
+        speakWordArea: document.getElementById("speakWordArea"),
         speakTargetOrig: document.getElementById("speakTargetOrig"),
         speakTargetJa: document.getElementById("speakTargetJa"),
+        speakModelBtnAi: document.getElementById("speakModelBtnAi"),
+        speakAiRecordBtn: document.getElementById("speakAiRecordBtn"),
+        aiRecordingWrap: document.getElementById("aiRecordingWrap"),
+        aiRetryEvalBtn: document.getElementById("aiRetryEvalBtn"),
+        aiPlaybackAudio: document.getElementById("aiPlaybackAudio"),
+        aiLoadingBox: document.getElementById("aiLoadingBox"),
+        aiResultSection: document.getElementById("aiResultSection"),
+        aiOverallBadge: document.getElementById("aiOverallBadge"),
+        aiFluencyVal: document.getElementById("aiFluencyVal"),
+        aiFluencyBar: document.getElementById("aiFluencyBar"),
+        aiLinkingVal: document.getElementById("aiLinkingVal"),
+        aiLinkingBar: document.getElementById("aiLinkingBar"),
+        aiPronVal: document.getElementById("aiPronVal"),
+        aiPronBar: document.getElementById("aiPronBar"),
+        aiGoodCard: document.getElementById("aiGoodCard"),
+        aiGoodList: document.getElementById("aiGoodList"),
+        aiLinkingCard: document.getElementById("aiLinkingCard"),
+        aiLinkingText: document.getElementById("aiLinkingText"),
+        aiAdviceCard: document.getElementById("aiAdviceCard"),
+        aiAdviceText: document.getElementById("aiAdviceText"),
+        aiHeardNote: document.getElementById("aiHeardNote"),
         speakModelBtn: document.getElementById("speakModelBtn"),
         speakMicBtn: document.getElementById("speakMicBtn"),
         speakRecognizedWrap: document.getElementById("speakRecognizedWrap"),
@@ -3135,6 +3420,7 @@
           el.speakRecognizedWrap.classList.add("hidden");
           el.speakRecognizedText.textContent = "";
           el.speakResultSection.classList.add("hidden");
+          resetAiSpeakingUI();
         }
         updateProgressUI();
       }
@@ -3205,7 +3491,11 @@
           syncDictationUI(false);
         } else if (tabName === "speaking") {
           syncSpeakingUI(false);
-          checkSpeechRecognitionSupport();
+          if (state.speakMode === "word") {
+            checkSpeechRecognitionSupport();
+          } else {
+            showSpeakGuide("");
+          }
         }
       }
 
@@ -3326,7 +3616,363 @@
         el.speakResultSection.classList.remove("hidden");
       }
 
+      /* =====================================================================
+         10-B. AI滑らかさ・リエゾン発音チェック（MediaRecorder + Cloudflare Worker）
+         ===================================================================== */
+      function pickRecorderMimeType() {
+        if (typeof window.MediaRecorder === "undefined") return "";
+        if (typeof window.MediaRecorder.isTypeSupported !== "function") return "";
+        var candidates = [
+          "audio/mp4",
+          "audio/webm;codecs=opus",
+          "audio/webm",
+          "audio/ogg;codecs=opus",
+          "audio/ogg"
+        ];
+        for (var i = 0; i < candidates.length; i++) {
+          try {
+            if (window.MediaRecorder.isTypeSupported(candidates[i])) {
+              return candidates[i];
+            }
+          } catch (err) {
+            // 無視
+          }
+        }
+        return "";
+      }
+
+      function clearAiRecordTimer() {
+        if (state.aiRecordTimer) {
+          clearInterval(state.aiRecordTimer);
+          state.aiRecordTimer = null;
+        }
+      }
+
+      function releaseAiMediaStream() {
+        if (state.aiMediaStream) {
+          try {
+            var tracks = state.aiMediaStream.getTracks();
+            for (var i = 0; i < tracks.length; i++) {
+              tracks[i].stop();
+            }
+          } catch (err) {
+            // 無視
+          }
+          state.aiMediaStream = null;
+        }
+      }
+
+      function revokeAiPlaybackUrl() {
+        if (state.aiPlaybackUrl) {
+          try {
+            URL.revokeObjectURL(state.aiPlaybackUrl);
+          } catch (err) {
+            // 無視
+          }
+          state.aiPlaybackUrl = "";
+        }
+      }
+
+      function updateAiRecordButtonUI() {
+        if (state.isAiRecording) {
+          var elapsed = Math.min(
+            AI_RECORD_MAX_SECONDS,
+            Math.floor((Date.now() - state.aiRecordStartedAt) / 1000)
+          );
+          el.speakAiRecordBtn.classList.remove("btn-primary");
+          el.speakAiRecordBtn.classList.add("btn-danger");
+          el.speakAiRecordBtn.disabled = false;
+          el.speakAiRecordBtn.textContent = "■ 停止して採点 (" + formatAudioTime(elapsed) + ")";
+        } else if (state.isAiEvaluating) {
+          el.speakAiRecordBtn.classList.remove("btn-danger");
+          el.speakAiRecordBtn.classList.add("btn-primary");
+          el.speakAiRecordBtn.disabled = true;
+          el.speakAiRecordBtn.textContent = "採点中...";
+        } else {
+          el.speakAiRecordBtn.classList.remove("btn-danger");
+          el.speakAiRecordBtn.classList.add("btn-primary");
+          el.speakAiRecordBtn.disabled = false;
+          el.speakAiRecordBtn.textContent = "🎤 録音して採点";
+        }
+      }
+
+      function resetAiSpeakingUI() {
+        state.aiEvalSessionId += 1;
+        state.isAiEvaluating = false;
+        state.aiLastBlob = null;
+        state.aiLastMimeType = "";
+        revokeAiPlaybackUrl();
+        try {
+          el.aiPlaybackAudio.pause();
+          el.aiPlaybackAudio.removeAttribute("src");
+          el.aiPlaybackAudio.load();
+        } catch (err) {
+          // 無視
+        }
+        el.aiRecordingWrap.classList.add("hidden");
+        el.aiRetryEvalBtn.classList.add("hidden");
+        el.aiLoadingBox.classList.add("hidden");
+        el.aiResultSection.classList.add("hidden");
+        updateAiRecordButtonUI();
+      }
+
+      function cancelAiRecording() {
+        clearAiRecordTimer();
+        if (state.aiMediaRecorder && state.isAiRecording) {
+          try {
+            state.aiMediaRecorder.onstop = null;
+            state.aiMediaRecorder.stop();
+          } catch (err) {
+            // 無視
+          }
+        }
+        state.aiMediaRecorder = null;
+        state.aiAudioChunks = [];
+        state.isAiRecording = false;
+        releaseAiMediaStream();
+        updateAiRecordButtonUI();
+      }
+
+      function switchSpeakMode(mode) {
+        if (mode !== "ai" && mode !== "word") return;
+        stopRecognition();
+        state.speakMode = mode;
+
+        var isAi = mode === "ai";
+        el.btnSpeakModeAi.classList.toggle("active", isAi);
+        el.btnSpeakModeAi.setAttribute("aria-pressed", String(isAi));
+        el.btnSpeakModeWord.classList.toggle("active", !isAi);
+        el.btnSpeakModeWord.setAttribute("aria-pressed", String(!isAi));
+
+        el.speakAiArea.classList.toggle("hidden", !isAi);
+        el.speakWordArea.classList.toggle("hidden", isAi);
+
+        if (!isAi) {
+          checkSpeechRecognitionSupport();
+        } else {
+          showSpeakGuide("");
+        }
+      }
+
+      function applyScoreBar(valEl, barEl, score) {
+        var s = Math.max(0, Math.min(100, Math.round(Number(score) || 0)));
+        valEl.textContent = s + "点";
+        barEl.style.width = s + "%";
+        barEl.className = "ai-metric-fill";
+        if (s < 60) {
+          barEl.classList.add("low");
+        } else if (s < 80) {
+          barEl.classList.add("mid");
+        }
+      }
+
+      function renderAiEvaluation(res) {
+        var overall = Math.max(0, Math.min(100, Math.round(Number(res.overallScore) || 0)));
+        el.aiOverallBadge.textContent = "総合 " + overall + "点";
+        el.aiOverallBadge.className = "score-badge";
+        if (overall < 60) {
+          el.aiOverallBadge.classList.add("low");
+        } else if (overall < 80) {
+          el.aiOverallBadge.classList.add("mid");
+        }
+
+        applyScoreBar(el.aiFluencyVal, el.aiFluencyBar, res.fluencyScore);
+        applyScoreBar(el.aiLinkingVal, el.aiLinkingBar, res.linkingScore);
+        applyScoreBar(el.aiPronVal, el.aiPronBar, res.pronunciationScore);
+
+        el.aiGoodList.innerHTML = "";
+        var goods = Array.isArray(res.goodPoints) ? res.goodPoints : [];
+        if (goods.length > 0) {
+          for (var i = 0; i < goods.length; i++) {
+            var li = document.createElement("li");
+            li.textContent = goods[i];
+            el.aiGoodList.appendChild(li);
+          }
+          el.aiGoodCard.classList.remove("hidden");
+        } else {
+          el.aiGoodCard.classList.add("hidden");
+        }
+
+        if (res.linkingNote) {
+          el.aiLinkingText.textContent = res.linkingNote;
+          el.aiLinkingCard.classList.remove("hidden");
+        } else {
+          el.aiLinkingCard.classList.add("hidden");
+        }
+
+        if (res.advice) {
+          el.aiAdviceText.textContent = res.advice;
+          el.aiAdviceCard.classList.remove("hidden");
+        } else {
+          el.aiAdviceCard.classList.add("hidden");
+        }
+
+        if (res.heardSummary) {
+          el.aiHeardNote.textContent = "聞き取れた発話: " + res.heardSummary;
+          el.aiHeardNote.classList.remove("hidden");
+        } else {
+          el.aiHeardNote.classList.add("hidden");
+        }
+
+        el.aiResultSection.classList.remove("hidden");
+        if (overall >= 85) {
+          showToast("✦ なめらかに発音できました！（総合 " + overall + "点）");
+        }
+      }
+
+      function submitAiSpeechEvaluation(blob, mimeType) {
+        var article = getCurrentArticle();
+        var sentence = getCurrentSentence();
+        if (!article || !sentence || !blob) return;
+
+        state.aiEvalSessionId += 1;
+        var currentEvalSession = state.aiEvalSessionId;
+        state.isAiEvaluating = true;
+        showSpeakGuide("");
+        el.aiRetryEvalBtn.classList.add("hidden");
+        el.aiResultSection.classList.add("hidden");
+        el.aiLoadingBox.classList.remove("hidden");
+        updateAiRecordButtonUI();
+
+        var ext = (mimeType || "").indexOf("webm") !== -1 ? "webm" : "m4a";
+        var formData = new FormData();
+        formData.append("audio", blob, "speech." + ext);
+        formData.append("targetText", sentence.text);
+        formData.append("lang", article.langPrefix || state.lang);
+        formData.append("cefr", article.cefr || "");
+
+        fetch(SPEECH_COACH_API_URL, {
+          method: "POST",
+          body: formData
+        })
+          .then(function (res) {
+            return res.json().catch(function () {
+              return {};
+            }).then(function (data) {
+              if (!res.ok || !data || !data.ok || !data.result) {
+                throw new Error((data && data.error) || ("採点サーバーエラー (HTTP " + res.status + ")"));
+              }
+              return data.result;
+            });
+          })
+          .then(function (result) {
+            if (currentEvalSession !== state.aiEvalSessionId) return;
+            state.isAiEvaluating = false;
+            el.aiLoadingBox.classList.add("hidden");
+            updateAiRecordButtonUI();
+            renderAiEvaluation(result);
+          })
+          .catch(function (err) {
+            if (currentEvalSession !== state.aiEvalSessionId) return;
+            state.isAiEvaluating = false;
+            el.aiLoadingBox.classList.add("hidden");
+            el.aiRetryEvalBtn.classList.remove("hidden");
+            updateAiRecordButtonUI();
+            showSpeakGuide((err && err.message) || "AI採点に失敗しました。通信状況を確認のうえ「再採点する」をお試しください。");
+          });
+      }
+
+      function stopAiRecordingAndEvaluate() {
+        if (!state.isAiRecording || !state.aiMediaRecorder) return;
+        clearAiRecordTimer();
+        state.isAiRecording = false;
+        updateAiRecordButtonUI();
+        try {
+          state.aiMediaRecorder.stop();
+        } catch (err) {
+          releaseAiMediaStream();
+        }
+      }
+
+      function startAiRecording() {
+        var sentence = getCurrentSentence();
+        if (!sentence) return;
+
+        if (!navigator.mediaDevices || typeof navigator.mediaDevices.getUserMedia !== "function" || typeof window.MediaRecorder === "undefined") {
+          showSpeakGuide("お使いのブラウザは音声録音（MediaRecorder）に対応していません。「単語チェック」をお試しください。");
+          return;
+        }
+
+        stopAudio();
+        showSpeakGuide("");
+
+        navigator.mediaDevices.getUserMedia({ audio: true })
+          .then(function (stream) {
+            state.aiMediaStream = stream;
+            state.aiAudioChunks = [];
+
+            var preferredMime = pickRecorderMimeType();
+            var recorder = preferredMime
+              ? new window.MediaRecorder(stream, { mimeType: preferredMime })
+              : new window.MediaRecorder(stream);
+
+            state.aiMediaRecorder = recorder;
+            state.isAiRecording = true;
+            state.aiRecordStartedAt = Date.now();
+            el.aiResultSection.classList.add("hidden");
+            el.aiLoadingBox.classList.add("hidden");
+            el.aiRetryEvalBtn.classList.add("hidden");
+            updateAiRecordButtonUI();
+
+            recorder.ondataavailable = function (e) {
+              if (e && e.data && e.data.size > 0) {
+                state.aiAudioChunks.push(e.data);
+              }
+            };
+
+            recorder.onstop = function () {
+              clearAiRecordTimer();
+              releaseAiMediaStream();
+              var actualMime = (recorder.mimeType || preferredMime || "audio/mp4").trim();
+              var blob = new Blob(state.aiAudioChunks, { type: actualMime });
+              state.aiAudioChunks = [];
+              state.aiMediaRecorder = null;
+
+              if (blob.size < 500) {
+                showToast("録音が短すぎました。もう一度はっきり読んでみてください");
+                updateAiRecordButtonUI();
+                return;
+              }
+
+              state.aiLastBlob = blob;
+              state.aiLastMimeType = actualMime;
+              revokeAiPlaybackUrl();
+              state.aiPlaybackUrl = URL.createObjectURL(blob);
+              el.aiPlaybackAudio.src = state.aiPlaybackUrl;
+              el.aiRecordingWrap.classList.remove("hidden");
+
+              submitAiSpeechEvaluation(blob, actualMime);
+            };
+
+            recorder.start();
+
+            state.aiRecordTimer = setInterval(function () {
+              if (!state.isAiRecording) {
+                clearAiRecordTimer();
+                return;
+              }
+              var elapsedSec = (Date.now() - state.aiRecordStartedAt) / 1000;
+              updateAiRecordButtonUI();
+              if (elapsedSec >= AI_RECORD_MAX_SECONDS) {
+                stopAiRecordingAndEvaluate();
+              }
+            }, 250);
+          })
+          .catch(function (err) {
+            releaseAiMediaStream();
+            state.isAiRecording = false;
+            updateAiRecordButtonUI();
+            var name = err && err.name ? String(err.name) : "";
+            if (name === "NotAllowedError" || name === "PermissionDeniedError") {
+              showSpeakGuide("マイクの使用が許可されていません。ブラウザの設定でマイク権限を許可してから再度お試しください。");
+            } else {
+              showSpeakGuide("マイク録音を開始できませんでした。HTTPS環境とマイク接続をご確認ください。");
+            }
+          });
+      }
+
       function stopRecognition() {
+        cancelAiRecording();
         if (state.recognition && state.isRecording) {
           try {
             state.recognition.stop();
@@ -3796,6 +4442,29 @@
         });
         el.speakNextBtn.addEventListener("click", function () {
           moveToSentence(state.sentenceIndex + 1);
+        });
+        el.btnSpeakModeAi.addEventListener("click", function () {
+          switchSpeakMode("ai");
+        });
+        el.btnSpeakModeWord.addEventListener("click", function () {
+          switchSpeakMode("word");
+        });
+        el.speakModelBtnAi.addEventListener("click", function () {
+          stopRecognition();
+          speakAtIndex(state.sentenceIndex, { playAll: false, rate: state.speed });
+        });
+        el.speakAiRecordBtn.addEventListener("click", function () {
+          if (state.isAiEvaluating) return;
+          if (state.isAiRecording) {
+            stopAiRecordingAndEvaluate();
+          } else {
+            startAiRecording();
+          }
+        });
+        el.aiRetryEvalBtn.addEventListener("click", function () {
+          if (state.aiLastBlob && !state.isAiEvaluating) {
+            submitAiSpeechEvaluation(state.aiLastBlob, state.aiLastMimeType);
+          }
         });
         el.speakModelBtn.addEventListener("click", function () {
           stopRecognition();
