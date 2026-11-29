@@ -1687,9 +1687,9 @@
       var activeUtterance = null; // iOS SafariのGCによる再生途中停止を防止
       var playbackSessionId = 0;  // 停止・切替時の古いonend誤発火を防止
       var startWatchTimer = null; // iOS Safariの無音ハング検知・自動リトライ用タイマー
-      var nextSpeakTimer = null;  // 連続再生・cancel後の安全な実行用タイマー
-      var audioCtxUnlocked = false;
-      var sharedAudioCtx = null;
+      var nextSpeakTimer = null;  // 連続再生時の文間インターバル用タイマー
+      var playbackChannelPromoted = false;
+      var SILENT_WAV_DATA_URI = "data:audio/wav;base64,UklGRsQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YaAAAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA";
       var toastTimer = null;
 
       var state = {
@@ -2040,27 +2040,38 @@
       }
 
       /**
-       * iOS Safariのオーディオセッションをユーザー操作内で安全に起動する
+       * HTML5 <audio> の極短無音WAV（0.02秒）を1回だけ再生し、
+       * iOS Safari の音声セッションをメディア再生（Playback）チャンネルへ昇格させる
+       * ※ AudioContext は iOS で speechSynthesis と競合する場合があるため使用しない
        */
-      function unlockIOSAudioSession() {
-        if (audioCtxUnlocked) return;
+      function promoteIOSPlaybackChannel() {
+        if (playbackChannelPromoted) return;
+        playbackChannelPromoted = true;
         try {
-          var AudioCtx = window.AudioContext || window.webkitAudioContext;
-          if (!AudioCtx) return;
-          if (!sharedAudioCtx) {
-            sharedAudioCtx = new AudioCtx();
+          var audio = new window.Audio(SILENT_WAV_DATA_URI);
+          audio.playsInline = true;
+          audio.setAttribute("playsinline", "");
+          audio.muted = false;
+          audio.volume = 0.01;
+          var cleanup = function () {
+            try {
+              audio.pause();
+              audio.removeAttribute("src");
+              audio.load();
+            } catch (e) {
+              // 無視
+            }
+          };
+          audio.addEventListener("ended", cleanup, { once: true });
+          audio.addEventListener("error", cleanup, { once: true });
+          var p = audio.play();
+          if (p && typeof p.catch === "function") {
+            p.catch(function () {
+              playbackChannelPromoted = false;
+            });
           }
-          if (sharedAudioCtx.state === "suspended" && typeof sharedAudioCtx.resume === "function") {
-            sharedAudioCtx.resume();
-          }
-          var buffer = sharedAudioCtx.createBuffer(1, 1, 22050);
-          var source = sharedAudioCtx.createBufferSource();
-          source.buffer = buffer;
-          source.connect(sharedAudioCtx.destination);
-          source.start(0);
-          audioCtxUnlocked = true;
         } catch (err) {
-          // オーディオコンテキスト非対応・制限時はそのままTTSへ進む
+          playbackChannelPromoted = false;
         }
       }
 
@@ -2203,8 +2214,8 @@
           return;
         }
 
-        // ユーザー操作の同期タイミングでiOSオーディオセッションを起動
-        unlockIOSAudioSession();
+        // ユーザー操作の同期タイミングでHTML5 <audio> によるPlaybackチャンネル昇格を実行
+        promoteIOSPlaybackChannel();
 
         playbackSessionId += 1;
         var currentSession = playbackSessionId;
@@ -2219,18 +2230,15 @@
         highlightActiveCard(true);
         updatePlayAllButtonUI();
 
-        // 再生中・待機中のときだけ cancel() を実行（初回停止状態での不要なcancelによるiOS無音バグを防止）
-        var needsCancel = false;
         try {
           if (window.speechSynthesis.paused) {
             window.speechSynthesis.resume();
           }
-          needsCancel = Boolean(window.speechSynthesis.speaking || window.speechSynthesis.pending);
-          if (needsCancel) {
+          if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
             window.speechSynthesis.cancel();
           }
         } catch (err) {
-          needsCancel = false;
+          // 無視
         }
 
         var voiceResult = refreshVoiceStatusUI();
@@ -2363,12 +2371,8 @@
           }
         }
 
-        // 既存再生をキャンセルして切り替える場合のみごく短時間待って競合を回避
-        if (needsCancel && isIOSDevice()) {
-          nextSpeakTimer = setTimeout(executeSpeak, 60);
-        } else {
-          executeSpeak();
-        }
+        // タップのユーザー操作コンテキストを失わないよう常に同期実行する
+        executeSpeak();
       }
 
       /* =====================================================================
