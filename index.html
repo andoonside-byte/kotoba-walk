@@ -1,0 +1,3188 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Kotoba Walk" />
+  <meta name="theme-color" content="#234638" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <title>Kotoba Walk | 毎日ニュース語学学習ノート</title>
+  <style>
+    /* =========================================================================
+       デザインシステム：「暮らしに溶け込む、ちょっと素敵な語学学習ノート」
+       アイボリー × ディープフォレストグリーン × セージ × 温かみのあるイエロー
+       ========================================================================= */
+    :root {
+      --bg: #F8F5EE;
+      --bg-header: rgba(248, 245, 238, 0.94);
+      --surface: #FFFFFF;
+      --surface-cream: #F2ECE0;
+      --surface-butter: #F9F0D8;
+      --surface-tint: #FBF9F4;
+
+      --forest: #234638;
+      --forest-deep: #1A372B;
+      --forest-muted: #355D4D;
+
+      --sage: #76946E;
+      --sage-light: #9AB591;
+      --sage-soft: #EAF0E6;
+      --sage-border: #C8D7C2;
+
+      --ochre: #E9C46A;
+      --ochre-hover: #DFB552;
+      --ochre-deep: #8C6318;
+      --ochre-soft: #FBF3DC;
+      --ochre-border: #E8D29B;
+
+      --slate-blue: #58788A;
+      --slate-blue-soft: #EAF0F3;
+
+      --terracotta: #B9634A;
+      --terracotta-deep: #964B35;
+      --terracotta-soft: #FBECE7;
+      --terracotta-border: #E8C0B3;
+
+      --ink: #222B26;
+      --ink-secondary: #4D5650;
+      --ink-muted: #767D76;
+
+      --hairline: #E5DEC9;
+      --hairline-soft: #EFEAE0;
+
+      --radius-lg: 14px;
+      --radius-md: 10px;
+      --radius-sm: 8px;
+
+      --shadow-paper: 0 2px 12px rgba(35, 70, 56, 0.05);
+      --shadow-player: 0 6px 18px rgba(35, 70, 56, 0.16);
+
+      --font-serif: "Lora", "Hiragino Mincho ProN", "Yu Mincho", Georgia, serif;
+      --font-sans: "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      overscroll-behavior-y: none;
+      line-height: 1.65;
+    }
+
+    button, input, textarea, select {
+      font-family: inherit;
+      touch-action: manipulation;
+    }
+
+    /* iOS Safariの入力時自動ズームを防ぐため16px以上を指定 */
+    textarea, input[type="text"], select {
+      font-size: 16px;
+    }
+
+    /* 文字サイズスケール（小 / 中 / 大） */
+    body.scale-sm {
+      --orig-size: 0.98rem;
+      --ja-size: 0.84rem;
+    }
+    body.scale-md {
+      --orig-size: 1.1rem;
+      --ja-size: 0.91rem;
+    }
+    body.scale-lg {
+      --orig-size: 1.26rem;
+      --ja-size: 1.02rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* =========================================================================
+       上部固定ヘッダー & 深緑プレイヤー帯（コンパクト & 洗練）
+       ========================================================================= */
+    .sticky-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--hairline);
+      padding: max(10px, env(safe-area-inset-top)) 16px 8px;
+    }
+
+    .header-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--sage-soft);
+      border: 1px solid var(--sage-border);
+      color: var(--forest);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-info {
+      min-width: 0;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--forest);
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .level-pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    /* 文字サイズ切替（控えめなクリームピル） */
+    .size-group {
+      display: inline-flex;
+      background: var(--surface-cream);
+      border-radius: 999px;
+      padding: 2px;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+
+    .size-btn {
+      min-width: 32px;
+      min-height: 32px;
+      padding: 0 7px;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .size-btn.active {
+      background: var(--surface);
+      color: var(--forest);
+      box-shadow: 0 1px 2px rgba(35, 70, 56, 0.08);
+    }
+
+    /* 3言語切替（ピル型＋言語ごとの控えめなカラードット） */
+    .lang-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+    }
+
+    .lang-btn {
+      min-height: 44px;
+      padding: 6px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: var(--surface-tint);
+      color: var(--ink-secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease, transform 0.12s ease;
+    }
+
+    .lang-btn:active {
+      transform: scale(0.98);
+    }
+
+    .lang-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .lang-btn[data-lang="en"] .lang-dot { background: var(--sage); }
+    .lang-btn[data-lang="fr"] .lang-dot { background: var(--slate-blue); }
+    .lang-btn[data-lang="es"] .lang-dot { background: var(--terracotta); }
+
+    .lang-btn-text {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      line-height: 1.15;
+    }
+
+    .lang-btn-name {
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .lang-btn-level {
+      font-size: 0.66rem;
+      font-weight: 600;
+      opacity: 0.72;
+    }
+
+    .lang-btn.active {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #FFFFFF;
+    }
+
+    .lang-btn.active .lang-dot {
+      background: var(--ochre);
+    }
+
+    .lang-btn.active .lang-btn-level {
+      opacity: 0.85;
+    }
+
+    /* 深緑のコンパクト・音声プレイヤーユニット */
+    .player-deck {
+      position: relative;
+      overflow: hidden;
+      background: var(--forest);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 10px 12px 9px;
+      box-shadow: var(--shadow-player);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .player-deck-ornament {
+      position: absolute;
+      right: -8px;
+      top: -10px;
+      width: 112px;
+      height: 92px;
+      opacity: 0.08;
+      pointer-events: none;
+    }
+
+    .player-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .player-buttons {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .btn-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      color: #F4F1EA;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.12s;
+    }
+
+    .btn-icon:active {
+      transform: scale(0.95);
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    /* 画面内で自然に目立つ主役の再生ボタン（温かみのあるマスタードイエロー） */
+    .btn-play-all {
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 999px;
+      border: none;
+      background: var(--ochre);
+      color: var(--forest-deep);
+      font-size: 0.88rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+      transition: background 0.18s ease, transform 0.12s ease, box-shadow 0.18s ease;
+    }
+
+    .btn-play-all:hover {
+      background: var(--ochre-hover);
+    }
+
+    .btn-play-all:active {
+      transform: scale(0.97);
+    }
+
+    .btn-play-all.playing {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      animation: softPulse 2.2s ease-in-out infinite;
+    }
+
+    @keyframes softPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(233, 196, 106, 0.35); }
+      50% { box-shadow: 0 0 0 6px rgba(233, 196, 106, 0); }
+    }
+
+    .progress-wrap {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .progress-text {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: rgba(248, 245, 238, 0.82);
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.18);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 25%;
+      border-radius: 999px;
+      background: var(--sage-light);
+      transition: width 0.32s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.3s ease;
+    }
+
+    .progress-fill.completed {
+      background: var(--ochre);
+    }
+
+    /* スリムな速度コントロール行（深緑デッキ内に統合） */
+    .speed-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding-top: 6px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .speed-caption {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: rgba(248, 245, 238, 0.74);
+      flex-shrink: 0;
+    }
+
+    .speed-slider {
+      flex: 1;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      outline: none;
+      margin: 0;
+    }
+
+    .speed-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #FBF9F4;
+      border: 2px solid var(--ochre);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.24);
+      cursor: pointer;
+    }
+
+    .speed-slider::-moz-range-thumb {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: #FBF9F4;
+      border: 2px solid var(--ochre);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.24);
+      cursor: pointer;
+    }
+
+    .speed-reset-btn {
+      min-width: 54px;
+      min-height: 32px;
+      padding: 0 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      color: #FBF9F4;
+      font-size: 0.74rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+
+    .speed-reset-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* 診断用音声ステータス（控えめな1行） */
+    .voice-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.71rem;
+      color: var(--ink-muted);
+      padding: 0 2px;
+    }
+
+    .voice-status-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--sage);
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+
+    .voice-status-dot.loading {
+      background: var(--ochre);
+    }
+
+    .voice-status-dot.warn {
+      background: var(--terracotta);
+    }
+
+    .voice-warning-banner {
+      padding: 10px 12px;
+      border-radius: var(--radius-md);
+      background: var(--ochre-soft);
+      border: 1px solid var(--ochre-border);
+      color: var(--ochre-deep);
+      font-size: 0.78rem;
+      line-height: 1.5;
+    }
+
+    .voice-warning-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .voice-warning-steps {
+      margin: 4px 0 0;
+      padding-left: 18px;
+    }
+
+    /* =========================================================================
+       メインコンテンツ領域（余白とリズム重視・脱全面カード）
+       ========================================================================= */
+    .main-area {
+      padding: 18px 16px max(36px, env(safe-area-inset-bottom));
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    /* 読み込み・エラー通知バナー */
+    .news-status-banner {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--terracotta-soft);
+      border: 1px solid var(--terracotta-border);
+      color: var(--terracotta-deep);
+      font-size: 0.84rem;
+      line-height: 1.55;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .news-status-banner.loading {
+      background: var(--sage-soft);
+      border-color: var(--sage-border);
+      color: var(--forest);
+    }
+
+    .news-retry-btn {
+      align-self: flex-start;
+      min-height: 44px;
+      padding: 8px 16px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--terracotta-border);
+      background: #FFFFFF;
+      color: var(--terracotta-deep);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* =========================================================================
+       雑誌・ノート見出し風の記事ヘッダー（背景に直接配置・枠カードなし）
+       ========================================================================= */
+    .editorial-header {
+      padding: 2px 2px 4px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* 日付切り替えバー（軽やかで控えめ） */
+    .date-nav-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .date-nav-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      background: var(--surface-tint);
+      color: var(--ink-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+    }
+
+    .date-nav-btn:hover:not(:disabled) {
+      background: var(--surface-cream);
+      border-color: var(--sage-border);
+    }
+
+    .date-nav-btn:disabled {
+      opacity: 0.35;
+      cursor: not-allowed;
+    }
+
+    .date-select {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      background: var(--surface);
+      color: var(--forest);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .article-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding-top: 4px;
+    }
+
+    .article-meta-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .article-meta-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-butter);
+      color: var(--ochre-deep);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .article-title {
+      margin: 2px 0 0;
+      font-family: var(--font-serif);
+      font-size: 1.42rem;
+      font-weight: 700;
+      line-height: 1.32;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .article-subtitle {
+      margin: 0;
+      font-size: 0.94rem;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .article-source {
+      font-size: 0.76rem;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .article-source a {
+      color: var(--forest-muted);
+      text-decoration: underline;
+      text-decoration-color: var(--sage-border);
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    .article-source a:hover {
+      color: var(--forest);
+    }
+
+    /* セクション区切り：小さな葉っぱモチーフの雑誌風ディバイダー */
+    .editorial-divider {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 4px;
+      color: var(--sage);
+    }
+
+    .editorial-divider::before,
+    .editorial-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--hairline);
+    }
+
+    /* =========================================================================
+       学習モード切替タブ（下線＋アイコン付きノート見出し風）
+       ========================================================================= */
+    .tab-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--hairline);
+      gap: 4px;
+    }
+
+    .tab-btn {
+      position: relative;
+      min-height: 46px;
+      padding: 8px 6px 10px;
+      border: none;
+      border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: color 0.16s ease, background 0.16s ease;
+    }
+
+    .tab-btn svg {
+      flex-shrink: 0;
+      opacity: 0.72;
+      transition: opacity 0.16s ease;
+    }
+
+    .tab-btn.active {
+      color: var(--forest);
+      font-weight: 700;
+      background: rgba(234, 240, 230, 0.45);
+    }
+
+    .tab-btn.active svg {
+      opacity: 1;
+      color: var(--forest);
+    }
+
+    .tab-btn.active::after {
+      content: "";
+      position: absolute;
+      left: 10px;
+      right: 10px;
+      bottom: -1px;
+      height: 2.5px;
+      border-radius: 999px;
+      background: var(--forest);
+    }
+
+    .tab-panel {
+      display: none;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .tab-panel.active {
+      display: flex;
+    }
+
+    /* =========================================================================
+       タブ1: リスニング（柔らかなノート紙面リスト）
+       ========================================================================= */
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .toggle-btn {
+      min-height: 44px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.16s, border-color 0.16s, color 0.16s;
+    }
+
+    .toggle-btn .toggle-indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--hairline);
+      transition: background 0.16s;
+    }
+
+    .toggle-btn.on {
+      background: var(--sage-soft);
+      border-color: var(--sage-border);
+      color: var(--forest);
+    }
+
+    .toggle-btn.on .toggle-indicator {
+      background: var(--sage);
+    }
+
+    /* 1枚のノート用紙の上に4文を繊細な罫線で並べる */
+    .sentence-list {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-paper);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sentence-card {
+      position: relative;
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid var(--hairline-soft);
+      padding: 18px 18px 18px 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      transition: background 0.18s ease;
+    }
+
+    .sentence-card:last-child {
+      border-bottom: none;
+    }
+
+    .sentence-card:hover {
+      background: rgba(248, 245, 238, 0.6);
+    }
+
+    .sentence-card:active {
+      background: var(--surface-cream);
+    }
+
+    .sentence-card.active {
+      background: rgba(234, 240, 230, 0.52);
+    }
+
+    .sentence-card.active::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: var(--forest);
+    }
+
+    .sentence-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--surface-cream);
+      color: var(--ink-secondary);
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+    }
+
+    .sentence-card.active .sentence-badge {
+      background: var(--forest);
+      color: var(--ochre);
+    }
+
+    body.is-playing-audio .sentence-card.active .sentence-badge {
+      animation: badgeBreath 1.8s ease-in-out infinite;
+    }
+
+    @keyframes badgeBreath {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+    }
+
+    .sentence-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .orig-text {
+      margin: 0;
+      font-size: var(--orig-size);
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.72;
+      letter-spacing: 0.005em;
+      word-break: break-word;
+    }
+
+    .ja-text {
+      margin: 7px 0 0;
+      font-size: var(--ja-size);
+      color: var(--ink-secondary);
+      line-height: 1.65;
+    }
+
+    .masked-text {
+      margin: 2px 0 0;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      font-style: italic;
+    }
+
+    /* =========================================================================
+       共通パーツ（ディクテーション / 発音チェック）
+       ========================================================================= */
+    .step-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .step-label {
+      font-family: var(--font-serif);
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--forest);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .paper-sheet {
+      background: var(--surface);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      box-shadow: var(--shadow-paper);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .row-wrap {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--hairline);
+      background: var(--surface-tint);
+      color: var(--ink);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.15s, border-color 0.15s, transform 0.1s, opacity 0.15s;
+    }
+
+    .btn:active:not(:disabled) {
+      transform: scale(0.98);
+    }
+
+    .btn:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+    }
+
+    .btn-primary {
+      background: var(--forest);
+      border-color: var(--forest);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background: var(--forest-deep);
+    }
+
+    .btn-soft {
+      background: var(--sage-soft);
+      border-color: var(--sage-border);
+      color: var(--forest);
+    }
+
+    .btn-green {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .btn-amber {
+      background: var(--ochre-soft);
+      border-color: var(--ochre-border);
+      color: var(--ochre-deep);
+    }
+
+    .btn-danger {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .dict-textarea {
+      width: 100%;
+      min-height: 112px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      border: 1.5px solid var(--hairline);
+      background: var(--surface-tint);
+      color: var(--ink);
+      line-height: 1.65;
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.16s, background 0.16s;
+    }
+
+    .dict-textarea:focus {
+      border-color: var(--forest);
+      background: var(--surface);
+    }
+
+    .helper-note {
+      font-size: 0.77rem;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .hint-box {
+      padding: 11px 14px;
+      border-radius: var(--radius-md);
+      background: var(--ochre-soft);
+      border: 1px solid var(--ochre-border);
+      color: var(--ochre-deep);
+      font-size: 0.9rem;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .result-section {
+      border-top: 1px solid var(--hairline-soft);
+      padding-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .result-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .score-badge {
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--forest);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .score-badge.mid {
+      background: var(--ochre-soft);
+      color: var(--ochre-deep);
+    }
+
+    .score-badge.low {
+      background: var(--terracotta-soft);
+      color: var(--terracotta-deep);
+    }
+
+    .diff-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 12px;
+      border-radius: var(--radius-md);
+      background: var(--surface-tint);
+      border: 1px solid var(--hairline-soft);
+      line-height: 1.6;
+    }
+
+    .word-ok {
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--sage-soft);
+      color: var(--forest);
+      font-weight: 600;
+    }
+
+    .word-miss {
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--terracotta-soft);
+      color: var(--terracotta-deep);
+      font-weight: 600;
+      text-decoration: underline wavy rgba(185, 99, 74, 0.55);
+      text-underline-offset: 3px;
+    }
+
+    .answer-card {
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: var(--surface-butter);
+      border: 1px solid var(--ochre-border);
+    }
+
+    .answer-caption {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--ochre-deep);
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+
+    /* 発音チェックの音読文ボックス */
+    .speak-prompt-box {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface-tint);
+      border-left: 3px solid var(--sage);
+    }
+
+    .speak-prompt-caption {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--ink-muted);
+      letter-spacing: 0.04em;
+      margin-bottom: 6px;
+    }
+
+    .recognized-card {
+      background: var(--slate-blue-soft);
+      border: 1px solid rgba(88, 120, 138, 0.25);
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+
+    .guide-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--ochre-soft);
+      border: 1px solid var(--ochre-border);
+      color: var(--ochre-deep);
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    .legend-ok { color: var(--forest); font-weight: 700; }
+    .legend-miss { color: var(--terracotta-deep); font-weight: 700; }
+
+    /* =========================================================================
+       ノートの奥付（利用案内・免責・プライバシーの控えめなフッター）
+       ========================================================================= */
+    .notebook-footer {
+      margin-top: 12px;
+      padding-top: 18px;
+      border-top: 1px dashed var(--hairline);
+      color: var(--ink-muted);
+      font-size: 0.74rem;
+      line-height: 1.65;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .notebook-footer-title {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      color: var(--ink-secondary);
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* トースト通知 */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: max(20px, env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(6px);
+      background: rgba(35, 70, 56, 0.95);
+      color: #FBF9F4;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 60;
+      max-width: 92vw;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(26, 55, 43, 0.22);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 440px) {
+      .article-title {
+        font-size: 1.28rem;
+      }
+      .btn-play-all {
+        padding: 0 14px;
+        font-size: 0.84rem;
+      }
+      .tab-btn {
+        flex-direction: column;
+        gap: 3px;
+        padding: 7px 2px 9px;
+        font-size: 0.73rem;
+        white-space: nowrap;
+      }
+    }
+  </style>
+</head>
+<body class="scale-md">
+
+  <!-- =======================================================================
+       上部固定ヘッダー & 深緑プレイヤー帯
+       ======================================================================= -->
+  <header class="sticky-header">
+    <div class="container header-stack">
+      <!-- ブランド名 & 文字サイズ切替 -->
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <!-- 小さな開いたノートと葉っぱのエンブレム -->
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 6.5C4.8 5.2 8.2 5.2 12 7c3.8-1.8 7.2-1.8 10-0.5v11.8c-2.8-1.2-6.2-1.2-10 0.7-3.8-1.9-7.2-1.9-10-0.7V6.5z"></path>
+              <path d="M12 7v12"></path>
+            </svg>
+          </div>
+          <div class="brand-info">
+            <h1 class="brand-title" id="headerTitle">Kotoba Walk</h1>
+            <span class="level-pill" id="headerLevel">英語 • CEFR A2-B1</span>
+          </div>
+        </div>
+
+        <div class="size-group" role="group" aria-label="文字サイズ">
+          <button type="button" class="size-btn" data-scale="sm">小</button>
+          <button type="button" class="size-btn active" data-scale="md">中</button>
+          <button type="button" class="size-btn" data-scale="lg">大</button>
+        </div>
+      </div>
+
+      <!-- 3言語切替ピル -->
+      <div class="lang-switcher" role="group" aria-label="言語選択">
+        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">
+          <span class="lang-dot" aria-hidden="true"></span>
+          <span class="lang-btn-text">
+            <span class="lang-btn-name">英語</span>
+            <span class="lang-btn-level">A2-B1</span>
+          </span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">
+          <span class="lang-dot" aria-hidden="true"></span>
+          <span class="lang-btn-text">
+            <span class="lang-btn-name">フランス語</span>
+            <span class="lang-btn-level">B1-B2</span>
+          </span>
+        </button>
+        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">
+          <span class="lang-dot" aria-hidden="true"></span>
+          <span class="lang-btn-text">
+            <span class="lang-btn-name">スペイン語</span>
+            <span class="lang-btn-level">A1-A2</span>
+          </span>
+        </button>
+      </div>
+
+      <!-- 深緑の音声プレイヤー帯（再生・進捗・速度をスリムに一体化） -->
+      <div class="player-deck">
+        <svg class="player-deck-ornament" viewBox="0 0 120 100" fill="none" aria-hidden="true">
+          <path d="M98 10C65 18 46 42 42 86" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M58 58C42 46 38 28 50 18C62 28 66 44 58 58Z" fill="#FFFFFF"/>
+          <path d="M74 38C86 24 102 22 110 34C98 44 84 46 74 38Z" fill="#FFFFFF"/>
+        </svg>
+
+        <div class="player-row">
+          <div class="player-buttons">
+            <button type="button" id="btnTopPrev" class="btn-icon" aria-label="前の文" title="前の文">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6"></polyline>
+              </svg>
+            </button>
+
+            <button type="button" id="btnPlayAll" class="btn-play-all" aria-label="全体再生または停止">
+              <span id="playAllIcon">▶</span>
+              <span id="playAllLabel">全体再生</span>
+            </button>
+
+            <button type="button" id="btnTopNext" class="btn-icon" aria-label="次の文" title="次の文">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6"></polyline>
+              </svg>
+            </button>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-text" id="topProgressText">1 / 4</div>
+            <div class="progress-track">
+              <div class="progress-fill" id="topProgressFill"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="speed-row">
+          <span class="speed-caption">速度</span>
+          <input
+            type="range"
+            id="speedSlider"
+            class="speed-slider"
+            min="0.50"
+            max="1.50"
+            step="0.05"
+            value="1.00"
+            aria-label="再生速度"
+          />
+          <button
+            type="button"
+            id="btnSpeedReset"
+            class="speed-reset-btn"
+            title="タップして1.00xにリセット"
+            aria-label="現在の再生速度（タップで1.00倍にリセット）"
+          >1.00x</button>
+        </div>
+      </div>
+
+      <!-- 診断用：実際に自動選択された音声名の控えめな表示 -->
+      <div class="voice-status-bar" aria-live="polite">
+        <span id="voiceStatusText">
+          <span class="voice-status-dot loading"></span>音声を確認中...
+        </span>
+      </div>
+
+      <!-- 対象言語の音声が端末にない場合のみ表示される案内バナー -->
+      <div id="voiceWarningBanner" class="voice-warning-banner hidden" role="status"></div>
+    </div>
+  </header>
+
+  <!-- =======================================================================
+       メインコンテンツ
+       ======================================================================= -->
+  <main class="container main-area">
+    <!-- 読み込み・エラー通知バナー -->
+    <div id="newsStatusBanner" class="news-status-banner loading" role="status" aria-live="polite">
+      ニュースデータを読み込み中...
+    </div>
+
+    <!-- 雑誌・ノート見出し風の記事ヘッダー（背景に直接配置） -->
+    <section class="editorial-header">
+      <div class="date-nav-bar" role="group" aria-label="ニュースの日付切り替え">
+        <button type="button" id="btnDatePrev" class="date-nav-btn" aria-label="前の日のニュース" title="前の日のニュース" disabled>◀ 前日</button>
+        <select id="dateSelect" class="date-select" aria-label="ニュースの日付を選択" disabled>
+          <option value="">読み込み中...</option>
+        </select>
+        <button type="button" id="btnDateNext" class="date-nav-btn" aria-label="次の日のニュース" title="次の日のニュース" disabled>翌日 ▶</button>
+      </div>
+
+      <div class="article-meta">
+        <span class="article-meta-left">
+          <span class="article-meta-badge">DAILY NOTE</span>
+          <span id="articleDate">----</span>
+        </span>
+        <span id="articleStats">--語 • --文</span>
+      </div>
+
+      <h2 class="article-title" id="articleTitle">ニュースを読み込み中...</h2>
+      <p class="article-subtitle" id="articleTitleJa"></p>
+      <div id="articleSource" class="article-source hidden"></div>
+
+      <div class="editorial-divider" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+          <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3つの学習モード切替タブ（アイコン＋下線付きノート見出し） -->
+    <nav class="tab-bar" role="tablist" aria-label="学習モード">
+      <button type="button" role="tab" class="tab-btn active" data-tab="listening" aria-selected="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+          <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+        </svg>
+        <span>リスニング</span>
+      </button>
+      <button type="button" role="tab" class="tab-btn" data-tab="dictation" aria-selected="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 20h9"></path>
+          <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"></path>
+        </svg>
+        <span>ディクテーション</span>
+      </button>
+      <button type="button" role="tab" class="tab-btn" data-tab="speaking" aria-selected="false">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"></path>
+          <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+          <line x1="12" x2="12" y1="19" y2="22"></line>
+        </svg>
+        <span>発音チェック</span>
+      </button>
+    </nav>
+
+    <!-- =====================================================================
+         タブ1: リスニング（初期状態から原文・和訳ともにON）
+         ===================================================================== -->
+    <section id="panel-listening" class="tab-panel active">
+      <div class="toggle-row">
+        <button type="button" id="btnToggleOrig" class="toggle-btn on" aria-pressed="true">
+          <span class="toggle-indicator" aria-hidden="true"></span>
+          <span>原文:</span>
+          <strong id="labelToggleOrig">ON</strong>
+        </button>
+        <button type="button" id="btnToggleJa" class="toggle-btn on" aria-pressed="true">
+          <span class="toggle-indicator" aria-hidden="true"></span>
+          <span>和訳:</span>
+          <strong id="labelToggleJa">ON</strong>
+        </button>
+      </div>
+
+      <div id="sentenceList" class="sentence-list"></div>
+    </section>
+
+    <!-- =====================================================================
+         タブ2: ディクテーション
+         ===================================================================== -->
+    <section id="panel-dictation" class="tab-panel">
+      <div class="step-nav">
+        <button type="button" id="dictPrevBtn" class="btn">← 前の文</button>
+        <span id="dictProgress" class="step-label">1 / 4</span>
+        <button type="button" id="dictNextBtn" class="btn">次の文 →</button>
+      </div>
+
+      <div class="paper-sheet">
+        <div class="grid-2">
+          <button type="button" id="dictPlayBtn" class="btn btn-primary">▶ この文を再生</button>
+          <button type="button" id="dictSlowBtn" class="btn btn-soft">ゆっくり (0.75x)</button>
+        </div>
+
+        <div id="dictHintBox" class="hint-box hidden"></div>
+
+        <textarea
+          id="dictInput"
+          class="dict-textarea"
+          placeholder="聞こえた文章を入力してください..."
+          autocomplete="off"
+          autocorrect="off"
+          autocapitalize="off"
+          spellcheck="false"
+        ></textarea>
+        <div class="helper-note">※ 大文字・小文字、句読点、アクセント記号の省略は柔軟に正解として判定します。</div>
+
+        <div class="row-wrap">
+          <button type="button" id="dictHintBtn" class="btn btn-amber">1語ヒント</button>
+          <button type="button" id="dictClearBtn" class="btn">クリア</button>
+          <button type="button" id="dictCheckBtn" class="btn btn-green" style="flex:1;">答え合わせ</button>
+        </div>
+
+        <div id="dictResultSection" class="result-section hidden">
+          <div class="result-top">
+            <strong style="font-size:0.9rem;">判定結果</strong>
+            <span id="dictScoreBadge" class="score-badge">正答率 100%</span>
+          </div>
+          <div class="helper-note">
+            <span class="legend-ok">緑＝正解</span> /
+            <span class="legend-miss">テラコッタ＝誤り・抜け</span>
+          </div>
+          <div id="dictDiffBox" class="diff-box"></div>
+          <div class="answer-card">
+            <div class="answer-caption">正解の原文と日本語訳</div>
+            <p id="dictAnswerOrig" class="orig-text"></p>
+            <p id="dictAnswerJa" class="ja-text"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         タブ3: 発音チェック
+         ===================================================================== -->
+    <section id="panel-speaking" class="tab-panel">
+      <div class="step-nav">
+        <button type="button" id="speakPrevBtn" class="btn">← 前の文</button>
+        <span id="speakProgress" class="step-label">1 / 4</span>
+        <button type="button" id="speakNextBtn" class="btn">次の文 →</button>
+      </div>
+
+      <div id="speakGuideBox" class="guide-box hidden"></div>
+
+      <div class="paper-sheet">
+        <div class="speak-prompt-box">
+          <div class="speak-prompt-caption">音読する文</div>
+          <p id="speakTargetOrig" class="orig-text"></p>
+          <p id="speakTargetJa" class="ja-text"></p>
+        </div>
+
+        <div class="grid-2">
+          <button type="button" id="speakModelBtn" class="btn btn-soft">お手本を再生</button>
+          <button type="button" id="speakMicBtn" class="btn btn-primary">🎤 マイクで音読開始</button>
+        </div>
+
+        <div id="speakRecognizedWrap" class="recognized-card hidden">
+          <div style="font-size:0.74rem; font-weight:700; color:var(--ink-muted); margin-bottom:4px;">認識されたテキスト</div>
+          <div id="speakRecognizedText"></div>
+        </div>
+
+        <div id="speakResultSection" class="result-section hidden">
+          <div class="result-top">
+            <strong style="font-size:0.9rem;">発音チェック結果</strong>
+            <span id="speakScoreBadge" class="score-badge">一致率 0%</span>
+          </div>
+          <div class="helper-note">
+            <span class="legend-ok">緑＝認識OK</span> /
+            <span class="legend-miss">テラコッタ＝要確認</span>
+          </div>
+          <div id="speakDiffBox" class="diff-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ノートの奥付（利用案内・免責・プライバシー表記） -->
+    <footer class="notebook-footer" aria-label="利用案内とプライバシー">
+      <div class="notebook-footer-title">Kotoba Walk — Daily Language Notebook</div>
+      <div>
+        <strong>利用案内・免責：</strong>掲載ニュースは各メディアの公開トピックをもとにAIが語学学習用に書き起こした4文教材です。事実の正確性・最新性は参考元メディアにてご確認ください。
+      </div>
+      <div>
+        <strong>プライバシー：</strong>言語設定・文字サイズ・再生速度や学習時の入力内容はすべてお使いの端末ブラウザ内のみで処理・保存され、外部サーバーへ個人情報を収集・送信することはありません。
+      </div>
+    </footer>
+  </main>
+
+  <!-- トースト通知 -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         1. 外部ニュースデータ設定（data/news/index.json & YYYY-MM-DD.json）
+         ===================================================================== */
+      var NEWS_DATA_BASE = "./data/news";
+      var LANG_META = {
+        en: {
+          langPrefix: "en",
+          langCode: "en-US",
+          langLabel: "英語",
+          cefr: "A2-B1",
+          placeholder: "聞こえた英文をここに入力してください..."
+        },
+        fr: {
+          langPrefix: "fr",
+          langCode: "fr-FR",
+          langLabel: "フランス語",
+          cefr: "B1-B2",
+          placeholder: "聞こえたフランス語をここに入力してください..."
+        },
+        es: {
+          langPrefix: "es",
+          langCode: "es-ES",
+          langLabel: "スペイン語",
+          cefr: "A1-A2",
+          placeholder: "聞こえたスペイン語をここに入力してください..."
+        }
+      };
+
+      // 現在表示中の日付の記事データ（外部JSONから読み込み）
+      var ARTICLES = {};
+      // 読み込み済み日付のメモリキャッシュ（過去記事切り替え高速化用）
+      var newsCache = {};
+
+      /* =====================================================================
+         2. 音声自動選択設定（日本語・ノベルティ音声除外 + ネイティブ優先）
+         ===================================================================== */
+      var STORAGE_KEYS = {
+        lang: "kotoba_walk_lang_v1",
+        scale: "kotoba_walk_scale_v1",
+        speed: "kotoba_walk_speed_v1"
+      };
+
+      var PREFERRED_NAMES = {
+        en: [
+          "samantha", "daniel", "karen", "moira",
+          "google us english", "google uk english"
+        ],
+        fr: [
+          "thomas", "audrey", "aurelie", "aurélie", "marie",
+          "amelie", "amélie", "google français", "google french",
+          "flo", "eddy", "reed", "rocko", "sandy", "shelley"
+        ],
+        es: [
+          "mónica", "monica", "paulina", "jorge", "marisol",
+          "google español", "google spanish"
+        ]
+      };
+
+      var PREFERRED_REGIONS = {
+        en: ["en-us", "en-gb", "en-au", "en-ie"],
+        fr: ["fr-fr", "fr-ca", "fr-be", "fr-ch", "fr"],
+        es: ["es-es", "es-mx", "es-us", "es-419", "es"]
+      };
+
+      var QUALITY_KEYWORDS = ["enhanced", "premium", "siri", "natural", "google"];
+
+      // 日本語音声の厳格除外キーワード
+      var JAPANESE_NAME_KEYWORDS = [
+        "kyoko", "otoya", "hattori", "o-ren", "japanese", "日本"
+      ];
+
+      // macOS / iOS のノベルティ特殊音声除外リスト
+      var NOVELTY_VOICE_KEYWORDS = [
+        "albert", "bad news", "bahh", "bells", "boing", "bubbles",
+        "cellos", "good news", "jester", "organ", "superstar",
+        "trinoids", "whisper", "wobble", "zarvox"
+      ];
+
+      /* =====================================================================
+         3. アプリケーション状態 & GC防止用グローバル参照
+         ===================================================================== */
+      var activeUtterance = null; // iOS SafariのGCによる再生途中停止を防止
+      var playbackSessionId = 0;  // 停止・切替時の古いonend誤発火を防止
+      var toastTimer = null;
+
+      var state = {
+        lang: "en",
+        sentenceIndex: 0,
+        tab: "listening",
+        showOrig: true, // リスニング初期状態：原文表示ON
+        showJa: true,   // リスニング初期状態：和訳表示ON
+        scale: "md",
+        speed: 1.0,
+
+        // 外部JSONニュース管理状態
+        availableDates: [],
+        latestDate: "",
+        currentDate: "",
+        isNewsLoaded: false,
+        isLoadingNews: false,
+
+        isPlaying: false,
+        isPlayAll: false,
+
+        hintWordCount: 0,
+
+        recognition: null,
+        isRecording: false,
+        finalTranscript: "",
+        interimTranscript: ""
+      };
+
+      /* =====================================================================
+         4. DOM要素キャッシュ
+         ===================================================================== */
+      var el = {
+        headerTitle: document.getElementById("headerTitle"),
+        headerLevel: document.getElementById("headerLevel"),
+        sizeBtns: document.querySelectorAll(".size-btn"),
+        langBtns: document.querySelectorAll(".lang-btn"),
+
+        btnTopPrev: document.getElementById("btnTopPrev"),
+        btnPlayAll: document.getElementById("btnPlayAll"),
+        playAllIcon: document.getElementById("playAllIcon"),
+        playAllLabel: document.getElementById("playAllLabel"),
+        btnTopNext: document.getElementById("btnTopNext"),
+        topProgressText: document.getElementById("topProgressText"),
+        topProgressFill: document.getElementById("topProgressFill"),
+
+        speedSlider: document.getElementById("speedSlider"),
+        btnSpeedReset: document.getElementById("btnSpeedReset"),
+        voiceStatusText: document.getElementById("voiceStatusText"),
+        voiceWarningBanner: document.getElementById("voiceWarningBanner"),
+
+        newsStatusBanner: document.getElementById("newsStatusBanner"),
+        btnDatePrev: document.getElementById("btnDatePrev"),
+        dateSelect: document.getElementById("dateSelect"),
+        btnDateNext: document.getElementById("btnDateNext"),
+        articleDate: document.getElementById("articleDate"),
+        articleStats: document.getElementById("articleStats"),
+        articleTitle: document.getElementById("articleTitle"),
+        articleTitleJa: document.getElementById("articleTitleJa"),
+        articleSource: document.getElementById("articleSource"),
+
+        tabBtns: document.querySelectorAll(".tab-btn"),
+        panels: {
+          listening: document.getElementById("panel-listening"),
+          dictation: document.getElementById("panel-dictation"),
+          speaking: document.getElementById("panel-speaking")
+        },
+
+        btnToggleOrig: document.getElementById("btnToggleOrig"),
+        labelToggleOrig: document.getElementById("labelToggleOrig"),
+        btnToggleJa: document.getElementById("btnToggleJa"),
+        labelToggleJa: document.getElementById("labelToggleJa"),
+        sentenceList: document.getElementById("sentenceList"),
+
+        dictPrevBtn: document.getElementById("dictPrevBtn"),
+        dictNextBtn: document.getElementById("dictNextBtn"),
+        dictProgress: document.getElementById("dictProgress"),
+        dictPlayBtn: document.getElementById("dictPlayBtn"),
+        dictSlowBtn: document.getElementById("dictSlowBtn"),
+        dictHintBox: document.getElementById("dictHintBox"),
+        dictInput: document.getElementById("dictInput"),
+        dictHintBtn: document.getElementById("dictHintBtn"),
+        dictClearBtn: document.getElementById("dictClearBtn"),
+        dictCheckBtn: document.getElementById("dictCheckBtn"),
+        dictResultSection: document.getElementById("dictResultSection"),
+        dictScoreBadge: document.getElementById("dictScoreBadge"),
+        dictDiffBox: document.getElementById("dictDiffBox"),
+        dictAnswerOrig: document.getElementById("dictAnswerOrig"),
+        dictAnswerJa: document.getElementById("dictAnswerJa"),
+
+        speakPrevBtn: document.getElementById("speakPrevBtn"),
+        speakNextBtn: document.getElementById("speakNextBtn"),
+        speakProgress: document.getElementById("speakProgress"),
+        speakGuideBox: document.getElementById("speakGuideBox"),
+        speakTargetOrig: document.getElementById("speakTargetOrig"),
+        speakTargetJa: document.getElementById("speakTargetJa"),
+        speakModelBtn: document.getElementById("speakModelBtn"),
+        speakMicBtn: document.getElementById("speakMicBtn"),
+        speakRecognizedWrap: document.getElementById("speakRecognizedWrap"),
+        speakRecognizedText: document.getElementById("speakRecognizedText"),
+        speakResultSection: document.getElementById("speakResultSection"),
+        speakScoreBadge: document.getElementById("speakScoreBadge"),
+        speakDiffBox: document.getElementById("speakDiffBox"),
+
+        toast: document.getElementById("toast")
+      };
+
+      /* =====================================================================
+         5. 安全なユーティリティ関数
+         ===================================================================== */
+      function safeGetStorage(key, fallback) {
+        try {
+          var val = window.localStorage.getItem(key);
+          return val !== null ? val : fallback;
+        } catch (err) {
+          return fallback;
+        }
+      }
+
+      function safeSetStorage(key, value) {
+        try {
+          window.localStorage.setItem(key, String(value));
+        } catch (err) {
+          // プライベートブラウズ等の制限時は無視して継続
+        }
+      }
+
+      function showToast(msg) {
+        el.toast.textContent = msg;
+        el.toast.classList.add("show");
+        if (toastTimer) {
+          clearTimeout(toastTimer);
+        }
+        toastTimer = setTimeout(function () {
+          el.toast.classList.remove("show");
+        }, 2000);
+      }
+
+      function getCurrentArticle() {
+        if (!state.isNewsLoaded) return null;
+        return ARTICLES[state.lang] || ARTICLES.en || null;
+      }
+
+      function getCurrentLangMeta() {
+        return LANG_META[state.lang] || LANG_META.en;
+      }
+
+      function getCurrentSentence() {
+        var article = getCurrentArticle();
+        if (!article || !article.sentences || !article.sentences.length) return null;
+        return article.sentences[state.sentenceIndex] || article.sentences[0];
+      }
+
+      function getLocalTodayString() {
+        var now = new Date();
+        var y = now.getFullYear();
+        var m = String(now.getMonth() + 1).padStart(2, "0");
+        var d = String(now.getDate()).padStart(2, "0");
+        return y + "-" + m + "-" + d;
+      }
+
+      function isSafeHttpUrl(url) {
+        return typeof url === "string" && /^https?:\/\//i.test(url.trim());
+      }
+
+      function countTotalWords(sentences) {
+        var count = 0;
+        for (var i = 0; i < sentences.length; i++) {
+          var words = String(sentences[i].text || "").trim().split(/\s+/).filter(Boolean);
+          count += words.length;
+        }
+        return count;
+      }
+
+      // 言語コード正規化（例: "fr_FR" -> "fr-fr"）
+      function normalizeLangTag(tag) {
+        return String(tag || "").toLowerCase().replace(/_/g, "-").trim();
+      }
+
+      /* =====================================================================
+         6. 音声自動選択エンジン（フランス語日本語読みバグ徹底対策）
+         ===================================================================== */
+      function isTTSSupported() {
+        try {
+          return typeof window !== "undefined" &&
+            "speechSynthesis" in window &&
+            typeof window.SpeechSynthesisUtterance === "function";
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function isJapaneseVoice(voice) {
+        if (!voice) return true;
+        var vLang = normalizeLangTag(voice.lang);
+        var vName = String(voice.name || "").toLowerCase();
+
+        if (vLang === "ja" || vLang.indexOf("ja-") === 0) {
+          return true;
+        }
+        for (var i = 0; i < JAPANESE_NAME_KEYWORDS.length; i++) {
+          if (vName.indexOf(JAPANESE_NAME_KEYWORDS[i]) !== -1) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function isNoveltyVoice(voice) {
+        if (!voice) return false;
+        var vName = String(voice.name || "").toLowerCase();
+        for (var i = 0; i < NOVELTY_VOICE_KEYWORDS.length; i++) {
+          if (vName.indexOf(NOVELTY_VOICE_KEYWORDS[i]) !== -1) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      function scoreVoice(voice, prefix) {
+        var vName = String(voice.name || "").toLowerCase();
+        var vLang = normalizeLangTag(voice.lang);
+        var score = 0;
+
+        // 1. 言語別の推奨話者名を高評価
+        var preferredList = PREFERRED_NAMES[prefix] || [];
+        for (var i = 0; i < preferredList.length; i++) {
+          if (vName.indexOf(preferredList[i]) !== -1) {
+            score += 1200 - i * 35;
+            break;
+          }
+        }
+
+        // 2. 高品質音声キーワード（Siri / Enhanced / Premium / Google 等）
+        for (var q = 0; q < QUALITY_KEYWORDS.length; q++) {
+          if (vName.indexOf(QUALITY_KEYWORDS[q]) !== -1) {
+            score += 300;
+          }
+        }
+
+        // 3. 優先リージョン（例: frなら fr-fr 最優先、次に fr-ca / fr-be / fr-ch / fr）
+        var regions = PREFERRED_REGIONS[prefix] || [];
+        var regionMatched = false;
+        for (var r = 0; r < regions.length; r++) {
+          if (vLang === regions[r]) {
+            score += 260 - r * 35;
+            regionMatched = true;
+            break;
+          }
+        }
+        if (!regionMatched && vLang.indexOf(prefix + "-") === 0) {
+          score += 80;
+        }
+
+        // 4. ローカル音声にわずかに加点（オフライン・低遅延）
+        if (voice.localService) {
+          score += 20;
+        }
+
+        // 5. 万が一ノベルティ音声が候補に紛れた場合は大幅減点
+        if (isNoveltyVoice(voice)) {
+          score -= 5000;
+        }
+
+        return score;
+      }
+
+      /**
+       * window.speechSynthesis.getVoices() から対象言語の最適なネイティブ音声を選定
+       */
+      function selectBestVoiceForArticle(article) {
+        if (!isTTSSupported()) {
+          return { voice: null, deviceVoiceCount: 0, supported: false };
+        }
+
+        var voices = [];
+        try {
+          voices = window.speechSynthesis.getVoices() || [];
+        } catch (err) {
+          return { voice: null, deviceVoiceCount: 0, supported: true };
+        }
+
+        if (!voices.length) {
+          return { voice: null, deviceVoiceCount: 0, supported: true };
+        }
+
+        var prefix = normalizeLangTag(article.langPrefix);
+        var normalCandidates = [];
+        var noveltyFallback = [];
+
+        for (var i = 0; i < voices.length; i++) {
+          var v = voices[i];
+          // 日本語音声は絶対に除外
+          if (!v || isJapaneseVoice(v)) {
+            continue;
+          }
+
+          var vLang = normalizeLangTag(v.lang);
+          var matchesPrefix = (vLang === prefix || vLang.indexOf(prefix + "-") === 0);
+          if (!matchesPrefix) {
+            continue;
+          }
+
+          if (isNoveltyVoice(v)) {
+            noveltyFallback.push(v);
+          } else {
+            normalCandidates.push(v);
+          }
+        }
+
+        // 通常音声があればそちらのみを使用（ノベルティ音声を完全除外）
+        var pool = normalCandidates.length > 0 ? normalCandidates : noveltyFallback;
+        if (!pool.length) {
+          return { voice: null, deviceVoiceCount: voices.length, supported: true };
+        }
+
+        pool.sort(function (a, b) {
+          var diff = scoreVoice(b, prefix) - scoreVoice(a, prefix);
+          if (diff !== 0) return diff;
+          return String(a.name || "").localeCompare(String(b.name || ""));
+        });
+
+        return { voice: pool[0], deviceVoiceCount: voices.length, supported: true };
+      }
+
+      /**
+       * 診断用音声ステータス表示 & 音声未インストール時の案内バナーを更新
+       */
+      function refreshVoiceStatusUI() {
+        var article = getCurrentArticle() || getCurrentLangMeta();
+        var result = selectBestVoiceForArticle(article);
+
+        if (!result.supported) {
+          el.voiceStatusText.innerHTML =
+            '<span class="voice-status-dot warn"></span>音声読み上げ非対応ブラウザ';
+          el.voiceWarningBanner.innerHTML =
+            '<div class="voice-warning-title">音声読み上げ機能を利用できません</div>' +
+            '<div>お使いのブラウザは Web Speech API に対応していません。Safari または Chrome の最新版でお試しください。</div>';
+          el.voiceWarningBanner.classList.remove("hidden");
+          return result;
+        }
+
+        if (result.voice) {
+          var vName = result.voice.name || "Native Voice";
+          var vLang = result.voice.lang || article.langCode;
+          el.voiceStatusText.innerHTML = "";
+
+          var dot = document.createElement("span");
+          dot.className = "voice-status-dot";
+          el.voiceStatusText.appendChild(dot);
+          el.voiceStatusText.appendChild(
+            document.createTextNode("音声: " + vName + " (" + vLang + ")")
+          );
+
+          el.voiceWarningBanner.classList.add("hidden");
+          el.voiceWarningBanner.innerHTML = "";
+          return result;
+        }
+
+        if (result.deviceVoiceCount === 0) {
+          el.voiceStatusText.innerHTML =
+            '<span class="voice-status-dot loading"></span>音声リストを読み込み中...（再生時に自動選択）';
+          el.voiceWarningBanner.classList.add("hidden");
+          return result;
+        }
+
+        // 端末の getVoices() に該当言語の音声が1つも存在しない場合
+        el.voiceStatusText.innerHTML = "";
+        var warnDot = document.createElement("span");
+        warnDot.className = "voice-status-dot warn";
+        el.voiceStatusText.appendChild(warnDot);
+        el.voiceStatusText.appendChild(
+          document.createTextNode("音声: " + article.langLabel + "（" + article.langPrefix + "系）の音声が端末にありません")
+        );
+
+        el.voiceWarningBanner.innerHTML =
+          '<div class="voice-warning-title">⚠ ' + article.langLabel + '音声が端末にないため、日本語音声で代替される状態です</div>' +
+          '<div>自然なネイティブ発音で聞くには、端末に' + article.langLabel + 'の音声を追加してください：</div>' +
+          '<ul class="voice-warning-steps">' +
+            '<li><strong>iOS / iPadOS：</strong>設定 ＞ アクセシビリティ ＞ 読み上げコンテンツ ＞ 声 ＞ ' + article.langLabel + '</li>' +
+            '<li><strong>macOS：</strong>システム設定 ＞ アクセシビリティ ＞ 読み上げコンテンツ ＞ システムの声 ＞ ' + article.langLabel + '</li>' +
+          '</ul>';
+        el.voiceWarningBanner.classList.remove("hidden");
+        return result;
+      }
+
+      function updatePlayAllButtonUI() {
+        document.body.classList.toggle("is-playing-audio", state.isPlaying);
+        if (state.isPlaying && state.isPlayAll) {
+          el.btnPlayAll.classList.add("playing");
+          el.playAllIcon.textContent = "■";
+          el.playAllLabel.textContent = "停止";
+        } else {
+          el.btnPlayAll.classList.remove("playing");
+          el.playAllIcon.textContent = "▶";
+          el.playAllLabel.textContent = "全体再生";
+        }
+      }
+
+      function stopAudio() {
+        playbackSessionId += 1;
+        state.isPlaying = false;
+        state.isPlayAll = false;
+        activeUtterance = null;
+
+        if (isTTSSupported()) {
+          try {
+            window.speechSynthesis.cancel();
+          } catch (err) {
+            // 無視
+          }
+        }
+        updatePlayAllButtonUI();
+      }
+
+      /**
+       * 指定した文を読み上げる（Safari/Chromeの日本語フォールバック徹底防止）
+       */
+      function speakAtIndex(index, options) {
+        var opts = options || {};
+        var playAll = Boolean(opts.playAll);
+        var rate = typeof opts.rate === "number" ? opts.rate : state.speed;
+
+        if (!isTTSSupported()) {
+          refreshVoiceStatusUI();
+          return;
+        }
+
+        var article = getCurrentArticle();
+        if (!article || !article.sentences || index < 0 || index >= article.sentences.length) {
+          stopAudio();
+          return;
+        }
+
+        playbackSessionId += 1;
+        var currentSession = playbackSessionId;
+
+        state.sentenceIndex = index;
+        state.isPlaying = true;
+        state.isPlayAll = playAll;
+        el.topProgressFill.classList.remove("completed");
+
+        updateProgressUI();
+        highlightActiveCard(true);
+        updatePlayAllButtonUI();
+
+        try {
+          if (window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+          }
+          window.speechSynthesis.cancel();
+        } catch (err) {
+          // 無視
+        }
+
+        var sentence = article.sentences[index];
+        var utterance = new window.SpeechSynthesisUtterance(sentence.text);
+        utterance.rate = rate;
+        utterance.pitch = 1.0;
+
+        // 再生直前に毎回 getVoices() を再取得して最適音声を選定
+        var voiceResult = refreshVoiceStatusUI();
+        var selectedVoice = voiceResult.voice;
+
+        if (selectedVoice && !isJapaneseVoice(selectedVoice)) {
+          // 最重要対策：voice と、そのvoice自身が持つ lang 文字列をそのまま代入する
+          // （例: fr-FR と fr_FR / fr-CA の不一致によるSafariの日本語フォールバックを防止）
+          utterance.voice = selectedVoice;
+          utterance.lang = selectedVoice.lang || article.langCode;
+        } else {
+          utterance.lang = article.langCode;
+        }
+
+        // ガベージコレクションによる途中停止を防ぐためグローバル変数に保持
+        activeUtterance = utterance;
+
+        utterance.onend = function () {
+          if (currentSession !== playbackSessionId) return;
+
+          if (state.isPlayAll && state.sentenceIndex + 1 < article.sentences.length) {
+            speakAtIndex(state.sentenceIndex + 1, { playAll: true });
+          } else {
+            var finishedAll = state.isPlayAll && state.sentenceIndex + 1 >= article.sentences.length;
+            state.isPlaying = false;
+            state.isPlayAll = false;
+            activeUtterance = null;
+            updatePlayAllButtonUI();
+            if (finishedAll) {
+              el.topProgressFill.classList.add("completed");
+              showToast("✦ 記事を最後まで聴き終えました");
+            }
+          }
+        };
+
+        utterance.onerror = function (event) {
+          if (currentSession !== playbackSessionId) return;
+          var errCode = event && event.error ? String(event.error) : "";
+          if (errCode === "canceled" || errCode === "interrupted") {
+            return;
+          }
+          state.isPlaying = false;
+          state.isPlayAll = false;
+          activeUtterance = null;
+          updatePlayAllButtonUI();
+        };
+
+        try {
+          window.speechSynthesis.speak(utterance);
+        } catch (err) {
+          state.isPlaying = false;
+          state.isPlayAll = false;
+          activeUtterance = null;
+          updatePlayAllButtonUI();
+        }
+      }
+
+      /* =====================================================================
+         7. 多言語対応・柔軟な単語比較ロジック（LCS + アクセント記号正規化）
+         ===================================================================== */
+      function normalizeWord(word) {
+        var str = String(word || "")
+          .toLowerCase()
+          .replace(/[\u2018\u2019\u2032]/g, "'");
+
+        if (typeof str.normalize === "function") {
+          str = str.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        }
+
+        return str
+          .replace(/[^a-z0-9']/g, "")
+          .replace(/^'+|'+$/g, "");
+      }
+
+      function splitWords(text) {
+        return String(text || "").trim().split(/\s+/).filter(Boolean);
+      }
+
+      function compareText(targetText, userText) {
+        var targetWords = splitWords(targetText);
+        var targetNorm = [];
+        for (var i = 0; i < targetWords.length; i++) {
+          targetNorm.push(normalizeWord(targetWords[i]));
+        }
+
+        var rawUserWords = splitWords(userText);
+        var userNorm = [];
+        for (var j = 0; j < rawUserWords.length; j++) {
+          var nw = normalizeWord(rawUserWords[j]);
+          if (nw) userNorm.push(nw);
+        }
+
+        var m = targetNorm.length;
+        var n = userNorm.length;
+        var dp = [];
+        for (var r = 0; r <= m; r++) {
+          dp[r] = new Array(n + 1).fill(0);
+        }
+
+        for (var r2 = m - 1; r2 >= 0; r2--) {
+          for (var c2 = n - 1; c2 >= 0; c2--) {
+            if (targetNorm[r2] && targetNorm[r2] === userNorm[c2]) {
+              dp[r2][c2] = 1 + dp[r2 + 1][c2 + 1];
+            } else {
+              dp[r2][c2] = Math.max(dp[r2 + 1][c2], dp[r2][c2 + 1]);
+            }
+          }
+        }
+
+        var matched = new Array(m).fill(false);
+        var ti = 0;
+        var ui = 0;
+        var okCount = 0;
+
+        while (ti < m && ui < n) {
+          if (targetNorm[ti] && targetNorm[ti] === userNorm[ui]) {
+            matched[ti] = true;
+            okCount += 1;
+            ti += 1;
+            ui += 1;
+          } else if (dp[ti + 1][ui] >= dp[ti][ui + 1]) {
+            ti += 1;
+          } else {
+            ui += 1;
+          }
+        }
+
+        var percent = m > 0 ? Math.round((okCount / m) * 100) : 0;
+        var items = [];
+        for (var k = 0; k < m; k++) {
+          items.push({ word: targetWords[k], ok: matched[k] });
+        }
+
+        return { percent: percent, items: items };
+      }
+
+      function renderDiff(containerEl, badgeEl, result, labelPrefix) {
+        containerEl.innerHTML = "";
+        for (var i = 0; i < result.items.length; i++) {
+          var span = document.createElement("span");
+          span.className = result.items[i].ok ? "word-ok" : "word-miss";
+          span.textContent = result.items[i].word;
+          containerEl.appendChild(span);
+        }
+
+        badgeEl.textContent = labelPrefix + " " + result.percent + "%";
+        badgeEl.className = "score-badge";
+        if (result.percent < 60) {
+          badgeEl.classList.add("low");
+        } else if (result.percent < 85) {
+          badgeEl.classList.add("mid");
+        }
+      }
+
+      /* =====================================================================
+         8. UIレンダリング & 状態同期
+         ===================================================================== */
+      function applyScale(scale) {
+        if (scale !== "sm" && scale !== "md" && scale !== "lg") {
+          scale = "md";
+        }
+        state.scale = scale;
+        document.body.classList.remove("scale-sm", "scale-md", "scale-lg");
+        document.body.classList.add("scale-" + scale);
+
+        for (var i = 0; i < el.sizeBtns.length; i++) {
+          var btn = el.sizeBtns[i];
+          btn.classList.toggle("active", btn.getAttribute("data-scale") === scale);
+        }
+        safeSetStorage(STORAGE_KEYS.scale, scale);
+      }
+
+      function applySpeed(val, persist) {
+        var num = parseFloat(val);
+        if (isNaN(num)) num = 1.0;
+        num = Math.max(0.5, Math.min(1.5, Math.round(num * 20) / 20));
+        state.speed = num;
+        el.speedSlider.value = num.toFixed(2);
+        el.btnSpeedReset.textContent = num.toFixed(2) + "x";
+        if (persist) {
+          safeSetStorage(STORAGE_KEYS.speed, num.toFixed(2));
+        }
+      }
+
+      function renderLangButtons() {
+        for (var i = 0; i < el.langBtns.length; i++) {
+          var btn = el.langBtns[i];
+          var active = btn.getAttribute("data-lang") === state.lang;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", String(active));
+        }
+      }
+
+      function renderArticleHeader() {
+        var article = getCurrentArticle();
+        var meta = getCurrentLangMeta();
+        el.headerTitle.textContent = "Kotoba Walk";
+
+        if (!article) {
+          el.headerLevel.textContent = meta.langLabel + " • CEFR " + meta.cefr;
+          el.articleDate.textContent = state.currentDate || "----";
+          el.articleStats.textContent = "--語 • --文";
+          el.articleTitle.textContent = state.isLoadingNews ? "ニュースを読み込み中..." : "ニュースを読み込めませんでした";
+          el.articleTitleJa.textContent = "";
+          el.articleSource.classList.add("hidden");
+          el.articleSource.innerHTML = "";
+          el.dictInput.placeholder = meta.placeholder;
+          return;
+        }
+
+        var words = countTotalWords(article.sentences);
+        el.headerLevel.textContent = article.langLabel + " • CEFR " + article.cefr;
+        el.articleDate.textContent = article.date || state.currentDate;
+        el.articleStats.textContent = "約" + words + "語 • " + article.sentences.length + "文";
+        el.articleTitle.textContent = article.title;
+        el.articleTitleJa.textContent = article.titleJa;
+        el.dictInput.placeholder = article.placeholder || meta.placeholder;
+
+        // 参考ニュース出典の表示（安全な http/https URL のみリンク化）
+        el.articleSource.innerHTML = "";
+        if (article.sourceName) {
+          var labelSpan = document.createElement("span");
+          labelSpan.textContent = "参考トピック:";
+          el.articleSource.appendChild(labelSpan);
+
+          if (isSafeHttpUrl(article.sourceUrl)) {
+            var link = document.createElement("a");
+            link.href = article.sourceUrl;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = article.sourceName;
+            el.articleSource.appendChild(link);
+          } else {
+            var nameSpan = document.createElement("span");
+            nameSpan.textContent = article.sourceName;
+            el.articleSource.appendChild(nameSpan);
+          }
+          el.articleSource.classList.remove("hidden");
+        } else {
+          el.articleSource.classList.add("hidden");
+        }
+      }
+
+      function renderToggleButtons() {
+        el.btnToggleOrig.classList.toggle("on", state.showOrig);
+        el.btnToggleOrig.setAttribute("aria-pressed", String(state.showOrig));
+        el.labelToggleOrig.textContent = state.showOrig ? "ON" : "OFF";
+
+        el.btnToggleJa.classList.toggle("on", state.showJa);
+        el.btnToggleJa.setAttribute("aria-pressed", String(state.showJa));
+        el.labelToggleJa.textContent = state.showJa ? "ON" : "OFF";
+      }
+
+      function renderListeningCards() {
+        var article = getCurrentArticle();
+        el.sentenceList.innerHTML = "";
+        if (!article || !article.sentences) return;
+
+        for (var i = 0; i < article.sentences.length; i++) {
+          (function (idx, sentence) {
+            var card = document.createElement("button");
+            card.type = "button";
+            card.className = "sentence-card" + (idx === state.sentenceIndex ? " active" : "");
+
+            var badge = document.createElement("span");
+            badge.className = "sentence-badge";
+            badge.textContent = String(idx + 1);
+
+            var content = document.createElement("div");
+            content.className = "sentence-content";
+
+            if (state.showOrig) {
+              var pOrig = document.createElement("p");
+              pOrig.className = "orig-text";
+              pOrig.textContent = sentence.text;
+              content.appendChild(pOrig);
+            }
+
+            if (state.showJa) {
+              var pJa = document.createElement("p");
+              pJa.className = "ja-text";
+              pJa.textContent = sentence.ja;
+              if (!state.showOrig) {
+                pJa.style.marginTop = "0";
+              }
+              content.appendChild(pJa);
+            }
+
+            if (!state.showOrig && !state.showJa) {
+              var pMask = document.createElement("p");
+              pMask.className = "masked-text";
+              pMask.textContent = "タップして第" + (idx + 1) + "文を再生";
+              content.appendChild(pMask);
+            }
+
+            card.appendChild(badge);
+            card.appendChild(content);
+
+            card.addEventListener("click", function () {
+              stopRecognition();
+              speakAtIndex(idx, { playAll: false });
+            });
+
+            el.sentenceList.appendChild(card);
+          })(i, article.sentences[i]);
+        }
+      }
+
+      function highlightActiveCard(shouldScroll) {
+        var cards = el.sentenceList.querySelectorAll(".sentence-card");
+        for (var i = 0; i < cards.length; i++) {
+          var isActive = i === state.sentenceIndex;
+          cards[i].classList.toggle("active", isActive);
+          if (isActive && shouldScroll && state.tab === "listening") {
+            try {
+              cards[i].scrollIntoView({ behavior: "smooth", block: "nearest" });
+            } catch (err) {
+              // 古いブラウザ向けフォールバック
+            }
+          }
+        }
+      }
+
+      function updateProgressUI() {
+        var article = getCurrentArticle();
+        if (!article || !article.sentences || !article.sentences.length) {
+          el.topProgressText.textContent = "- / -";
+          el.topProgressFill.style.width = "0%";
+          el.dictProgress.textContent = "- / -";
+          el.speakProgress.textContent = "- / -";
+          el.dictPrevBtn.disabled = true;
+          el.dictNextBtn.disabled = true;
+          el.speakPrevBtn.disabled = true;
+          el.speakNextBtn.disabled = true;
+          return;
+        }
+        var total = article.sentences.length;
+        var current = state.sentenceIndex + 1;
+        var label = current + " / " + total;
+
+        el.topProgressText.textContent = label;
+        el.topProgressFill.style.width = ((current / total) * 100) + "%";
+        el.dictProgress.textContent = label;
+        el.speakProgress.textContent = label;
+
+        el.dictPrevBtn.disabled = state.sentenceIndex === 0;
+        el.dictNextBtn.disabled = state.sentenceIndex >= total - 1;
+        el.speakPrevBtn.disabled = state.sentenceIndex === 0;
+        el.speakNextBtn.disabled = state.sentenceIndex >= total - 1;
+      }
+
+      function syncDictationUI(clearAll) {
+        if (clearAll) {
+          el.dictInput.value = "";
+          state.hintWordCount = 0;
+          el.dictHintBox.textContent = "";
+          el.dictHintBox.classList.add("hidden");
+          el.dictResultSection.classList.add("hidden");
+        }
+        updateProgressUI();
+      }
+
+      function syncSpeakingUI(clearAll) {
+        var sentence = getCurrentSentence();
+        el.speakTargetOrig.textContent = sentence ? sentence.text : "";
+        el.speakTargetJa.textContent = sentence ? sentence.ja : "";
+
+        if (clearAll) {
+          state.finalTranscript = "";
+          state.interimTranscript = "";
+          el.speakRecognizedWrap.classList.add("hidden");
+          el.speakRecognizedText.textContent = "";
+          el.speakResultSection.classList.add("hidden");
+        }
+        updateProgressUI();
+      }
+
+      function moveToSentence(newIndex) {
+        var article = getCurrentArticle();
+        if (!article || !article.sentences) return;
+        var total = article.sentences.length;
+        if (newIndex < 0 || newIndex >= total) return;
+
+        var wasPlayAll = state.isPlaying && state.isPlayAll;
+        stopRecognition();
+        stopAudio();
+
+        state.sentenceIndex = newIndex;
+        updateProgressUI();
+        highlightActiveCard(true);
+        syncDictationUI(true);
+        syncSpeakingUI(true);
+
+        if (wasPlayAll) {
+          speakAtIndex(newIndex, { playAll: true });
+        }
+      }
+
+      function switchLanguage(newLang) {
+        if (!LANG_META[newLang] || newLang === state.lang) return;
+
+        stopAudio();
+        stopRecognition();
+
+        state.lang = newLang;
+        state.sentenceIndex = 0;
+        el.topProgressFill.classList.remove("completed");
+        safeSetStorage(STORAGE_KEYS.lang, newLang);
+
+        renderLangButtons();
+        renderArticleHeader();
+        renderListeningCards();
+        syncDictationUI(true);
+        syncSpeakingUI(true);
+        updateProgressUI();
+        refreshVoiceStatusUI();
+
+        var meta = getCurrentLangMeta();
+        showToast(meta.langLabel + "（" + meta.cefr + "）に切り替えました");
+      }
+
+      function switchTab(tabName) {
+        state.tab = tabName;
+        stopRecognition();
+
+        for (var i = 0; i < el.tabBtns.length; i++) {
+          var btn = el.tabBtns[i];
+          var isActive = btn.getAttribute("data-tab") === tabName;
+          btn.classList.toggle("active", isActive);
+          btn.setAttribute("aria-selected", String(isActive));
+        }
+
+        var keys = ["listening", "dictation", "speaking"];
+        for (var k = 0; k < keys.length; k++) {
+          el.panels[keys[k]].classList.toggle("active", keys[k] === tabName);
+        }
+
+        if (tabName === "listening") {
+          highlightActiveCard(false);
+        } else if (tabName === "dictation") {
+          syncDictationUI(false);
+        } else if (tabName === "speaking") {
+          syncSpeakingUI(false);
+          checkSpeechRecognitionSupport();
+        }
+      }
+
+      /* =====================================================================
+         9. ディクテーション機能
+         ===================================================================== */
+      function showNextHintWord() {
+        var sentence = getCurrentSentence();
+        if (!sentence) return;
+        var targetWords = splitWords(sentence.text);
+        var userWords = splitWords(el.dictInput.value).map(normalizeWord).filter(Boolean);
+
+        var idx = 0;
+        while (
+          idx < targetWords.length &&
+          idx < userWords.length &&
+          normalizeWord(targetWords[idx]) === userWords[idx]
+        ) {
+          idx += 1;
+        }
+
+        if (state.hintWordCount <= idx) {
+          state.hintWordCount = idx + 1;
+        } else {
+          state.hintWordCount = Math.min(targetWords.length, state.hintWordCount + 1);
+        }
+
+        var revealed = targetWords.slice(0, state.hintWordCount).join(" ");
+        var suffix = state.hintWordCount < targetWords.length ? " ..." : "";
+        el.dictHintBox.textContent = "ヒント: " + revealed + suffix;
+        el.dictHintBox.classList.remove("hidden");
+      }
+
+      function gradeDictation() {
+        var input = el.dictInput.value.trim();
+        if (!input) {
+          showToast("文章を入力してから答え合わせを押してください");
+          return;
+        }
+
+        var sentence = getCurrentSentence();
+        if (!sentence) return;
+        var result = compareText(sentence.text, input);
+        renderDiff(el.dictDiffBox, el.dictScoreBadge, result, "正答率");
+        el.dictAnswerOrig.textContent = sentence.text;
+        el.dictAnswerJa.textContent = sentence.ja;
+        el.dictResultSection.classList.remove("hidden");
+
+        if (result.percent === 100) {
+          showToast("✦ パーフェクト！すべての単語が正解です");
+        } else if (result.percent >= 85) {
+          showToast("✦ よく聞き取れました！（正答率 " + result.percent + "%）");
+        }
+      }
+
+      /* =====================================================================
+         10. 発音チェック機能（SpeechRecognition）
+         ===================================================================== */
+      function getSpeechRecognitionClass() {
+        try {
+          return window.SpeechRecognition || window.webkitSpeechRecognition || null;
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function showSpeakGuide(message) {
+        if (!message) {
+          el.speakGuideBox.textContent = "";
+          el.speakGuideBox.classList.add("hidden");
+          return;
+        }
+        el.speakGuideBox.textContent = message;
+        el.speakGuideBox.classList.remove("hidden");
+      }
+
+      function checkSpeechRecognitionSupport() {
+        var Ctor = getSpeechRecognitionClass();
+        if (!Ctor) {
+          showSpeakGuide("お使いのブラウザは音声認識（SpeechRecognition）に対応していません。iOS SafariやChromeの最新版でお試しください。");
+          el.speakMicBtn.disabled = true;
+          return false;
+        }
+
+        el.speakMicBtn.disabled = false;
+        if (window.location && window.location.protocol === "file:") {
+          showSpeakGuide("ローカルファイル（file://）として開いているため、マイク音声認識が制限される場合があります。HTTPSまたはlocalhost環境でのご利用をおすすめします。");
+        } else {
+          showSpeakGuide("");
+        }
+        return true;
+      }
+
+      function setMicButtonState(recording) {
+        state.isRecording = recording;
+        if (recording) {
+          el.speakMicBtn.classList.remove("btn-primary");
+          el.speakMicBtn.classList.add("btn-danger");
+          el.speakMicBtn.textContent = "■ 音読を停止";
+        } else {
+          el.speakMicBtn.classList.remove("btn-danger");
+          el.speakMicBtn.classList.add("btn-primary");
+          el.speakMicBtn.textContent = "🎤 マイクで音読開始";
+        }
+      }
+
+      function evaluateSpeaking() {
+        var transcript = (state.finalTranscript + " " + state.interimTranscript).trim();
+        if (!transcript) return;
+
+        el.speakRecognizedWrap.classList.remove("hidden");
+        el.speakRecognizedText.textContent = transcript;
+
+        var sentence = getCurrentSentence();
+        if (!sentence) return;
+        var result = compareText(sentence.text, transcript);
+        renderDiff(el.speakDiffBox, el.speakScoreBadge, result, "一致率");
+        el.speakResultSection.classList.remove("hidden");
+      }
+
+      function stopRecognition() {
+        if (state.recognition && state.isRecording) {
+          try {
+            state.recognition.stop();
+          } catch (err) {
+            // 無視
+          }
+        }
+        setMicButtonState(false);
+      }
+
+      function startRecognition() {
+        var Ctor = getSpeechRecognitionClass();
+        if (!Ctor) {
+          checkSpeechRecognitionSupport();
+          return;
+        }
+
+        stopAudio();
+        showSpeakGuide("");
+
+        var article = getCurrentArticle();
+        if (!article) return;
+
+        try {
+          var recognition = new Ctor();
+          recognition.lang = article.langCode;
+          recognition.interimResults = true;
+          recognition.continuous = false;
+          recognition.maxAlternatives = 1;
+
+          state.recognition = recognition;
+          state.finalTranscript = "";
+          state.interimTranscript = "";
+
+          el.speakRecognizedWrap.classList.remove("hidden");
+          el.speakRecognizedText.textContent = "音声を聞き取っています...";
+          el.speakResultSection.classList.add("hidden");
+
+          recognition.onstart = function () {
+            setMicButtonState(true);
+          };
+
+          recognition.onresult = function (event) {
+            var finalTxt = "";
+            var interimTxt = "";
+            for (var i = 0; i < event.results.length; i++) {
+              var r = event.results[i];
+              if (r.isFinal) {
+                finalTxt += r[0].transcript + " ";
+              } else {
+                interimTxt += r[0].transcript + " ";
+              }
+            }
+            state.finalTranscript = finalTxt.trim();
+            state.interimTranscript = interimTxt.trim();
+            evaluateSpeaking();
+          };
+
+          recognition.onerror = function (event) {
+            var errCode = event && event.error ? String(event.error) : "unknown";
+            setMicButtonState(false);
+
+            if (errCode === "not-allowed" || errCode === "service-not-allowed") {
+              showSpeakGuide("マイクの使用が許可されていません。ブラウザの設定でマイク権限を許可してから再度お試しください。");
+            } else if (errCode === "no-speech") {
+              showToast("音声が検出されませんでした。もう一度はっきり発音してみてください。");
+            } else if (errCode !== "aborted") {
+              showSpeakGuide("音声認識エラーが発生しました（" + errCode + "）。HTTPS環境または別のブラウザでお試しください。");
+            }
+          };
+
+          recognition.onend = function () {
+            setMicButtonState(false);
+            evaluateSpeaking();
+          };
+
+          recognition.start();
+        } catch (err) {
+          setMicButtonState(false);
+          showSpeakGuide("マイク音声認識を開始できませんでした。ブラウザのマイク権限やHTTPS接続をご確認ください。");
+        }
+      }
+
+      /* =====================================================================
+         11. 外部ニュースJSON読み込み & 日付切り替え管理
+         ===================================================================== */
+      function showNewsBanner(type, message, showRetry) {
+        el.newsStatusBanner.className = "news-status-banner" + (type === "loading" ? " loading" : "");
+        el.newsStatusBanner.innerHTML = "";
+
+        var msgDiv = document.createElement("div");
+        msgDiv.textContent = message;
+        el.newsStatusBanner.appendChild(msgDiv);
+
+        if (showRetry) {
+          var retryBtn = document.createElement("button");
+          retryBtn.type = "button";
+          retryBtn.className = "news-retry-btn";
+          retryBtn.textContent = "再読み込みする";
+          retryBtn.addEventListener("click", function () {
+            if (state.currentDate && state.availableDates.length > 0) {
+              loadNewsForDate(state.currentDate, { forceReload: true, silentToast: false });
+            } else {
+              loadNewsIndex();
+            }
+          });
+          el.newsStatusBanner.appendChild(retryBtn);
+        }
+
+        el.newsStatusBanner.classList.remove("hidden");
+      }
+
+      function hideNewsBanner() {
+        el.newsStatusBanner.classList.add("hidden");
+        el.newsStatusBanner.innerHTML = "";
+      }
+
+      function fetchJsonNoCache(url) {
+        var sep = url.indexOf("?") === -1 ? "?" : "&";
+        var bustUrl = url + sep + "t=" + Date.now();
+        return fetch(bustUrl, { cache: "no-store" }).then(function (res) {
+          if (!res.ok) {
+            throw new Error("HTTP " + res.status);
+          }
+          return res.json();
+        });
+      }
+
+      function formatDateOptionLabel(dateStr) {
+        var label = dateStr;
+        if (dateStr === state.latestDate) {
+          label += "（最新）";
+        }
+        return label;
+      }
+
+      function renderDateControls() {
+        var dates = state.availableDates;
+        el.dateSelect.innerHTML = "";
+
+        if (!dates.length) {
+          var emptyOpt = document.createElement("option");
+          emptyOpt.value = "";
+          emptyOpt.textContent = "記事なし";
+          el.dateSelect.appendChild(emptyOpt);
+          el.dateSelect.disabled = true;
+          el.btnDatePrev.disabled = true;
+          el.btnDateNext.disabled = true;
+          return;
+        }
+
+        for (var i = 0; i < dates.length; i++) {
+          var opt = document.createElement("option");
+          opt.value = dates[i];
+          opt.textContent = formatDateOptionLabel(dates[i]);
+          if (dates[i] === state.currentDate) {
+            opt.selected = true;
+          }
+          el.dateSelect.appendChild(opt);
+        }
+
+        var currentIdx = dates.indexOf(state.currentDate);
+        el.dateSelect.disabled = state.isLoadingNews;
+        // dates は新しい順（降順）のため、index+1 が「前日」、index-1 が「翌日」
+        el.btnDatePrev.disabled = state.isLoadingNews || currentIdx === -1 || currentIdx >= dates.length - 1;
+        el.btnDateNext.disabled = state.isLoadingNews || currentIdx <= 0;
+      }
+
+      function applyLoadedNews(dateStr, payload) {
+        var loadedArticles = payload && payload.articles ? payload.articles : null;
+        if (!loadedArticles || !loadedArticles.en) {
+          throw new Error("ニュースJSONの形式が不正です");
+        }
+
+        ARTICLES = loadedArticles;
+        state.currentDate = payload.date || dateStr;
+        state.isNewsLoaded = true;
+        state.sentenceIndex = 0;
+
+        if (!ARTICLES[state.lang]) {
+          state.lang = "en";
+        }
+
+        renderDateControls();
+        renderLangButtons();
+        renderArticleHeader();
+        renderListeningCards();
+        syncDictationUI(true);
+        syncSpeakingUI(true);
+        updateProgressUI();
+        refreshVoiceStatusUI();
+      }
+
+      function loadNewsForDate(dateStr, options) {
+        var opts = options || {};
+        if (!dateStr) return;
+
+        stopAudio();
+        stopRecognition();
+
+        if (!opts.forceReload && newsCache[dateStr]) {
+          hideNewsBanner();
+          state.isLoadingNews = false;
+          applyLoadedNews(dateStr, newsCache[dateStr]);
+          if (!opts.silentToast) {
+            showToast(dateStr + " のニュースに切り替えました");
+          }
+          return;
+        }
+
+        state.isLoadingNews = true;
+        state.currentDate = dateStr;
+        renderDateControls();
+        showNewsBanner("loading", dateStr + " のニュースを読み込み中...", false);
+
+        fetchJsonNoCache(NEWS_DATA_BASE + "/" + encodeURIComponent(dateStr) + ".json")
+          .then(function (data) {
+            newsCache[dateStr] = data;
+            state.isLoadingNews = false;
+            hideNewsBanner();
+            applyLoadedNews(dateStr, data);
+            if (!opts.silentToast) {
+              showToast(dateStr + " のニュースに切り替えました");
+            }
+          })
+          .catch(function (err) {
+            state.isLoadingNews = false;
+            renderDateControls();
+            renderArticleHeader();
+            var isFileProtocol = window.location && window.location.protocol === "file:";
+            var msg = isFileProtocol
+              ? "ローカルファイル（file://）の直接開封では外部JSONを読み込めません。GitHub Pages（HTTPS）またはローカルWebサーバー経由で開いてください。"
+              : "ニュースデータ（" + dateStr + "）の読み込みに失敗しました。通信状況をご確認のうえ再読み込みしてください。";
+            showNewsBanner("error", msg, true);
+          });
+      }
+
+      function loadNewsIndex() {
+        state.isLoadingNews = true;
+        renderDateControls();
+        showNewsBanner("loading", "最新ニュースを確認中...", false);
+
+        fetchJsonNoCache(NEWS_DATA_BASE + "/index.json")
+          .then(function (indexData) {
+            var rawDates = Array.isArray(indexData && indexData.dates) ? indexData.dates.slice() : [];
+            // 重複排除して新しい順（降順）にソート
+            var uniqueMap = {};
+            var cleanDates = [];
+            for (var i = 0; i < rawDates.length; i++) {
+              var d = String(rawDates[i] || "").trim();
+              if (/^\d{4}-\d{2}-\d{2}$/.test(d) && !uniqueMap[d]) {
+                uniqueMap[d] = true;
+                cleanDates.push(d);
+              }
+            }
+            cleanDates.sort(function (a, b) {
+              return b.localeCompare(a);
+            });
+
+            if (!cleanDates.length) {
+              throw new Error("利用可能なニュース日付が見つかりません");
+            }
+
+            state.availableDates = cleanDates;
+            state.latestDate = (indexData.latestDate && uniqueMap[indexData.latestDate])
+              ? indexData.latestDate
+              : cleanDates[0];
+
+            // 今日の日付があれば自動選択、なければ最新日へ安全フォールバック
+            var today = getLocalTodayString();
+            var initialDate = uniqueMap[today] ? today : state.latestDate;
+
+            loadNewsForDate(initialDate, { silentToast: true });
+          })
+          .catch(function (err) {
+            state.isLoadingNews = false;
+            renderDateControls();
+            renderArticleHeader();
+            var isFileProtocol = window.location && window.location.protocol === "file:";
+            var msg = isFileProtocol
+              ? "ローカルファイル（file://）の直接開封では外部JSONを読み込めません。GitHub Pages（HTTPS）またはローカルWebサーバー経由で開いてください。"
+              : "ニュース一覧（index.json）の読み込みに失敗しました。通信状況をご確認のうえ再読み込みしてください。";
+            showNewsBanner("error", msg, true);
+          });
+      }
+
+      function switchDateByOffset(delta) {
+        if (!state.availableDates.length || state.isLoadingNews) return;
+        var currentIdx = state.availableDates.indexOf(state.currentDate);
+        if (currentIdx === -1) return;
+        var nextIdx = currentIdx + delta;
+        if (nextIdx < 0 || nextIdx >= state.availableDates.length) return;
+        loadNewsForDate(state.availableDates[nextIdx], { silentToast: false });
+      }
+
+      /* =====================================================================
+         12. イベントリスナー登録 & アプリ初期化（遅延リトライ含む）
+         ===================================================================== */
+      function loadSavedPreferences() {
+        var savedLang = safeGetStorage(STORAGE_KEYS.lang, "en");
+        if (LANG_META[savedLang]) {
+          state.lang = savedLang;
+        }
+        var savedScale = safeGetStorage(STORAGE_KEYS.scale, "md");
+        applyScale(savedScale);
+
+        var savedSpeed = safeGetStorage(STORAGE_KEYS.speed, "1.00");
+        applySpeed(savedSpeed, false);
+      }
+
+      function bindEvents() {
+        el.btnDatePrev.addEventListener("click", function () {
+          switchDateByOffset(1);
+        });
+
+        el.btnDateNext.addEventListener("click", function () {
+          switchDateByOffset(-1);
+        });
+
+        el.dateSelect.addEventListener("change", function () {
+          if (this.value && this.value !== state.currentDate) {
+            loadNewsForDate(this.value, { silentToast: false });
+          }
+        });
+
+        for (var s = 0; s < el.sizeBtns.length; s++) {
+          el.sizeBtns[s].addEventListener("click", function () {
+            applyScale(this.getAttribute("data-scale"));
+          });
+        }
+
+        for (var l = 0; l < el.langBtns.length; l++) {
+          el.langBtns[l].addEventListener("click", function () {
+            switchLanguage(this.getAttribute("data-lang"));
+          });
+        }
+
+        el.btnTopPrev.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex - 1);
+        });
+
+        el.btnTopNext.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex + 1);
+        });
+
+        el.btnPlayAll.addEventListener("click", function () {
+          stopRecognition();
+          if (state.isPlaying && state.isPlayAll) {
+            stopAudio();
+          } else {
+            speakAtIndex(state.sentenceIndex, { playAll: true });
+          }
+        });
+
+        el.speedSlider.addEventListener("input", function () {
+          applySpeed(this.value, false);
+        });
+
+        el.speedSlider.addEventListener("change", function () {
+          applySpeed(this.value, true);
+          if (state.isPlaying) {
+            speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
+          }
+        });
+
+        el.btnSpeedReset.addEventListener("click", function () {
+          applySpeed(1.0, true);
+          showToast("再生速度を 1.00x にリセットしました");
+          if (state.isPlaying) {
+            speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
+          }
+        });
+
+        for (var t = 0; t < el.tabBtns.length; t++) {
+          el.tabBtns[t].addEventListener("click", function () {
+            switchTab(this.getAttribute("data-tab"));
+          });
+        }
+
+        el.btnToggleOrig.addEventListener("click", function () {
+          state.showOrig = !state.showOrig;
+          renderToggleButtons();
+          renderListeningCards();
+        });
+
+        el.btnToggleJa.addEventListener("click", function () {
+          state.showJa = !state.showJa;
+          renderToggleButtons();
+          renderListeningCards();
+        });
+
+        el.dictPrevBtn.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex - 1);
+        });
+        el.dictNextBtn.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex + 1);
+        });
+        el.dictPlayBtn.addEventListener("click", function () {
+          stopRecognition();
+          speakAtIndex(state.sentenceIndex, { playAll: false, rate: state.speed });
+        });
+        el.dictSlowBtn.addEventListener("click", function () {
+          stopRecognition();
+          speakAtIndex(state.sentenceIndex, { playAll: false, rate: 0.75 });
+        });
+        el.dictHintBtn.addEventListener("click", showNextHintWord);
+        el.dictClearBtn.addEventListener("click", function () {
+          syncDictationUI(true);
+          el.dictInput.focus();
+        });
+        el.dictCheckBtn.addEventListener("click", gradeDictation);
+
+        el.speakPrevBtn.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex - 1);
+        });
+        el.speakNextBtn.addEventListener("click", function () {
+          moveToSentence(state.sentenceIndex + 1);
+        });
+        el.speakModelBtn.addEventListener("click", function () {
+          stopRecognition();
+          speakAtIndex(state.sentenceIndex, { playAll: false, rate: state.speed });
+        });
+        el.speakMicBtn.addEventListener("click", function () {
+          if (state.isRecording) {
+            stopRecognition();
+          } else {
+            startRecognition();
+          }
+        });
+
+        window.addEventListener("pagehide", function () {
+          stopAudio();
+          stopRecognition();
+        });
+      }
+
+      function init() {
+        loadSavedPreferences();
+        renderLangButtons();
+        renderArticleHeader();
+        renderToggleButtons();
+        renderListeningCards();
+        updateProgressUI();
+        syncDictationUI(true);
+        syncSpeakingUI(true);
+        bindEvents();
+        loadNewsIndex();
+
+        if (isTTSSupported()) {
+          try {
+            window.speechSynthesis.getVoices();
+            refreshVoiceStatusUI();
+
+            // 音声リストの非同期読み込みに対応（イベント + 300ms / 1000ms の遅延リトライ）
+            window.speechSynthesis.onvoiceschanged = function () {
+              refreshVoiceStatusUI();
+            };
+            setTimeout(refreshVoiceStatusUI, 300);
+            setTimeout(refreshVoiceStatusUI, 1000);
+          } catch (err) {
+            // 無視
+          }
+        } else {
+          refreshVoiceStatusUI();
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>

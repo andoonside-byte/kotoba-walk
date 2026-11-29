@@ -1,0 +1,66 @@
+# ANTIGRAVITY.md（Kotoba Walk プロジェクト憲法）
+
+本ドキュメントは、語学学習Webアプリ **Kotoba Walk（コトバウォーク）** の開発方針・要件・技術スタック・現在の進捗を定義する最上位のプロジェクト仕様書です。
+詳細仕様は [SPEC.md](./SPEC.md)、データ設計は [DATA_SCHEMA.md](./DATA_SCHEMA.md)、中長期計画は [ROADMAP.md](./ROADMAP.md) を参照してください。
+
+---
+
+## 1. プロジェクトの目的とターゲット
+
+- **目的**：毎日30〜40秒程度の最新ニュース音声を使って「リスニング・ディクテーション・発音チェック」を手軽に続けられる語学学習Webアプリを提供する。
+- **ターゲット**：開発者本人および家族（iPhone / iPad の Safari、およびPCブラウザでの利用）。
+- **利用シーン**：朝のスキマ時間などにURL（またはホーム画面のPWAアイコン）を開くだけで、その日の新しいニュースに自動切り替えされ、ログイン不要・維持費ほぼゼロで毎日学習できる。
+
+---
+
+## 2. コンテンツ仕様（ヒアリング確定事項）
+
+- **対象言語とレベル（各4文構成＋和訳）**：
+  - 英語（`en`）：CEFR A2-B1
+  - フランス語（`fr`）：CEFR B1-B2
+  - スペイン語（`es`）：CEFR A1-A2
+- **ニュースのトピック方針**：
+  - **言語別トピック型**：英・仏・西それぞれ別の最新ニュースを扱う。
+  - **ジャンル**：一般ニュース全般（各言語圏の主要メディアのRSSなどから最新トピックを取得し、著作権に配慮して各レベル向けに4文で書き起こす）。
+- **日付切り替え & 更新時間**：
+  - 起動時は自動で **最新（今日）の記事** を表示する（当日分がまだない時間帯は最新日へ安全フォールバック）。
+  - 画面上から **過去の日付の記事へも切り替え可能**（一覧 `index.json`＋必要な日付JSONだけを読み込む軽量設計）。
+  - 自動生成スケジュール：毎日 **日本時間 朝6:00ごろ**（UTC 21:00）＋ 手動実行対応。
+
+---
+
+## 3. 技術スタック
+
+- **フロントエンド**：HTML / CSS / Vanilla JavaScript（iOS Safari / PWA 最適化、Web Speech API による TTS / SpeechRecognition）
+  - 既存プロトタイプ（[reference_prototype.html](./reference_prototype.html)）の厳格な音声選択ロジック（日本語・ノベルティ音声除外、`utterance.lang` 同期、GC防止）を完全継承。
+- **データ形式**：静的JSON（`data/news/index.json` および `data/news/YYYY-MM-DD.json`）
+- **自動記事生成パイプライン**：Node.js（標準 `fetch` のみ・外部依存ゼロ）＋ GitHub Actions ＋ Gemini API（APIキーは GitHub Secrets で安全管理）
+- **ホスティング**：GitHub Pages（HTTPS無料配信、リポジトリ：`andoonside-byte/kotoba-walk`）
+  - ※ 静的ファイル構成のため、将来的に Cloudflare Pages 等への移行も容易。
+
+---
+
+## 4. MVP の範囲（先行フェーズ：毎日自動更新 & 家族共有）
+
+[ROADMAP.md](./ROADMAP.md) のキャラクター育成・冒険アルバム開発に進む前に、まず以下3ステップをMVPとして完成させ、iPhone / iPad で家族間テストを行う。
+
+1. **Step 1：ニュースデータの外部JSON化 & 日付切り替えUI**
+   - `data/news/index.json` と `data/news/YYYY-MM-DD.json` へのデータ分離。
+   - `index.html`（Kotoba Walk版・日付切替・エラーフォールバック）および `manifest.json` の整備。
+2. **Step 2：毎日朝6時のAI自動記事生成パイプライン構築**
+   - `scripts/generate-daily-news.mjs`（各言語RSS取得 → Gemini API で4文＋和訳生成 → JSON保存・検証）。
+   - `.github/workflows/daily-news.yml`（毎日 JST 6:00 定期実行 ＋ 手動テスト実行）。
+3. **Step 3：公開前監査（守りの三柱） & GitHub Pages 公開・家族共有テスト**
+   - セキュリティ・HTTPS・利用案内（免責/規約表記）の確認。
+   - GitHub リポジトリへのプッシュ、Secrets 設定、iPhone / iPad 実機確認。
+
+---
+
+## 5. 現在のステップ
+
+- **現在地**：**Step 3（公開前監査「守りの三柱」・GitHub Pages 公開 & iPhone/iPad での家族共有テスト）**
+- **完了済み**：
+  - Step 1：プロジェクト憲法作成・ニュースの外部JSON化・日付切り替えUI・ローカル動作確認
+  - Step 2：毎日朝6時（JST）のAI自動記事生成パイプライン（RSS取得 + Gemini API + GitHub Actions）構築
+  - UI全面刷新：「暮らしに溶け込む、ちょっと素敵な語学学習ノート」コンセプトへのリデザイン＆利用案内・プライバシー表記追加
+- **次の予定**：GitHub (`andoonside-byte/kotoba-walk`) への公開、GitHub Secrets・GitHub Pages 有効化、ご家族のiPhone/iPadでの使い勝手確認。その後 [ROADMAP.md](./ROADMAP.md) のキャラクター育成・冒険アルバム開発へ進む。

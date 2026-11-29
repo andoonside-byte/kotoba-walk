@@ -1,0 +1,111 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T06:00:00+09:00",
+  "articles": {
+    "en": {
+      "id": "en-20261129-indoor-farms",
+      "date": "2026-11-29",
+      "langPrefix": "en",
+      "langCode": "en-US",
+      "langLabel": "英語",
+      "cefr": "A2-B1",
+      "title": "Indoor Farms Bring Fresh Vegetables to Cities",
+      "titleJa": "屋内農園が都市に新鮮な野菜を届ける",
+      "placeholder": "聞こえた英文をここに入力してください...",
+      "sourceName": "Kotoba Walk 初期サンプル",
+      "sourceUrl": "",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "More cities around the world are now growing fresh vegetables inside tall buildings.",
+          "ja": "世界中のより多くの都市が、今や高い建物の中で新鮮な野菜を育てています。"
+        },
+        {
+          "id": 2,
+          "text": "These indoor farms use bright LED lights and clean recycled water instead of soil.",
+          "ja": "これらの屋内農園は、土の代わりに明るいLEDライトときれいな循環水を使います。"
+        },
+        {
+          "id": 3,
+          "text": "Because food grows near local shops, delivery trucks do not need to drive far.",
+          "ja": "食べ物が地元のお店の近くで育つため、配送トラックは遠くまで走る必要がありません。"
+        },
+        {
+          "id": 4,
+          "text": "City residents can enjoy fresh, healthy food every day while helping protect our planet.",
+          "ja": "都市の住民は、地球を守りながら毎日新鮮で健康的な食べ物を味わうことができます。"
+        }
+      ]
+    },
+    "fr": {
+      "id": "fr-20261129-night-trains",
+      "date": "2026-11-29",
+      "langPrefix": "fr",
+      "langCode": "fr-FR",
+      "langLabel": "フランス語",
+      "cefr": "B1-B2",
+      "title": "Le retour des trains de nuit en Europe",
+      "titleJa": "ヨーロッパの夜行列車の復活",
+      "placeholder": "聞こえたフランス語をここに入力してください...",
+      "sourceName": "Kotoba Walk 初期サンプル",
+      "sourceUrl": "",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "Les trains de nuit font leur grand retour en Europe alors que les voyageurs cherchent des alternatives écologiques à l'avion.",
+          "ja": "旅行者が飛行機に代わる環境に優しい移動手段を求める中、ヨーロッパで夜行列車が大きく復活しています。"
+        },
+        {
+          "id": 2,
+          "text": "Plusieurs compagnies ont ouvert de nouvelles lignes directes reliant Paris à des capitales comme Vienne, Berlin et Milan.",
+          "ja": "複数の鉄道会社が、パリとウィーン、ベルリン、ミラノなどの主要都市を結ぶ新たな直通路線を開設しました。"
+        },
+        {
+          "id": 3,
+          "text": "En voyageant dans des cabines modernisées pendant la nuit, les passagers économisent une nuit d'hôtel tout en réduisant leurs émissions.",
+          "ja": "近代化された寝台個室で夜間に移動することで、乗客は排出量を抑えつつホテル1泊分の費用を節約できます。"
+        },
+        {
+          "id": 4,
+          "text": "Malgré le coût élevé des nouveaux wagons, la forte demande confirme l'intérêt croissant des Européens pour le voyage durable.",
+          "ja": "新車両の高いコストにもかかわらず、強い需要は持続可能な旅に対するヨーロッパの人々の関心の高まりを裏付けています。"
+        }
+      ]
+    },
+    "es": {
+      "id": "es-20261129-bike-lanes",
+      "date": "2026-11-29",
+      "langPrefix": "es",
+      "langCode": "es-ES",
+      "langLabel": "スペイン語",
+      "cefr": "A1-A2",
+      "title": "Nuevos carriles bici y parques en la ciudad",
+      "titleJa": "市内の新しい自転車道と公園",
+      "placeholder": "聞こえたスペイン語をここに入力してください...",
+      "sourceName": "Kotoba Walk 初期サンプル",
+      "sourceUrl": "",
+      "sentences": [
+        {
+          "id": 1,
+          "text": "La ciudad abre hoy nuevos carriles bici y parques verdes cerca del centro.",
+          "ja": "市は今日、中心部の近くに新しい自転車道と緑の公園をオープンします。"
+        },
+        {
+          "id": 2,
+          "text": "Muchas familias y estudiantes usan sus bicicletas cada mañana para ir al trabajo o a la escuela.",
+          "ja": "多くの家族や学生が、毎朝仕事や学校へ行くために自転車を使います。"
+        },
+        {
+          "id": 3,
+          "text": "Los caminos son muy anchos, seguros y tienen muchos árboles, flores y bancos para descansar.",
+          "ja": "道はとても広くて安全で、休むための木々や花、ベンチがたくさんあります。"
+        },
+        {
+          "id": 4,
+          "text": "Los vecinos están muy contentos porque ahora hay menos coches y menos ruido en las calles.",
+          "ja": "今は通りの車や騒音が少なくなったので、近所の人たちはとても喜んでいます。"
+        }
+      ]
+    }
+  }
+}

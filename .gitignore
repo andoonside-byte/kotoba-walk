@@ -1,0 +1,13 @@
+# 環境変数・APIキー（絶対にリポジトリへ含めない）
+.env
+.env.*
+!.env.example
+
+# macOS / エディタの一時ファイル
+.DS_Store
+*.swp
+*.tmp
+
+# Node.js / ビルド成果物（将来の拡張用）
+node_modules/
+dist/

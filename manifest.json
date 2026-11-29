@@ -1,0 +1,11 @@
+{
+  "name": "Kotoba Walk",
+  "short_name": "Kotoba Walk",
+  "description": "毎日30〜40秒の最新ニュースで英・仏・西のリスニング・ディクテーション・発音チェックができる語学学習ノートアプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F5EE",
+  "theme_color": "#234638",
+  "lang": "ja"
+}

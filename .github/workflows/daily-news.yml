@@ -1,0 +1,71 @@
+name: Kotoba Walk Daily News Generator
+
+on:
+  # 毎日 日本時間 朝6:00（UTC 21:00）に自動実行
+  schedule:
+    - cron: "0 21 * * *"
+
+  # GitHub画面の Actions タブからいつでも手動テスト実行可能
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "生成する日付（任意・空欄なら日本時間の今日。例: 2026-11-30）"
+        required: false
+        default: ""
+      force:
+        description: "同じ日付のファイルが既にある場合に上書きするか"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news-generator
+  cancel-in-progress: false
+
+jobs:
+  generate-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: リポジトリをチェックアウト
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Node.js をセットアップ
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 毎日ニュースJSONを生成
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_FORCE: ${{ inputs.force }}
+        run: |
+          args=()
+          if [ -n "$INPUT_DATE" ]; then
+            args+=(--date "$INPUT_DATE")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            args+=(--force)
+          fi
+          node scripts/generate-daily-news.mjs "${args[@]}"
+
+      - name: 生成されたニュースを自動コミット & プッシュ
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/news/
+          if git diff --cached --quiet; then
+            echo "新しいニュースの差分がないためコミットをスキップしました。"
+            exit 0
+          fi
+
+          TODAY_JST=$(TZ=Asia/Tokyo date +"%Y-%m-%d")
+          git commit -m "chore: daily news update (${TODAY_JST})"
+          git push
