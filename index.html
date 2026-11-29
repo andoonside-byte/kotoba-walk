@@ -420,6 +420,72 @@
       background: var(--ochre);
     }
 
+    /* 再生音声シークバー行（深緑デッキ内にスリム統合） */
+    .seek-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-top: 2px;
+    }
+
+    .seek-time {
+      min-width: 34px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: rgba(248, 245, 238, 0.78);
+      font-variant-numeric: tabular-nums;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .seek-slider {
+      --seek-pct: 0%;
+      flex: 1;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 5px;
+      border-radius: 999px;
+      background: linear-gradient(
+        to right,
+        var(--ochre) 0%,
+        var(--ochre) var(--seek-pct),
+        rgba(255, 255, 255, 0.22) var(--seek-pct),
+        rgba(255, 255, 255, 0.22) 100%
+      );
+      outline: none;
+      margin: 0;
+      cursor: pointer;
+    }
+
+    .seek-slider:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+
+    .seek-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #FBF9F4;
+      border: 2px solid var(--ochre);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      cursor: pointer;
+    }
+
+    .seek-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #FBF9F4;
+      border: 2px solid var(--ochre);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+      cursor: pointer;
+    }
+
     /* スリムな速度コントロール行（深緑デッキ内に統合） */
     .speed-row {
       position: relative;
@@ -1368,6 +1434,23 @@
           </div>
         </div>
 
+        <!-- 現在の文の再生シークバー（MP3音声ありの記事で表示） -->
+        <div class="seek-row" id="seekRow">
+          <span class="seek-time" id="seekCurrentTime">0:00</span>
+          <input
+            type="range"
+            id="seekSlider"
+            class="seek-slider"
+            min="0"
+            max="1000"
+            step="1"
+            value="0"
+            aria-label="再生位置シークバー"
+            disabled
+          />
+          <span class="seek-time" id="seekDurationTime">0:00</span>
+        </div>
+
         <div class="speed-row">
           <span class="speed-caption">速度</span>
           <input
@@ -1687,6 +1770,7 @@
       var activeUtterance = null; // iOS SafariのGCによる再生途中停止を防止
       var sharedAudioPlayer = null; // iOS Safariで連続再生を維持するための単一HTML5 <audio>要素
       var preloadedAudioUrls = {};  // 先読み済みMP3 URLキャッシュ
+      var seekRafId = null;         // シークバー滑らか更新用 requestAnimationFrame ID
       var playbackSessionId = 0;  // 停止・切替時の古いonend誤発火を防止
       var startWatchTimer = null; // iOS Safariの無音ハング検知・自動リトライ用タイマー
       var nextSpeakTimer = null;  // 連続再生時の文間インターバル用タイマー
@@ -1712,6 +1796,7 @@
 
         isPlaying: false,
         isPaused: false,
+        isSeeking: false,
         isPlayAll: false,
         activeAudioMode: "", // "mp3" | "tts" | ""
         activePlaybackRate: 1.0,
@@ -1740,6 +1825,11 @@
         btnTopNext: document.getElementById("btnTopNext"),
         topProgressText: document.getElementById("topProgressText"),
         topProgressFill: document.getElementById("topProgressFill"),
+
+        seekRow: document.getElementById("seekRow"),
+        seekSlider: document.getElementById("seekSlider"),
+        seekCurrentTime: document.getElementById("seekCurrentTime"),
+        seekDurationTime: document.getElementById("seekDurationTime"),
 
         speedSlider: document.getElementById("speedSlider"),
         btnSpeedReset: document.getElementById("btnSpeedReset"),
@@ -2171,10 +2261,75 @@
         }
       }
 
+      function formatAudioTime(seconds) {
+        if (typeof seconds !== "number" || !isFinite(seconds) || seconds < 0) {
+          return "0:00";
+        }
+        var totalSec = Math.floor(seconds);
+        var mins = Math.floor(totalSec / 60);
+        var secs = totalSec % 60;
+        return mins + ":" + String(secs).padStart(2, "0");
+      }
+
+      function stopSeekLoop() {
+        if (seekRafId !== null) {
+          try {
+            window.cancelAnimationFrame(seekRafId);
+          } catch (err) {
+            // 無視
+          }
+          seekRafId = null;
+        }
+      }
+
+      function setSeekVisual(currentSec, durationSec, enabled) {
+        var dur = (typeof durationSec === "number" && isFinite(durationSec) && durationSec > 0) ? durationSec : 0;
+        var cur = (typeof currentSec === "number" && isFinite(currentSec) && currentSec >= 0) ? currentSec : 0;
+        if (dur > 0 && cur > dur) cur = dur;
+
+        var ratio = dur > 0 ? Math.max(0, Math.min(1, cur / dur)) : 0;
+        el.seekCurrentTime.textContent = formatAudioTime(cur);
+        el.seekDurationTime.textContent = formatAudioTime(dur);
+        el.seekSlider.value = String(Math.round(ratio * 1000));
+        el.seekSlider.style.setProperty("--seek-pct", (ratio * 100).toFixed(2) + "%");
+        el.seekSlider.disabled = !enabled || dur <= 0;
+      }
+
+      function resetSeekUI() {
+        stopSeekLoop();
+        state.isSeeking = false;
+        setSeekVisual(0, 0, false);
+      }
+
+      function syncSeekFromPlayer() {
+        if (!sharedAudioPlayer || state.isSeeking) return;
+        var dur = sharedAudioPlayer.duration;
+        var cur = sharedAudioPlayer.currentTime;
+        var canSeek = (state.isPlaying || state.isPaused) && state.activeAudioMode === "mp3" && isFinite(dur) && dur > 0;
+        setSeekVisual(cur, dur, canSeek);
+      }
+
+      function startSeekLoop() {
+        stopSeekLoop();
+        if (typeof window.requestAnimationFrame !== "function") return;
+        function tick() {
+          if (!state.isPlaying || state.activeAudioMode !== "mp3") {
+            seekRafId = null;
+            return;
+          }
+          syncSeekFromPlayer();
+          seekRafId = window.requestAnimationFrame(tick);
+        }
+        seekRafId = window.requestAnimationFrame(tick);
+      }
+
       function stopHtmlAudioOnly() {
+        stopSeekLoop();
         if (!sharedAudioPlayer) return;
         try {
           sharedAudioPlayer.onloadedmetadata = null;
+          sharedAudioPlayer.ondurationchange = null;
+          sharedAudioPlayer.ontimeupdate = null;
           sharedAudioPlayer.onplaying = null;
           sharedAudioPlayer.onended = null;
           sharedAudioPlayer.onerror = null;
@@ -2205,6 +2360,7 @@
 
         // 高音質MP3音声がある記事の場合はHTML5 <audio>再生を案内（端末TTS警告不要）
         if (hasAudioFilesForArticle(article)) {
+          el.seekRow.classList.remove("hidden");
           if (!state.isPlaying) {
             var mp3Label = article.audioVoice
               ? "高音質音声: " + article.audioVoice + " (MP3)"
@@ -2215,6 +2371,8 @@
           el.voiceWarningBanner.innerHTML = "";
           return { voice: null, candidates: [], deviceVoiceCount: 0, supported: true, isMp3: true };
         }
+
+        el.seekRow.classList.add("hidden");
 
         var result = selectBestVoiceForArticle(article);
         if (state.isPlaying) {
@@ -2301,6 +2459,8 @@
           }
           state.isPlaying = false;
           state.isPaused = true;
+          stopSeekLoop();
+          syncSeekFromPlayer();
           updatePlayAllButtonUI();
 
           var article = getCurrentArticle();
@@ -2324,6 +2484,7 @@
         state.isPaused = false;
         applyPlayerPlaybackRate(sharedAudioPlayer, state.activePlaybackRate);
         updatePlayAllButtonUI();
+        startSeekLoop();
 
         try {
           var playPromise = sharedAudioPlayer.play();
@@ -2353,6 +2514,7 @@
         state.activeAudioMode = "";
         stopHtmlAudioOnly();
         stopTtsOnly();
+        resetSeekUI();
         updatePlayAllButtonUI();
         refreshVoiceStatusUI();
       }
@@ -2372,6 +2534,7 @@
         state.activePlaybackRate = rate;
         stopTtsOnly();
         stopHtmlAudioOnly();
+        resetSeekUI();
 
         var player = getSharedAudioPlayer();
         var voiceCaption = article.audioVoice ? article.audioVoice : article.langLabel;
@@ -2386,24 +2549,40 @@
         player.onloadedmetadata = function () {
           if (currentSession !== playbackSessionId) return;
           applyPlayerPlaybackRate(player, state.activePlaybackRate);
+          syncSeekFromPlayer();
+        };
+
+        player.ondurationchange = function () {
+          if (currentSession !== playbackSessionId) return;
+          syncSeekFromPlayer();
+        };
+
+        player.ontimeupdate = function () {
+          if (currentSession !== playbackSessionId) return;
+          syncSeekFromPlayer();
         };
 
         player.onplaying = function () {
           if (currentSession !== playbackSessionId) return;
           applyPlayerPlaybackRate(player, state.activePlaybackRate);
           setVoiceStatusDiagnostic("", "再生中: " + voiceCaption + " (MP3)");
+          syncSeekFromPlayer();
+          startSeekLoop();
         };
 
         player.onended = function () {
           if (currentSession !== playbackSessionId) return;
+          stopSeekLoop();
 
           if (state.isPlayAll && state.sentenceIndex + 1 < article.sentences.length) {
             speakAtIndex(state.sentenceIndex + 1, { playAll: true });
           } else {
             var finishedAll = state.isPlayAll && state.sentenceIndex + 1 >= article.sentences.length;
             state.isPlaying = false;
+            state.isPaused = false;
             state.isPlayAll = false;
             state.activeAudioMode = "";
+            resetSeekUI();
             updatePlayAllButtonUI();
             refreshVoiceStatusUI();
             if (finishedAll) {
@@ -3501,6 +3680,42 @@
             resumeAudio();
           } else {
             speakAtIndex(state.sentenceIndex, { playAll: true });
+          }
+        });
+
+        // シークバー操作（ドラッグ中は表示のみ追従、離した瞬間に音声位置を移動）
+        function commitSeekFromSlider() {
+          state.isSeeking = false;
+          if (!sharedAudioPlayer || state.activeAudioMode !== "mp3") return;
+          var dur = sharedAudioPlayer.duration;
+          if (!isFinite(dur) || dur <= 0) return;
+          var ratio = Math.max(0, Math.min(1, (parseFloat(el.seekSlider.value) || 0) / 1000));
+          var targetSec = Math.min(dur - 0.02, Math.max(0, ratio * dur));
+          try {
+            sharedAudioPlayer.currentTime = targetSec;
+          } catch (err) {
+            // 無視
+          }
+          setSeekVisual(targetSec, dur, state.isPlaying || state.isPaused);
+        }
+
+        el.seekSlider.addEventListener("input", function () {
+          if (!sharedAudioPlayer || state.activeAudioMode !== "mp3") return;
+          var dur = sharedAudioPlayer.duration;
+          if (!isFinite(dur) || dur <= 0) return;
+          state.isSeeking = true;
+          var ratio = Math.max(0, Math.min(1, (parseFloat(this.value) || 0) / 1000));
+          setSeekVisual(ratio * dur, dur, true);
+        });
+
+        el.seekSlider.addEventListener("change", commitSeekFromSlider);
+        el.seekSlider.addEventListener("pointercancel", function () {
+          state.isSeeking = false;
+          syncSeekFromPlayer();
+        });
+        el.seekSlider.addEventListener("blur", function () {
+          if (state.isSeeking) {
+            commitSeekFromSlider();
           }
         });
 
