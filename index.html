@@ -1713,6 +1713,7 @@
         isPlaying: false,
         isPlayAll: false,
         activeAudioMode: "", // "mp3" | "tts" | ""
+        activePlaybackRate: 1.0,
 
         hintWordCount: 0,
 
@@ -2151,9 +2152,28 @@
         }
       }
 
+      function applyPlayerPlaybackRate(player, targetRate) {
+        if (!player) return;
+        var r = typeof targetRate === "number" && !isNaN(targetRate) ? targetRate : state.speed;
+        r = Math.max(0.5, Math.min(1.5, r));
+        try {
+          player.defaultPlaybackRate = r;
+          player.playbackRate = r;
+          if ("preservesPitch" in player) {
+            player.preservesPitch = true;
+          }
+          if ("webkitPreservesPitch" in player) {
+            player.webkitPreservesPitch = true;
+          }
+        } catch (err) {
+          // 無視
+        }
+      }
+
       function stopHtmlAudioOnly() {
         if (!sharedAudioPlayer) return;
         try {
+          sharedAudioPlayer.onloadedmetadata = null;
           sharedAudioPlayer.onplaying = null;
           sharedAudioPlayer.onended = null;
           sharedAudioPlayer.onerror = null;
@@ -2285,6 +2305,7 @@
         }
 
         state.activeAudioMode = "mp3";
+        state.activePlaybackRate = rate;
         stopTtsOnly();
         stopHtmlAudioOnly();
 
@@ -2297,8 +2318,15 @@
           preloadAudioUrl(article.sentences[index + 1].audio);
         }
 
+        // iOS Safariのsrc変更・load()によるplaybackRateの1.0リセットを防ぐため全イベントで再適用
+        player.onloadedmetadata = function () {
+          if (currentSession !== playbackSessionId) return;
+          applyPlayerPlaybackRate(player, state.activePlaybackRate);
+        };
+
         player.onplaying = function () {
           if (currentSession !== playbackSessionId) return;
+          applyPlayerPlaybackRate(player, state.activePlaybackRate);
           setVoiceStatusDiagnostic("", "再生中: " + voiceCaption + " (MP3)");
         };
 
@@ -2329,20 +2357,18 @@
         };
 
         try {
+          applyPlayerPlaybackRate(player, state.activePlaybackRate);
           player.src = audioUrl;
-          player.playbackRate = rate;
-          if ("preservesPitch" in player) {
-            player.preservesPitch = true;
-          }
-          if ("webkitPreservesPitch" in player) {
-            player.webkitPreservesPitch = true;
-          }
           player.volume = 1.0;
           player.load();
+          applyPlayerPlaybackRate(player, state.activePlaybackRate);
 
           var playPromise = player.play();
-          if (playPromise && typeof playPromise.catch === "function") {
-            playPromise.catch(function (err) {
+          if (playPromise && typeof playPromise.then === "function") {
+            playPromise.then(function () {
+              if (currentSession !== playbackSessionId) return;
+              applyPlayerPlaybackRate(player, state.activePlaybackRate);
+            }).catch(function (err) {
               if (currentSession !== playbackSessionId) return;
               var errName = err && err.name ? String(err.name) : "";
               if (errName === "AbortError") return;
@@ -3414,7 +3440,8 @@
         el.speedSlider.addEventListener("input", function () {
           applySpeed(this.value, false);
           if (state.isPlaying && state.activeAudioMode === "mp3" && sharedAudioPlayer) {
-            sharedAudioPlayer.playbackRate = state.speed;
+            state.activePlaybackRate = state.speed;
+            applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
           }
         });
 
@@ -3422,7 +3449,8 @@
           applySpeed(this.value, true);
           if (state.isPlaying) {
             if (state.activeAudioMode === "mp3" && sharedAudioPlayer) {
-              sharedAudioPlayer.playbackRate = state.speed;
+              state.activePlaybackRate = state.speed;
+              applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
             } else {
               speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
             }
@@ -3434,7 +3462,8 @@
           showToast("再生速度を 1.00x にリセットしました");
           if (state.isPlaying) {
             if (state.activeAudioMode === "mp3" && sharedAudioPlayer) {
-              sharedAudioPlayer.playbackRate = state.speed;
+              state.activePlaybackRate = state.speed;
+              applyPlayerPlaybackRate(sharedAudioPlayer, state.speed);
             } else {
               speakAtIndex(state.sentenceIndex, { playAll: state.isPlayAll });
             }
