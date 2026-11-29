@@ -1815,21 +1815,22 @@
           <p id="speakTargetJa" class="ja-text"></p>
         </div>
 
+        <!-- 自分の録音再生（滑らかさチェック・単語チェック両方で共通利用） -->
+        <div id="aiRecordingWrap" class="ai-recording-playback hidden">
+          <div class="ai-recording-playback-head">
+            <span>あなたの録音（お手本と聴き比べ）</span>
+            <button type="button" id="aiRetryEvalBtn" class="btn hidden" style="min-height:32px; padding:4px 10px; font-size:0.76rem;">再採点する</button>
+          </div>
+          <audio id="aiPlaybackAudio" class="ai-recording-audio" controls playsinline></audio>
+        </div>
+
         <!-- モードA：AI滑らかさ・リエゾン発音チェック（録音） -->
         <div id="speakAiArea" style="display:flex; flex-direction:column; gap:12px;">
           <div class="grid-2">
             <button type="button" id="speakModelBtnAi" class="btn btn-soft">お手本を再生</button>
             <button type="button" id="speakAiRecordBtn" class="btn btn-primary">🎤 録音して採点</button>
           </div>
-          <div class="helper-note">※ 文全体の滑らかさ・リズム・リエゾン（音のつながり）をAIが音声から直接採点します（最大20秒）。</div>
-
-          <div id="aiRecordingWrap" class="ai-recording-playback hidden">
-            <div class="ai-recording-playback-head">
-              <span>あなたの録音（お手本と聴き比べ）</span>
-              <button type="button" id="aiRetryEvalBtn" class="btn hidden" style="min-height:32px; padding:4px 10px; font-size:0.76rem;">再採点する</button>
-            </div>
-            <audio id="aiPlaybackAudio" class="ai-recording-audio" controls playsinline></audio>
-          </div>
+          <div class="helper-note">※ 1回の録音で「滑らかさ・リエゾン」と「単語チェック」の両方を自動判定します（最大20秒）。</div>
 
           <div id="aiLoadingBox" class="ai-loading-box hidden">
             AI先生が発話の滑らかさ・音のつながりを聴いています...
@@ -1880,11 +1881,13 @@
               <div id="aiAdviceText"></div>
             </div>
 
+            <button type="button" id="btnJumpToWordCheck" class="btn btn-soft hidden">単語ごとのチェック結果を見る →</button>
+
             <div id="aiHeardNote" class="ai-heard-note hidden"></div>
           </div>
         </div>
 
-        <!-- モードB：従来のリアルタイム単語一致チェック -->
+        <!-- モードB：従来のリアルタイム単語一致チェック（AI録音結果も自動連携） -->
         <div id="speakWordArea" class="hidden" style="display:flex; flex-direction:column; gap:12px;">
           <div class="grid-2">
             <button type="button" id="speakModelBtn" class="btn btn-soft">お手本を再生</button>
@@ -1892,7 +1895,7 @@
           </div>
 
           <div id="speakRecognizedWrap" class="recognized-card hidden">
-            <div style="font-size:0.74rem; font-weight:700; color:var(--ink-muted); margin-bottom:4px;">認識されたテキスト</div>
+            <div id="speakRecognizedLabel" style="font-size:0.74rem; font-weight:700; color:var(--ink-muted); margin-bottom:4px;">認識されたテキスト</div>
             <div id="speakRecognizedText"></div>
           </div>
 
@@ -2165,10 +2168,12 @@
         aiLinkingText: document.getElementById("aiLinkingText"),
         aiAdviceCard: document.getElementById("aiAdviceCard"),
         aiAdviceText: document.getElementById("aiAdviceText"),
+        btnJumpToWordCheck: document.getElementById("btnJumpToWordCheck"),
         aiHeardNote: document.getElementById("aiHeardNote"),
         speakModelBtn: document.getElementById("speakModelBtn"),
         speakMicBtn: document.getElementById("speakMicBtn"),
         speakRecognizedWrap: document.getElementById("speakRecognizedWrap"),
+        speakRecognizedLabel: document.getElementById("speakRecognizedLabel"),
         speakRecognizedText: document.getElementById("speakRecognizedText"),
         speakResultSection: document.getElementById("speakResultSection"),
         speakScoreBadge: document.getElementById("speakScoreBadge"),
@@ -3606,6 +3611,7 @@
         var transcript = (state.finalTranscript + " " + state.interimTranscript).trim();
         if (!transcript) return;
 
+        el.speakRecognizedLabel.textContent = "認識されたテキスト";
         el.speakRecognizedWrap.classList.remove("hidden");
         el.speakRecognizedText.textContent = transcript;
 
@@ -3713,6 +3719,7 @@
         el.aiRetryEvalBtn.classList.add("hidden");
         el.aiLoadingBox.classList.add("hidden");
         el.aiResultSection.classList.add("hidden");
+        el.btnJumpToWordCheck.classList.add("hidden");
         updateAiRecordButtonUI();
       }
 
@@ -3766,6 +3773,27 @@
         }
       }
 
+      function syncWordCheckFromAiTranscript(heardText) {
+        var transcript = String(heardText || "").trim();
+        var sentence = getCurrentSentence();
+        if (!transcript || !sentence) {
+          el.btnJumpToWordCheck.classList.add("hidden");
+          return;
+        }
+
+        // AI録音の聴き取り結果をそのまま「単語チェック」タブへ自動反映（二度発声不要）
+        el.speakRecognizedLabel.textContent = "認識されたテキスト（AI録音から自動反映）";
+        el.speakRecognizedWrap.classList.remove("hidden");
+        el.speakRecognizedText.textContent = transcript;
+
+        var wordResult = compareText(sentence.text, transcript);
+        renderDiff(el.speakDiffBox, el.speakScoreBadge, wordResult, "一致率");
+        el.speakResultSection.classList.remove("hidden");
+
+        el.btnJumpToWordCheck.textContent = "単語ごとのチェック結果を見る（一致率 " + wordResult.percent + "%）→";
+        el.btnJumpToWordCheck.classList.remove("hidden");
+      }
+
       function renderAiEvaluation(res) {
         var overall = Math.max(0, Math.min(100, Math.round(Number(res.overallScore) || 0)));
         el.aiOverallBadge.textContent = "総合 " + overall + "点";
@@ -3810,8 +3838,10 @@
         if (res.heardSummary) {
           el.aiHeardNote.textContent = "聞き取れた発話: " + res.heardSummary;
           el.aiHeardNote.classList.remove("hidden");
+          syncWordCheckFromAiTranscript(res.heardSummary);
         } else {
           el.aiHeardNote.classList.add("hidden");
+          el.btnJumpToWordCheck.classList.add("hidden");
         }
 
         el.aiResultSection.classList.remove("hidden");
@@ -4465,6 +4495,9 @@
           if (state.aiLastBlob && !state.isAiEvaluating) {
             submitAiSpeechEvaluation(state.aiLastBlob, state.aiLastMimeType);
           }
+        });
+        el.btnJumpToWordCheck.addEventListener("click", function () {
+          switchSpeakMode("word");
         });
         el.speakModelBtn.addEventListener("click", function () {
           stopRecognition();
