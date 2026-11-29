@@ -58,7 +58,17 @@
 
 ---
 
-## 5. 現在のステップ
+## 5. 将来の言語追加時の変更対象（4ファイル一覧）
+
+将来4言語目（例：ドイツ語・イタリア語など）を追加する場合は、以下の4箇所を更新する：
+1. [index.html](./index.html)：言語切替ボタンおよび `LANG_META` / 音声優先リスト
+2. [scripts/generate-daily-news.mjs](./scripts/generate-daily-news.mjs)：`LANGUAGE_CONFIGS`（CEFR指針・公共メディアRSS）
+3. [scripts/generate-audio.py](./scripts/generate-audio.py)：`VOICE_MAP`（`edge-tts` 話者設定）
+4. [worker/src/index.ts](./worker/src/index.ts)：`LANG_COACHING_FOCUS`（発音・音のつながり指導ポイント）
+
+---
+
+## 6. 現在のステップ
 
 - **現在地**：**Step 3（公開前監査「守りの三柱」・GitHub Pages 公開 & iPhone/iPad での家族共有テスト）**
 - **完了済み**：

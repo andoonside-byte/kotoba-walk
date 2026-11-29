@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="Kotoba Walk" />
   <meta name="theme-color" content="#234638" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="180x180" href="./assets/apple-touch-icon.png" />
   <link rel="manifest" href="./manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -128,6 +131,24 @@
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--hairline);
       padding: max(10px, env(safe-area-inset-top)) 16px 8px;
+    }
+
+    /* ディクテーション入力中（キーボード表示時）はヘッダーを自動で極薄化 */
+    body.compact-header .sticky-header {
+      padding: max(6px, env(safe-area-inset-top)) 14px 6px;
+    }
+
+    body.compact-header .header-top,
+    body.compact-header .lang-switcher,
+    body.compact-header .speed-row,
+    body.compact-header .voice-status-bar,
+    body.compact-header .voice-warning-banner {
+      display: none !important;
+    }
+
+    body.compact-header .player-deck {
+      padding: 7px 10px;
+      gap: 6px;
     }
 
     .header-stack {
@@ -1441,6 +1462,44 @@
       line-height: 1.5;
     }
 
+    .ai-passcode-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: var(--ochre-soft);
+      border: 1px solid var(--ochre-border);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .ai-passcode-title {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--ochre-deep);
+    }
+
+    .ai-passcode-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    .ai-passcode-input {
+      flex: 1;
+      min-width: 0;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--ochre-border);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 16px;
+      outline: none;
+    }
+
+    .ai-passcode-input:focus {
+      border-color: var(--forest);
+    }
+
     /* =========================================================================
        ノートの奥付（利用案内・免責・プライバシーの控えめなフッター）
        ========================================================================= */
@@ -1832,6 +1891,20 @@
           </div>
           <div class="helper-note">※ 1回の録音で「滑らかさ・リエゾン」と「単語チェック」の両方を自動判定します（最大20秒）。</div>
 
+          <div id="aiPasscodeBox" class="ai-passcode-box hidden">
+            <div class="ai-passcode-title">家族用の合言葉を入力してください（初回のみ）</div>
+            <div class="ai-passcode-row">
+              <input
+                type="password"
+                id="aiPasscodeInput"
+                class="ai-passcode-input"
+                placeholder="合言葉を入力..."
+                autocomplete="off"
+              />
+              <button type="button" id="aiPasscodeSaveBtn" class="btn btn-primary">保存して採点</button>
+            </div>
+          </div>
+
           <div id="aiLoadingBox" class="ai-loading-box hidden">
             AI先生が発話の滑らかさ・音のつながりを聴いています...
           </div>
@@ -1921,7 +1994,7 @@
         <strong>利用案内・免責：</strong>掲載ニュースは各メディアの公開トピックをもとにAIが語学学習用に書き起こした4文教材です。事実の正確性・最新性は参考元メディアにてご確認ください。
       </div>
       <div>
-        <strong>プライバシー：</strong>言語設定・文字サイズ・再生速度や学習時の入力内容はすべてお使いの端末ブラウザ内のみで保存されます。「滑らかさチェック (AI)」実行時のみ、録音音声を採点のため一時的にAIサーバーへ送信しますが、音声データの保存・学習利用は行いません。
+        <strong>プライバシー：</strong>言語設定・文字サイズ・再生速度や学習時の入力内容はすべてお使いの端末ブラウザ内のみで保存されます。「滑らかさチェック (AI)」実行時のみ、採点のため録音音声を Google Gemini API へ一時送信します（当アプリ側での音声保存は行いません。処理内容は Google の利用規約・プライバシーポリシーに従います）。
       </div>
     </footer>
   </main>
@@ -1974,7 +2047,8 @@
       var STORAGE_KEYS = {
         lang: "kotoba_walk_lang_v1",
         scale: "kotoba_walk_scale_v1",
-        speed: "kotoba_walk_speed_v1"
+        speed: "kotoba_walk_speed_v1",
+        passcode: "kotoba_walk_family_passcode_v1"
       };
 
       var PREFERRED_NAMES = {
@@ -2153,6 +2227,9 @@
         aiRecordingWrap: document.getElementById("aiRecordingWrap"),
         aiRetryEvalBtn: document.getElementById("aiRetryEvalBtn"),
         aiPlaybackAudio: document.getElementById("aiPlaybackAudio"),
+        aiPasscodeBox: document.getElementById("aiPasscodeBox"),
+        aiPasscodeInput: document.getElementById("aiPasscodeInput"),
+        aiPasscodeSaveBtn: document.getElementById("aiPasscodeSaveBtn"),
         aiLoadingBox: document.getElementById("aiLoadingBox"),
         aiResultSection: document.getElementById("aiResultSection"),
         aiOverallBadge: document.getElementById("aiOverallBadge"),
@@ -3871,8 +3948,15 @@
         formData.append("lang", article.langPrefix || state.lang);
         formData.append("cefr", article.cefr || "");
 
+        var reqHeaders = {};
+        var savedPasscode = safeGetStorage(STORAGE_KEYS.passcode, "").trim();
+        if (savedPasscode) {
+          reqHeaders["X-Family-Passcode"] = savedPasscode;
+        }
+
         fetch(SPEECH_COACH_API_URL, {
           method: "POST",
+          headers: reqHeaders,
           body: formData
         })
           .then(function (res) {
@@ -3880,7 +3964,10 @@
               return {};
             }).then(function (data) {
               if (!res.ok || !data || !data.ok || !data.result) {
-                throw new Error((data && data.error) || ("採点サーバーエラー (HTTP " + res.status + ")"));
+                var errObj = new Error((data && data.error) || ("採点サーバーエラー (HTTP " + res.status + ")"));
+                errObj.status = res.status;
+                errObj.code = data && data.code ? data.code : "";
+                throw errObj;
               }
               return data.result;
             });
@@ -3889,6 +3976,7 @@
             if (currentEvalSession !== state.aiEvalSessionId) return;
             state.isAiEvaluating = false;
             el.aiLoadingBox.classList.add("hidden");
+            el.aiPasscodeBox.classList.add("hidden");
             updateAiRecordButtonUI();
             renderAiEvaluation(result);
           })
@@ -3896,9 +3984,20 @@
             if (currentEvalSession !== state.aiEvalSessionId) return;
             state.isAiEvaluating = false;
             el.aiLoadingBox.classList.add("hidden");
-            el.aiRetryEvalBtn.classList.remove("hidden");
             updateAiRecordButtonUI();
-            showSpeakGuide((err && err.message) || "AI採点に失敗しました。通信状況を確認のうえ「再採点する」をお試しください。");
+            if (err && (err.status === 401 || err.code === "PASSCODE_REQUIRED")) {
+              el.aiPasscodeBox.classList.remove("hidden");
+              el.aiRetryEvalBtn.classList.add("hidden");
+              showSpeakGuide(err.message || "家族用の合言葉を入力してください。");
+              try {
+                el.aiPasscodeInput.focus();
+              } catch (e) {
+                // 無視
+              }
+            } else {
+              el.aiRetryEvalBtn.classList.remove("hidden");
+              showSpeakGuide((err && err.message) || "AI採点に失敗しました。通信状況を確認のうえ「再採点する」をお試しください。");
+            }
           });
       }
 
@@ -4301,7 +4400,26 @@
       /* =====================================================================
          12. イベントリスナー登録 & アプリ初期化（遅延リトライ含む）
          ===================================================================== */
+      function capturePasscodeFromUrl() {
+        try {
+          var params = new URLSearchParams(window.location.search || "");
+          var pass = (params.get("pass") || "").trim();
+          if (!pass) return;
+          safeSetStorage(STORAGE_KEYS.passcode, pass);
+          params.delete("pass");
+          var cleanQuery = params.toString();
+          var cleanUrl = window.location.pathname + (cleanQuery ? "?" + cleanQuery : "") + (window.location.hash || "");
+          if (window.history && typeof window.history.replaceState === "function") {
+            window.history.replaceState(null, "", cleanUrl);
+          }
+          showToast("家族用の合言葉を設定しました");
+        } catch (err) {
+          // 無視
+        }
+      }
+
       function loadSavedPreferences() {
+        capturePasscodeFromUrl();
         var savedLang = safeGetStorage(STORAGE_KEYS.lang, "en");
         if (LANG_META[savedLang]) {
           state.lang = savedLang;
@@ -4466,6 +4584,42 @@
           el.dictInput.focus();
         });
         el.dictCheckBtn.addEventListener("click", gradeDictation);
+
+        // ディクテーション入力中はヘッダーを自動スリム化（キーボード表示時の見やすさ確保）
+        var compactBlurTimer = null;
+        el.dictInput.addEventListener("focus", function () {
+          if (compactBlurTimer) {
+            clearTimeout(compactBlurTimer);
+            compactBlurTimer = null;
+          }
+          document.body.classList.add("compact-header");
+        });
+        el.dictInput.addEventListener("blur", function () {
+          compactBlurTimer = setTimeout(function () {
+            document.body.classList.remove("compact-header");
+          }, 180);
+        });
+
+        el.aiPasscodeSaveBtn.addEventListener("click", function () {
+          var val = (el.aiPasscodeInput.value || "").trim();
+          if (!val) {
+            showToast("合言葉を入力してください");
+            return;
+          }
+          safeSetStorage(STORAGE_KEYS.passcode, val);
+          el.aiPasscodeInput.value = "";
+          el.aiPasscodeBox.classList.add("hidden");
+          showToast("合言葉を保存しました");
+          if (state.aiLastBlob && !state.isAiEvaluating) {
+            submitAiSpeechEvaluation(state.aiLastBlob, state.aiLastMimeType);
+          }
+        });
+        el.aiPasscodeInput.addEventListener("keydown", function (e) {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            el.aiPasscodeSaveBtn.click();
+          }
+        });
 
         el.speakPrevBtn.addEventListener("click", function () {
           moveToSentence(state.sentenceIndex - 1);

@@ -86,7 +86,7 @@ function isAllowedOrigin(origin: string | null): boolean {
 function buildCorsHeaders(origin: string | null): Record<string, string> {
 	const headers: Record<string, string> = {
 		"Access-Control-Allow-Methods": "GET, POST, OPTIONS",
-		"Access-Control-Allow-Headers": "Content-Type",
+		"Access-Control-Allow-Headers": "Content-Type, X-Family-Passcode",
 		"Access-Control-Max-Age": "86400",
 		Vary: "Origin",
 	};
@@ -94,6 +94,38 @@ function buildCorsHeaders(origin: string | null): Record<string, string> {
 		headers["Access-Control-Allow-Origin"] = origin;
 	}
 	return headers;
+}
+
+/**
+ * Web Crypto SHA-256 を用いた定数時間比較（タイミング攻撃耐性あり）
+ */
+async function timingSafeEqualString(a: string, b: string): Promise<boolean> {
+	const encoder = new TextEncoder();
+	const [hashA, hashB] = await Promise.all([
+		crypto.subtle.digest("SHA-256", encoder.encode(a)),
+		crypto.subtle.digest("SHA-256", encoder.encode(b)),
+	]);
+	const bytesA = new Uint8Array(hashA);
+	const bytesB = new Uint8Array(hashB);
+	let diff = 0;
+	for (let i = 0; i < bytesA.length; i++) {
+		diff |= bytesA[i] ^ bytesB[i];
+	}
+	return diff === 0;
+}
+
+function getConfiguredPasscode(): string {
+	const raw = (env as unknown as Record<string, string | undefined>).FAMILY_PASSCODE;
+	return typeof raw === "string" ? raw.trim() : "";
+}
+
+class GeminiApiError extends Error {
+	status: number;
+	constructor(message: string, status: number) {
+		super(message);
+		this.name = "GeminiApiError";
+		this.status = status;
+	}
 }
 
 function jsonResponse(
@@ -251,7 +283,10 @@ async function evaluateWithGemini(params: {
 			}
 
 			const errText = (await res.text()).slice(0, 300);
-			lastErr = new Error(`Gemini API (${modelName}) HTTP ${res.status}: ${errText}`);
+			lastErr = new GeminiApiError(
+				`Gemini API (${modelName}) HTTP ${res.status}: ${errText}`,
+				res.status,
+			);
 			console.log(
 				JSON.stringify({
 					event: "gemini_model_fallback",
@@ -261,7 +296,7 @@ async function evaluateWithGemini(params: {
 			);
 		} catch (err) {
 			const msg = err instanceof Error ? err.message : String(err);
-			lastErr = new Error(`Gemini API (${modelName}) failed: ${msg}`);
+			lastErr = new GeminiApiError(`Gemini API (${modelName}) failed: ${msg}`, 502);
 			console.log(
 				JSON.stringify({
 					event: "gemini_model_fallback",
@@ -272,7 +307,7 @@ async function evaluateWithGemini(params: {
 		}
 	}
 
-	throw lastErr || new Error("Gemini API evaluation failed");
+	throw lastErr || new GeminiApiError("Gemini API evaluation failed", 502);
 }
 
 export default {
@@ -298,6 +333,7 @@ export default {
 					ok: true,
 					service: "kotoba-walk-speech-coach",
 					configured: Boolean(env.GEMINI_API_KEY),
+					passcodeRequired: Boolean(getConfiguredPasscode()),
 				},
 				200,
 				origin,
@@ -315,6 +351,28 @@ export default {
 					403,
 					origin,
 				);
+			}
+
+			// 家族用合言葉が設定されている場合は定数時間比較で照合
+			const expectedPasscode = getConfiguredPasscode();
+			if (expectedPasscode) {
+				const providedPasscode = (
+					request.headers.get("X-Family-Passcode") || ""
+				).trim();
+				const matched =
+					providedPasscode.length > 0 &&
+					(await timingSafeEqualString(providedPasscode, expectedPasscode));
+				if (!matched) {
+					console.log(JSON.stringify({ event: "passcode_rejected" }));
+					return jsonResponse(
+						{
+							error: "家族用の合言葉が必要です。合言葉を入力してからもう一度お試しください。",
+							code: "PASSCODE_REQUIRED",
+						},
+						401,
+						origin,
+					);
+				}
 			}
 
 			const apiKey = (env.GEMINI_API_KEY || "").trim();
@@ -417,9 +475,25 @@ export default {
 				return jsonResponse({ ok: true, result: evaluation }, 200, origin);
 			} catch (err) {
 				const msg = err instanceof Error ? err.message : String(err);
+				const upstreamStatus = err instanceof GeminiApiError ? err.status : 502;
 				console.error(
-					JSON.stringify({ event: "speech_evaluation_error", message: msg }),
+					JSON.stringify({
+						event: "speech_evaluation_error",
+						status: upstreamStatus,
+						message: msg,
+					}),
 				);
+				if (upstreamStatus === 429) {
+					return jsonResponse(
+						{
+							error:
+								"現在AI採点が混み合っています（利用上限）。1分ほど待ってから再度お試しください。",
+							code: "RATE_LIMITED",
+						},
+						429,
+						origin,
+					);
+				}
 				return jsonResponse(
 					{
 						error:

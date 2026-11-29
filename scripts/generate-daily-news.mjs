@@ -26,10 +26,11 @@ const NEWS_DIR = path.join(ROOT_DIR, "data", "news");
 const INDEX_FILE = path.join(NEWS_DIR, "index.json");
 
 const DEFAULT_GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
+const FALLBACK_GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.8-flash"];
 const REQUEST_TIMEOUT_MS = 20000;
 
 /**
- * 各言語の設定（レベル・UIメタデータ・RSSソース候補）
+ * 各言語の設定（レベル・UIメタデータ・公共放送中心のRSSソース候補）
  */
 const LANGUAGE_CONFIGS = [
   {
@@ -44,7 +45,7 @@ const LANGUAGE_CONFIGS = [
     feeds: [
       { name: "BBC News", url: "https://feeds.bbci.co.uk/news/world/rss.xml" },
       { name: "NPR News", url: "https://feeds.npr.org/1001/rss.xml" },
-      { name: "The Guardian", url: "https://www.theguardian.com/world/rss" }
+      { name: "DW News", url: "https://rss.dw.com/rdf/rss-en-world" }
     ]
   },
   {
@@ -59,7 +60,7 @@ const LANGUAGE_CONFIGS = [
     feeds: [
       { name: "France 24", url: "https://www.france24.com/fr/rss" },
       { name: "RFI", url: "https://www.rfi.fr/fr/rss" },
-      { name: "Le Monde", url: "https://www.lemonde.fr/rss/une.xml" }
+      { name: "DW Français", url: "https://rss.dw.com/rdf/rss-fr-all" }
     ]
   },
   {
@@ -74,7 +75,7 @@ const LANGUAGE_CONFIGS = [
     feeds: [
       { name: "BBC News Mundo", url: "https://feeds.bbci.co.uk/mundo/rss.xml" },
       { name: "France 24 Español", url: "https://www.france24.com/es/rss" },
-      { name: "El País", url: "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada" }
+      { name: "DW Español", url: "https://rss.dw.com/rdf/rss-sp-all" }
     ]
   }
 ];
@@ -381,59 +382,72 @@ function validateGeneratedArticle(raw, langConfig) {
 }
 
 async function generateArticleWithGemini(apiKey, langConfig, topic, targetDate) {
-  const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
-    DEFAULT_GEMINI_MODEL
-  )}:generateContent`;
+  const modelsToTry = Array.from(
+    new Set([DEFAULT_GEMINI_MODEL, ...FALLBACK_GEMINI_MODELS].filter(Boolean))
+  );
 
-  const body = {
-    contents: [
-      {
-        role: "user",
-        parts: [{ text: buildPrompt(langConfig, topic, targetDate) }]
-      }
-    ],
-    generationConfig: {
+  let lastError = null;
+  for (const modelName of modelsToTry) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(
+      modelName
+    )}:generateContent`;
+
+    const generationConfig = {
       temperature: 0.4,
       responseMimeType: "application/json",
       responseSchema: GEMINI_RESPONSE_SCHEMA
+    };
+    if (modelName.includes("3.8")) {
+      generationConfig.thinkingConfig = { thinkingLevel: "low" };
     }
-  };
 
-  let lastError = null;
-  for (let attempt = 1; attempt <= 3; attempt++) {
-    try {
-      const res = await fetchWithTimeout(endpoint, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          "x-goog-api-key": apiKey
-        },
-        body: JSON.stringify(body)
-      });
+    const body = {
+      contents: [
+        {
+          role: "user",
+          parts: [{ text: buildPrompt(langConfig, topic, targetDate) }]
+        }
+      ],
+      generationConfig
+    };
 
-      if (!res.ok) {
-        const errText = await res.text();
-        throw new Error(`Gemini API HTTP ${res.status}: ${errText.slice(0, 300)}`);
-      }
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      try {
+        const res = await fetchWithTimeout(endpoint, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "x-goog-api-key": apiKey
+          },
+          body: JSON.stringify(body)
+        });
 
-      const data = await res.json();
-      const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!text) {
-        throw new Error("Gemini API レスポンスに生成テキストが含まれていません");
-      }
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(`Gemini API (${modelName}) HTTP ${res.status}: ${errText.slice(0, 300)}`);
+        }
 
-      const parsed = JSON.parse(text);
-      return validateGeneratedArticle(parsed, langConfig);
-    } catch (err) {
-      lastError = err;
-      if (attempt < 3) {
-        const waitMs = attempt * 2000;
-        console.warn(
-          `[${langConfig.key}] 生成リトライ (${attempt}/3): ${err.message} (${waitMs}ms待機)`
-        );
-        await new Promise((r) => setTimeout(r, waitMs));
+        const data = await res.json();
+        const text = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+        if (!text) {
+          throw new Error(`Gemini API (${modelName}) レスポンスに生成テキストが含まれていません`);
+        }
+
+        const parsed = JSON.parse(text);
+        return validateGeneratedArticle(parsed, langConfig);
+      } catch (err) {
+        lastError = err;
+        if (attempt < 2) {
+          const waitMs = 2000;
+          console.warn(
+            `[${langConfig.key}] (${modelName}) リトライ: ${err.message} (${waitMs}ms待機)`
+          );
+          await new Promise((r) => setTimeout(r, waitMs));
+        }
       }
     }
+
+    console.warn(`[${langConfig.key}] ${modelName} が失敗したため次モデルへフォールバックします`);
   }
 
   throw lastError;

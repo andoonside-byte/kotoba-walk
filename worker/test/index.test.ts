@@ -30,4 +30,7 @@ it("許可オリジンのプリフライトリクエストに204とCORSヘッダ
 	expect(response.headers.get("Access-Control-Allow-Origin")).toBe(
 		"https://andoonside-byte.github.io",
 	);
+	expect(response.headers.get("Access-Control-Allow-Headers")).toContain(
+		"X-Family-Passcode",
+	);
 });
