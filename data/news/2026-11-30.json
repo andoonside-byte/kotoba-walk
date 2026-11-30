@@ -1,126 +1,547 @@
 {
+  "schemaVersion": 2,
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T06:43:15+09:00",
+  "generatedAt": "2026-11-30T21:28:36+09:00",
   "articles": {
     "en": {
-      "id": "en-20261130-netanyahu-eisenkot-talks",
-      "date": "2026-11-30",
-      "langPrefix": "en",
-      "langCode": "en-US",
-      "langLabel": "英語",
-      "cefr": "A2-B1",
-      "title": "Israeli Leaders Discuss Differences",
-      "titleJa": "イスラエルの指導者らが相違点について協議",
-      "placeholder": "聞こえた英文をここに入力してください...",
-      "sourceName": "BBC News",
-      "sourceUrl": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        {
-          "id": 1,
-          "text": "Israeli leaders recently held a meeting to discuss their important political differences.",
-          "ja": "イスラエルの指導者たちが最近、重要な政治的意見の相違について話し合うため会談を開きました。",
-          "audio": "data/audio/2026-11-30/en-1.mp3"
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261130-kim-jong-un-china-visit",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Kim Jong Un Will Visit China",
+          "titleJa": "金正恩氏が中国を訪問へ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "North Korea said that Kim Jong Un will visit China soon.",
+              "ja": "北朝鮮は、金正恩氏がまもなく中国を訪問すると発表しました。",
+              "audio": "data/audio/2026-11-30/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He wants to meet with Chinese leader Xi Jinping.",
+              "ja": "彼は中国の指導者である習近平氏と会談したいと考えています。",
+              "audio": "data/audio/2026-11-30/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Xi Jinping went to Pyongyang earlier this year in June.",
+              "ja": "習近平氏は今年の6月に平壌を訪れていました。",
+              "audio": "data/audio/2026-11-30/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This will be their second meeting of the year.",
+              "ja": "今回が今年で2回目の会談となります。",
+              "audio": "data/audio/2026-11-30/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
         },
-        {
-          "id": 2,
-          "text": "Caretaker Prime Minister Benjamin Netanyahu talked with opposition leader Gadi Eisenkot.",
-          "ja": "ベンヤミン・ネタニヤフ暫定首相が、野党指導者のガディ・アイゼンコット氏と対話しました。",
-          "audio": "data/audio/2026-11-30/en-2.mp3"
+        "normal": {
+          "id": "en-news-normal-20261130-kim-jong-un-china-visit",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "North Korean Leader Plans China Trip",
+          "titleJa": "北朝鮮の指導者が中国訪問を計画",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "State media reported that North Korean leader Kim Jong Un is planning a trip to China.",
+              "ja": "国営メディアは、北朝鮮の金正恩委員長が中国への訪問を計画していると報じました。",
+              "audio": "data/audio/2026-11-30/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "During his visit, he is expected to hold discussions with Chinese President Xi Jinping.",
+              "ja": "訪問中、彼は習近平中国国家主席と会談を行う見通しです。",
+              "audio": "data/audio/2026-11-30/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This upcoming journey follows President Xi's official visit to Pyongyang back in June.",
+              "ja": "今回の訪中は、習主席が6月に平壌を公式訪問したことに続くものです。",
+              "audio": "data/audio/2026-11-30/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This meeting will mark their second summit together within this single year.",
+              "ja": "今回の会談は、今年に入ってから彼らにとって2回目の首脳会談となります。",
+              "audio": "data/audio/2026-11-30/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
         },
-        {
-          "id": 3,
-          "text": "Both politicians tried to find common ground but could not bridge their big gaps.",
-          "ja": "両政治家は共通点を見出そうとしましたが、大きな溝を埋めることはできませんでした。",
-          "audio": "data/audio/2026-11-30/en-3.mp3"
-        },
-        {
-          "id": 4,
-          "text": "Local reports indicate that no further discussions are planned at this moment.",
-          "ja": "現地報道によると、現時点でさらなる協議の予定はないということです。",
-          "audio": "data/audio/2026-11-30/en-4.mp3"
+        "hard": {
+          "id": "en-news-hard-20261130-kim-jong-un-china-visit",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Kim Jong Un Set for Second China Summit",
+          "titleJa": "金正恩氏、今年2度目の中国首脳会談へ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Official state media has announced that North Korean leader Kim Jong Un will soon embark on a diplomatic visit to China.",
+              "ja": "公式国営メディアは、北朝鮮の金正恩指導者がまもなく外交使節として中国を訪問すると発表しました。",
+              "audio": "data/audio/2026-11-30/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The anticipated summit with President Xi Jinping underscores ongoing efforts to strengthen bilateral ties between the two nations.",
+              "ja": "習近平主席との予想される首脳会談は、両国間の二国間関係を強化するための継続的な努力を強調しています。",
+              "audio": "data/audio/2026-11-30/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This diplomatic exchange comes on the heels of President Xi's high-profile trip to Pyongyang earlier in June.",
+              "ja": "今回の外交的交流は、習主席が6月上旬に平壌へ行った注目度の高い訪問に続くものです。",
+              "audio": "data/audio/2026-11-30/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Having already met once this year, both leaders are poised to further discuss regional security and cooperation.",
+              "ja": "今年すでに一度会談している両指導者は、地域の安全保障と協力についてさらに協議する構えを見せています。",
+              "audio": "data/audio/2026-11-30/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
         }
-      ],
-      "audioVoice": "Jenny (en-US)"
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261130-local-market-discovery",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Morning at the Local Market",
+          "titleJa": "地元の朝市でのひととき",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Traveling is wonderful because you can see how local people live.",
+              "ja": "旅をすると、地元の人がどのように暮らしているかがよく見えて素晴らしいです。",
+              "audio": "data/audio/2026-11-30/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I visited a small weekend market in a quiet town.",
+              "ja": "私は静かな町にある小さな週末のマーケットを訪れました。",
+              "audio": "data/audio/2026-11-30/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The baker smiled and gave me a warm, freshly baked loaf of bread.",
+              "ja": "パン屋さんは笑顔で、温かくて焼き立てのパンをひとつ手渡してくれました。",
+              "audio": "data/audio/2026-11-30/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Small moments like this make every journey special.",
+              "ja": "こうした小さな瞬間が、どんな旅も特別なものにしてくれます。",
+              "audio": "data/audio/2026-11-30/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261130-local-market-discovery",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Daily Life on the Road",
+          "titleJa": "旅先で見つけたふだんの暮らし",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "One of the greatest joys of traveling is stepping away from the usual tourist spots.",
+              "ja": "旅の大きな喜びのひとつは、いつもの観光地からちょっと離れてみることです。",
+              "audio": "data/audio/2026-11-30/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Walking through a neighborhood market reveals the rhythm of everyday life.",
+              "ja": "近所のマーケットを歩くと、日々の暮らしの心地よいリズムが見えてきます。",
+              "audio": "data/audio/2026-11-30/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Friendly vendors proudly share stories about their homemade jams and autumn harvest vegetables.",
+              "ja": "気さくな店主たちが、手作りのジャムや秋の実りについて誇らしげに語ってくれます。",
+              "audio": "data/audio/2026-11-30/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet encounters connect us deeply with the places we visit.",
+              "ja": "こうした静かな出会いが、訪れた街と私たちを深く結びつけてくれます。",
+              "audio": "data/audio/2026-11-30/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261130-local-market-discovery",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Quiet Charm of Neighborhood Markets",
+          "titleJa": "近所の市場が放つ、静かな魅力",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "True immersion in a new culture often begins far beyond the crowded historic landmarks.",
+              "ja": "新しい文化への本当の没入は、混雑した歴史的名所からはるか離れた場所で始まります。",
+              "audio": "data/audio/2026-11-30/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Wandering through a neighborhood farmers market offers an authentic glimpse into local routines.",
+              "ja": "地域のファーマーズマーケットをそぞろ歩けば、地元の人々のルーティンをありのままに垣間見ることができます。",
+              "audio": "data/audio/2026-11-30/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Conversations with artisans trading neighborhood news over steaming cups of tea reveal a community's gentle heartbeat.",
+              "ja": "温かいお茶を片手に近況を交わす職人たちとの会話から、そのコミュニティの穏やかな鼓動が伝わってきます。",
+              "audio": "data/audio/2026-11-30/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "It is these unassuming, genuine interactions that linger in our memories long after the journey ends.",
+              "ja": "旅が終わった後も私たちの記憶に長く残り続けるのは、まさにこうした気取らない本物の触れ合いなのです。",
+              "audio": "data/audio/2026-11-30/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
     },
     "fr": {
-      "id": "fr-20261130-africa-europe-economic-alliance",
-      "date": "2026-11-30",
-      "langPrefix": "fr",
-      "langCode": "fr-FR",
-      "langLabel": "フランス語",
-      "cefr": "B1-B2",
-      "title": "Vers une nouvelle alliance économique entre l'Afrique et l'Europe",
-      "titleJa": "アフリカとヨーロッパの間で新たな経済同盟へ向けて",
-      "placeholder": "聞こえたフランス語をここに入力してください...",
-      "sourceName": "France 24",
-      "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261129-afrique-europe-vers-une-nouvelle-alliance-dans-un-monde-en-trois-verticales",
-      "sentences": [
-        {
-          "id": 1,
-          "text": "Face aux mutations de la mondialisation actuelle, l'économiste Jean-Louis Guigou propose un nouveau modèle de développement.",
-          "ja": "現在のグローバル化の変化に直面し、経済学者のジャン・ルイ・ギグー氏は新しい発展モデルを提案しています。",
-          "audio": "data/audio/2026-11-30/fr-1.mp3"
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261130-guinea-bissau-elections-postponed",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La CEDEAO inquiète pour la Guinée-Bissau",
+          "titleJa": "西アフリカ諸国経済共同体、ギニアビサウの選挙延期に懸念",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261130-guin%C3%A9e-bissau-la-cedeao-se-dit-pr%C3%A9occup%C3%A9e-apr%C3%A8s-le-report-des-%C3%A9lections",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La CEDEAO exprime sa grande inquiétude après le report des élections en Guinée-Bissau.",
+              "ja": "西アフリカ諸国経済共同体は、ギニアビサウの選挙延期を受けて強い懸念を表明しています。",
+              "audio": "data/audio/2026-11-30/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les autorités militaires ont décidé de repousser ce scrutin important jusqu'en novembre 2028.",
+              "ja": "軍部当局はこの重要な投票を2028年11月まで先送りすることを決定しました。",
+              "audio": "data/audio/2026-11-30/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'organisation régionale demande aux militaires de changer rapidement leur calendrier de transition.",
+              "ja": "同地域機関は軍に対し、移行期の日程を速やかに見直すよう求めています。",
+              "audio": "data/audio/2026-11-30/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle appelle à un retour rapide et pacifique à l'ordre constitutionnel dans le pays.",
+              "ja": "同機関は国内における憲法秩序の迅速かつ平和的な回復を呼びかけています。",
+              "audio": "data/audio/2026-11-30/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         },
-        {
-          "id": 2,
-          "text": "Son ouvrage suggère d'organiser l'économie mondiale en trois grands blocs verticaux du nord vers le sud.",
-          "ja": "彼の著書は、世界経済を北から南へ向かう3つの大きな垂直ブロックに組織することを提案しています。",
-          "audio": "data/audio/2026-11-30/fr-2.mp3"
+        "normal": {
+          "id": "fr-news-normal-20261130-guinea-bissau-elections-postponed",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Guinée-Bissau : la CEDEAO réclame un nouveau calendrier électoral",
+          "titleJa": "ギニアビサウ：CEDEAOが新たな選挙日程を要求",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261130-guin%C3%A9e-bissau-la-cedeao-se-dit-pr%C3%A9occup%C3%A9e-apr%C3%A8s-le-report-des-%C3%A9lections",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'organisation ouest-africaine manifeste sa vive préoccupation suite au report des élections générales en Guinée-Bissau.",
+              "ja": "西アフリカの機関は、ギニアビサウにおける一般選挙の延期を受け、強い懸念を表明しています。",
+              "audio": "data/audio/2026-11-30/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En effet, les dirigeants militaires ont repoussé la tenue du scrutin jusqu'à la fin de l'année 2028.",
+              "ja": "事実、軍指導部は選挙の実施を2028年末まで先送りしました。",
+              "audio": "data/audio/2026-11-30/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Face à cette situation, la CEDEAO exhorte les autorités en place à réexaminer leur plan de transition politique.",
+              "ja": "この状況に直面し、CEDEAOは現在の当局に対し、政治的な移行計画を再検討するよう強く促しています。",
+              "audio": "data/audio/2026-11-30/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "L'objectif principal demeure d'accélérer le rétablissement des institutions démocratiques et constitutionnelles.",
+              "ja": "主な目的は、民主主義および憲法上の諸機関の回復を加速させることに他なりません。",
+              "audio": "data/audio/2026-11-30/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         },
-        {
-          "id": 3,
-          "text": "Il plaide en particulier pour un partenariat stratégique renforcé entre les pays européens et le continent africain.",
-          "ja": "彼は特に、ヨーロッパ諸国とアフリカ大陸の間の強化された戦略的パートナーシップを主張しています。",
-          "audio": "data/audio/2026-11-30/fr-3.mp3"
-        },
-        {
-          "id": 4,
-          "text": "Cette coopération doit se baser sur la coproduction industrielle et un partage équitable de la valeur ajoutée.",
-          "ja": "この協力は、産業上の共同生産と付加価値の公平な分配に基づかなければなりません。",
-          "audio": "data/audio/2026-11-30/fr-4.mp3"
+        "hard": {
+          "id": "fr-news-hard-20261130-guinea-bissau-elections-postponed",
+          "date": "2026-11-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Report électoral en Guinée-Bissau : l'injonction de la CEDEAO",
+          "titleJa": "ギニアビサウの選挙延期：CEDEAOによる強い勧告",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261130-guin%C3%A9e-bissau-la-cedeao-se-dit-pr%C3%A9occup%C3%A9e-apr%C3%A8s-le-report-des-%C3%A9lections",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vivement préoccupée par le report des élections au mois de novembre 2028, la CEDEAO monte au créneau en Guinée-Bissau.",
+              "ja": "2028年11月への選挙延期に激しい懸念を抱き、CEDEAOはギニアビサウに関して公に声を大にしています。",
+              "audio": "data/audio/2026-11-30/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'organisation sous-régionale somme les autorités de transition de revoir leur copie quant au calendrier institutionnel.",
+              "ja": "同地域機関は、統治機構の日程に関して移行期当局に計画の再考を厳しく求めています。",
+              "audio": "data/audio/2026-11-30/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Bien que les militaires invoquent divers impératifs, la communauté internationale exige des garanties tangibles sur le transfert du pouvoir.",
+              "ja": "軍が様々なやむを得ない事情を主張する一方で、国際社会は権力移譲に関する確実な保証を要求しています。",
+              "audio": "data/audio/2026-11-30/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il est impératif d'accélérer la transition afin de renouer au plus vite avec l'ordre constitutionnel et la stabilité.",
+              "ja": "憲法秩序と安定を早急に取り戻すため、移行プロセスを加速させることが不可欠です。",
+              "audio": "data/audio/2026-11-30/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         }
-      ],
-      "audioVoice": "Denise (fr-FR)"
-    },
-    "es": {
-      "id": "es-20261130-spain-election-results",
-      "date": "2026-11-30",
-      "langPrefix": "es",
-      "langCode": "es-ES",
-      "langLabel": "スペイン語",
-      "cefr": "A1-A2",
-      "title": "Elecciones generales en España",
-      "titleJa": "スペインの総選挙",
-      "placeholder": "聞こえたスペイン語をここに入力してください...",
-      "sourceName": "BBC News Mundo",
-      "sourceUrl": "https://www.bbc.com/mundo/articles/cwgklzygd5gno?at_medium=RSS&at_campaign=rss",
-      "sentences": [
-        {
-          "id": 1,
-          "text": "Hoy los ciudadanos de España participan en una nueva jornada de votación importante.",
-          "ja": "本日、スペインの市民たちが重要な投票の日に参加しています。",
-          "audio": "data/audio/2026-11-30/es-1.mp3"
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261130-autumn-pumpkin-soup",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La soupe de citrouille",
+          "titleJa": "かぼちゃのスープ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'automne arrive et le marché propose de belles citrouilles.",
+              "ja": "秋がやってきて、マルシェには美しいかぼちゃが並んでいます。",
+              "audio": "data/audio/2026-11-30/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je coupe les légumes en morceaux avec un grand couteau.",
+              "ja": "私は大きな包丁で野菜を一口大に切ります。",
+              "audio": "data/audio/2026-11-30/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La soupe mijote doucement dans la vieille cocotte en fonte.",
+              "ja": "古い鋳物の鍋でスープがことことと優しく煮込まれます。",
+              "audio": "data/audio/2026-11-30/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Un bol chaud réconforte toute la famille le soir.",
+              "ja": "温かい一杯のスープが、夜の家族みんなの心を癒してくれます。",
+              "audio": "data/audio/2026-11-30/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         },
-        {
-          "id": 2,
-          "text": "El recuento rápido de los votos muestra una ventaja clara de los partidos de derecha.",
-          "ja": "迅速な開票作業は、右派政党の明確な優勢を示しています。",
-          "audio": "data/audio/2026-11-30/es-2.mp3"
+        "normal": {
+          "id": "fr-daily-normal-20261130-autumn-pumpkin-soup",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Un velouté chaleureux d'automne",
+          "titleJa": "心温まる秋のポタージュ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque les premières fraîcheurs s'installent, j'aime cuisiner un velouté de citrouille.",
+              "ja": "肌寒さが感じられるようになると、私はかぼちゃのポタージュを作るのが好きです。",
+              "audio": "data/audio/2026-11-30/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Après avoir fait revenir l'oignon, j'ajoute les cubes de courge et un bouillon parfumé.",
+              "ja": "玉ねぎをしんなりさせたら、角切りにしたかぼちゃと風味豊かなブイヨンを加えます。",
+              "audio": "data/audio/2026-11-30/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Quelques gouttes de crème fraîche et une pincée de muscade subliment la préparation.",
+              "ja": "生クリームを数滴たらし、ナツメグをひと振りが、料理を一層引き立てます。",
+              "audio": "data/audio/2026-11-30/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce plat simple et réconfortant illumine les soirées grises de novembre.",
+              "ja": "このシンプルで心休まる一皿が、どんよりとした11月の夜を明るくしてくれます。",
+              "audio": "data/audio/2026-11-30/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         },
-        {
-          "id": 3,
-          "text": "El Partido Popular y Vox podrían conseguir la mayoría absoluta en el parlamento.",
-          "ja": "国民党とボックスが議会で過半数を獲得する可能性があります。",
-          "audio": "data/audio/2026-11-30/es-3.mp3"
-        },
-        {
-          "id": 4,
-          "text": "Los resultados finales de estas elecciones importantes se conocerán muy pronto.",
-          "ja": "これら重要な選挙の最終結果はまもなく判明するでしょう。",
-          "audio": "data/audio/2026-11-30/es-4.mp3"
+        "hard": {
+          "id": "fr-daily-hard-20261130-autumn-pumpkin-soup",
+          "date": "2026-11-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art discret du velouté automnal",
+          "titleJa": "秋のポタージュが奏でるささやかな芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À mesure que les feuilles d'automne rougissent, la cuisine se pare des teintes chaleureuses des courges de saison.",
+              "ja": "秋の葉が赤味を帯びていくにつれて、台所は旬のかぼちゃの温かみのある色合いに彩られます。",
+              "audio": "data/audio/2026-11-30/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En faisant caraméliser lentement les morceaux de citrouille, on libère des saveurs subtilement sucrées qui font tout le charme de la recette.",
+              "ja": "かぼちゃの塊をじっくりとキャラメリゼすることで、レシピの魅力であるほのかな甘みが引き出されます。",
+              "audio": "data/audio/2026-11-30/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Enrichi d'une pointe de cannelle et d'un nuage de crème, le velouté gagne en onctuosité et en complexité aromatique.",
+              "ja": "ほんの少しのシナモンと一なすの生クリームを加えることで、ポタージュはなめらかさと香りの奥行きを増していきます。",
+              "audio": "data/audio/2026-11-30/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Dégustée près de la fenêtre tandis que la pluie bat les carreaux, cette soupe incarne à elle seule la douceur de vivre de la saison.",
+              "ja": "雨が窓ガラスを打つなか窓辺で味わうこのスープは、それだけで季節の暮らしの優しさを体現しています。",
+              "audio": "data/audio/2026-11-30/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
         }
-      ],
-      "audioVoice": "Elvira (es-ES)"
+      }
     }
   }
 }
