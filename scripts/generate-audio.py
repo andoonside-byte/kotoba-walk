@@ -1,19 +1,14 @@
 #!/usr/bin/env python3
 """
-Kotoba Walk ニュース音声（MP3）自動生成スクリプト
+Kotoba Walk ニュース＆暮らし音声（MP3）自動生成スクリプト（v2 / v1 両対応）
 
 処理の流れ:
-1. data/news/YYYY-MM-DD.json を読み込み、英・仏・西それぞれの4文を取得
-2. edge-tts（Microsoft ニューラル音声）で1文ごとに軽量MP3を生成
-   出力先: data/audio/YYYY-MM-DD/{lang}-{1..4}.mp3
+1. data/news/YYYY-MM-DD.json を読み込み、英語・フランス語の各記事（2テーマ × 3難易度）を取得
+2. edge-tts（Microsoft ニューラル音声）で1文ごとに軽量MP3を並列生成
+   - 新形式(v2): data/audio/YYYY-MM-DD/{lang}-{theme}-{level}-{1..4}.mp3
+   - 旧形式(v1): data/audio/YYYY-MM-DD/{lang}-{1..4}.mp3
 3. 各文JSONに "audio" パス、各記事JSONに "audioVoice" を記録して保存
 4. 保持日数を超えた古い data/audio/YYYY-MM-DD/ フォルダを自動整理（テキストJSONは保持）
-
-使い方:
-  python3 scripts/generate-audio.py                    # 最新日を対象
-  python3 scripts/generate-audio.py --date 2026-11-29  # 指定日を対象
-  python3 scripts/generate-audio.py --all              # 全日付を対象
-  python3 scripts/generate-audio.py --force            # 既存MP3を上書き再生成
 """
 
 from __future__ import annotations
@@ -25,6 +20,7 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from typing import Any
 
 import edge_tts
 
@@ -33,26 +29,33 @@ NEWS_DIR = ROOT_DIR / "data" / "news"
 AUDIO_DIR = ROOT_DIR / "data" / "audio"
 INDEX_FILE = NEWS_DIR / "index.json"
 
-# 言語ごとの自然なニュース読み上げ用ニューラル音声
+# 言語ごとの自然なニューラル音声（英語・フランス語の2言語）
 VOICE_MAP: dict[str, dict[str, str]] = {
     "en": {"voice": "en-US-JennyNeural", "label": "Jenny (en-US)"},
     "fr": {"voice": "fr-FR-DeniseNeural", "label": "Denise (fr-FR)"},
-    "es": {"voice": "es-ES-ElviraNeural", "label": "Elvira (es-ES)"},
 }
 
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+MAX_CONCURRENCY = 4
 
 
-async def synthesize_with_retry(text: str, voice: str, out_path: Path, retries: int = 3) -> None:
-    """1文のテキストをMP3として保存（一時エラー時は最大3回リトライ）"""
+async def synthesize_with_retry(
+    text: str,
+    voice: str,
+    out_path: Path,
+    sem: asyncio.Semaphore,
+    retries: int = 3,
+) -> None:
+    """1文のテキストをMP3として保存（セマフォ並列制御 + 最大3回リトライ）"""
     out_path.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = out_path.with_suffix(".tmp.mp3")
 
     last_err: Exception | None = None
     for attempt in range(1, retries + 1):
         try:
-            communicate = edge_tts.Communicate(text=text, voice=voice)
-            await communicate.save(str(tmp_path))
+            async with sem:
+                communicate = edge_tts.Communicate(text=text, voice=voice)
+                await communicate.save(str(tmp_path))
             if not tmp_path.exists() or tmp_path.stat().st_size < 1000:
                 raise RuntimeError("生成されたMP3ファイルが空または極小です")
             tmp_path.replace(out_path)
@@ -63,59 +66,98 @@ async def synthesize_with_retry(text: str, voice: str, out_path: Path, retries: 
                 tmp_path.unlink(missing_ok=True)
             if attempt < retries:
                 wait_sec = attempt * 2
-                print(f"  リトライ ({attempt}/{retries}): {err} ({wait_sec}秒待機)", flush=True)
+                print(f"  リトライ ({attempt}/{retries}) [{out_path.name}]: {err} ({wait_sec}秒待機)", flush=True)
                 await asyncio.sleep(wait_sec)
 
     raise RuntimeError(f"音声生成に失敗しました ({out_path.name}): {last_err}")
 
 
+def iter_articles(payload: dict[str, Any]):
+    """v2（lang -> theme -> level）および v1（lang）の記事を統一的に列挙する"""
+    articles = payload.get("articles") or {}
+    for lang_key, lang_node in articles.items():
+        if lang_key not in VOICE_MAP or not isinstance(lang_node, dict):
+            continue
+
+        # 旧スキーマ (v1): articles[lang].sentences
+        if isinstance(lang_node.get("sentences"), list):
+            yield lang_key, "", "", lang_node
+            continue
+
+        # 新スキーマ (v2): articles[lang][theme][level].sentences
+        for theme_key, theme_node in lang_node.items():
+            if not isinstance(theme_node, dict):
+                continue
+            for level_key, article in theme_node.items():
+                if isinstance(article, dict) and isinstance(article.get("sentences"), list):
+                    yield lang_key, theme_key, level_key, article
+
+
 async def process_date(date_str: str, force: bool = False) -> int:
-    """指定日のニュースJSONに対して英・仏・西のMP3を生成しJSONへリンクを追記"""
+    """指定日のニュースJSONに対して全記事のMP3を並列生成しJSONへリンクを追記"""
     news_file = NEWS_DIR / f"{date_str}.json"
     if not news_file.exists():
         raise FileNotFoundError(f"ニュースJSONが見つかりません: {news_file}")
 
     payload = json.loads(news_file.read_text(encoding="utf-8"))
-    articles = payload.get("articles") or {}
-    generated_count = 0
+    sem = asyncio.Semaphore(MAX_CONCURRENCY)
+    tasks: list[asyncio.Task[bool]] = []
 
-    for lang_key, article in articles.items():
-        voice_info = VOICE_MAP.get(lang_key)
-        if not voice_info:
-            continue
+    async def handle_sentence(
+        sentence: dict[str, Any],
+        voice_id: str,
+        rel_audio: str,
+        tag: str,
+    ) -> bool:
+        text = str(sentence.get("text") or "").strip()
+        if not text:
+            return False
+        abs_audio = ROOT_DIR / rel_audio
+        generated = False
+        if force or not abs_audio.exists() or abs_audio.stat().st_size < 1000:
+            print(f"[{date_str}][{tag}] 生成中 ({voice_id})...", flush=True)
+            await synthesize_with_retry(text=text, voice=voice_id, out_path=abs_audio, sem=sem)
+            generated = True
+        sentence["audio"] = rel_audio
+        return generated
 
-        voice_id = voice_info["voice"]
+    article_entries = list(iter_articles(payload))
+    for lang_key, theme_key, level_key, article in article_entries:
+        voice_info = VOICE_MAP[lang_key]
         sentences = article.get("sentences") or []
-        all_ok = True
+        prefix = f"{lang_key}-{theme_key}-{level_key}" if theme_key and level_key else lang_key
 
         for idx, sentence in enumerate(sentences, start=1):
-            text = str(sentence.get("text") or "").strip()
-            if not text:
-                continue
-
-            rel_audio = f"data/audio/{date_str}/{lang_key}-{idx}.mp3"
-            abs_audio = ROOT_DIR / rel_audio
-
-            if force or not abs_audio.exists() or abs_audio.stat().st_size < 1000:
-                print(f"[{date_str}][{lang_key}-{idx}] 生成中 ({voice_id})...", flush=True)
-                await synthesize_with_retry(text=text, voice=voice_id, out_path=abs_audio)
-                generated_count += 1
-            else:
-                print(f"[{date_str}][{lang_key}-{idx}] 既存MP3を使用", flush=True)
-
-            if abs_audio.exists():
-                sentence["audio"] = rel_audio
-            else:
-                all_ok = False
-
-        if all_ok and sentences:
+            rel_audio = f"data/audio/{date_str}/{prefix}-{idx}.mp3"
+            tasks.append(
+                asyncio.create_task(
+                    handle_sentence(sentence, voice_info["voice"], rel_audio, f"{prefix}-{idx}")
+                )
+            )
+        if sentences:
             article["audioVoice"] = voice_info["label"]
+
+    results = await asyncio.gather(*tasks)
+    generated_count = sum(1 for r in results if r)
 
     news_file.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
     return generated_count
+
+
+def strip_audio_fields_from_payload(payload: dict[str, Any]) -> bool:
+    changed = False
+    for _, _, _, article in iter_articles(payload):
+        if "audioVoice" in article:
+            article.pop("audioVoice", None)
+            changed = True
+        for s in article.get("sentences") or []:
+            if "audio" in s:
+                s.pop("audio", None)
+                changed = True
+    return changed
 
 
 def cleanup_old_audio(keep_days: int) -> None:
@@ -137,16 +179,7 @@ def cleanup_old_audio(keep_days: int) -> None:
         if news_file.exists():
             try:
                 payload = json.loads(news_file.read_text(encoding="utf-8"))
-                changed = False
-                for article in (payload.get("articles") or {}).values():
-                    if "audioVoice" in article:
-                        article.pop("audioVoice", None)
-                        changed = True
-                    for s in article.get("sentences") or []:
-                        if "audio" in s:
-                            s.pop("audio", None)
-                            changed = True
-                if changed:
+                if strip_audio_fields_from_payload(payload):
                     news_file.write_text(
                         json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
                         encoding="utf-8",
@@ -199,7 +232,7 @@ def main() -> None:
     parser.add_argument("--date", default="", help="対象日付（YYYY-MM-DD）。未指定時は最新日")
     parser.add_argument("--all", action="store_true", help="全日付のニュースJSONを対象にする")
     parser.add_argument("--force", action="store_true", help="既存のMP3ファイルも上書き再生成する")
-    parser.add_argument("--keep-days", type=int, default=30, help="音声MP3の保持日数（デフォルト30日）")
+    parser.add_argument("--keep-days", type=int, default=14, help="音声MP3の保持日数（デフォルト14日）")
     args = parser.parse_args()
 
     try:

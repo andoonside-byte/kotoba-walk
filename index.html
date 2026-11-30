@@ -240,11 +240,11 @@
       box-shadow: 0 1px 2px rgba(35, 70, 56, 0.08);
     }
 
-    /* 3言語切替（ピル型＋言語ごとの控えめなカラードット） */
+    /* 2言語切替（英語・フランス語 ピル型＋言語ごとの控えめなカラードット） */
     .lang-switcher {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 6px;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
     }
 
     .lang-btn {
@@ -758,6 +758,106 @@
       font-size: 0.68rem;
       font-weight: 700;
       letter-spacing: 0.05em;
+    }
+
+    .article-meta-badge.daily {
+      background: var(--sage-soft);
+      color: var(--forest);
+    }
+
+    /* テーマ切替（一般ニュース / 暮らし・日常）＆ 難易度切替（やさしい / ふつう / むずかしい） */
+    .topic-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .theme-switcher {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+    }
+
+    .theme-btn {
+      min-height: 40px;
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      background: var(--surface-tint);
+      color: var(--ink-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background 0.16s, border-color 0.16s, color 0.16s, opacity 0.15s;
+    }
+
+    .theme-btn.active {
+      background: var(--sage-soft);
+      border-color: var(--sage-border);
+      color: var(--forest);
+    }
+
+    .theme-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    .level-switcher {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 5px;
+      padding: 3px;
+      border-radius: var(--radius-md);
+      background: var(--surface-cream);
+      border: 1px solid var(--hairline);
+    }
+
+    .level-btn {
+      min-height: 40px;
+      padding: 4px 6px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.18;
+      transition: background 0.16s, color 0.16s, box-shadow 0.16s, opacity 0.15s;
+    }
+
+    .level-btn-name {
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .level-btn-cefr {
+      font-size: 0.65rem;
+      font-weight: 600;
+      opacity: 0.75;
+    }
+
+    .level-btn.active {
+      background: var(--surface);
+      color: var(--forest);
+      box-shadow: 0 1px 3px rgba(35, 70, 56, 0.1);
+    }
+
+    .level-btn:disabled {
+      opacity: 0.38;
+      cursor: not-allowed;
+    }
+
+    .legacy-article-note {
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+      padding-left: 2px;
     }
 
     .article-title {
@@ -1599,27 +1699,20 @@
         </div>
       </div>
 
-      <!-- 3言語切替ピル -->
+      <!-- 2言語切替ピル（英語・フランス語） -->
       <div class="lang-switcher" role="group" aria-label="言語選択">
         <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">
           <span class="lang-dot" aria-hidden="true"></span>
           <span class="lang-btn-text">
             <span class="lang-btn-name">英語</span>
-            <span class="lang-btn-level">A2-B1</span>
+            <span class="lang-btn-level" id="langLevelEn">A2-B1</span>
           </span>
         </button>
         <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">
           <span class="lang-dot" aria-hidden="true"></span>
           <span class="lang-btn-text">
             <span class="lang-btn-name">フランス語</span>
-            <span class="lang-btn-level">B1-B2</span>
-          </span>
-        </button>
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">
-          <span class="lang-dot" aria-hidden="true"></span>
-          <span class="lang-btn-text">
-            <span class="lang-btn-name">スペイン語</span>
-            <span class="lang-btn-level">A1-A2</span>
+            <span class="lang-btn-level" id="langLevelFr">B1-B2</span>
           </span>
         </button>
       </div>
@@ -1730,9 +1823,32 @@
         <button type="button" id="btnDateNext" class="date-nav-btn" aria-label="次の日のニュース" title="次の日のニュース" disabled>翌日 ▶</button>
       </div>
 
+      <!-- テーマ（一般ニュース / 暮らし・日常）＆ 難易度（やさしい / ふつう / むずかしい）切替 -->
+      <div class="topic-controls">
+        <div class="theme-switcher" role="group" aria-label="テーマ選択">
+          <button type="button" class="theme-btn active" data-theme="news" aria-pressed="true">一般ニュース</button>
+          <button type="button" class="theme-btn" data-theme="daily" aria-pressed="false">暮らし・日常</button>
+        </div>
+        <div class="level-switcher" role="group" aria-label="難易度選択">
+          <button type="button" class="level-btn" data-level="easy" aria-pressed="false">
+            <span class="level-btn-name">やさしい</span>
+            <span class="level-btn-cefr" id="levelCefrEasy">A1-A2</span>
+          </button>
+          <button type="button" class="level-btn active" data-level="normal" aria-pressed="true">
+            <span class="level-btn-name">ふつう</span>
+            <span class="level-btn-cefr" id="levelCefrNormal">A2-B1</span>
+          </button>
+          <button type="button" class="level-btn" data-level="hard" aria-pressed="false">
+            <span class="level-btn-name">むずかしい</span>
+            <span class="level-btn-cefr" id="levelCefrHard">B2</span>
+          </button>
+        </div>
+        <div id="legacyArticleNote" class="legacy-article-note hidden"></div>
+      </div>
+
       <div class="article-meta">
         <span class="article-meta-left">
-          <span class="article-meta-badge">DAILY NOTE</span>
+          <span class="article-meta-badge" id="articleThemeBadge">NEWS NOTE</span>
           <span id="articleDate">----</span>
         </span>
         <span id="articleStats">--語 • --文</span>
@@ -2018,6 +2134,7 @@
           langCode: "en-US",
           langLabel: "英語",
           cefr: "A2-B1",
+          levels: { easy: "A1-A2", normal: "A2-B1", hard: "B2" },
           placeholder: "聞こえた英文をここに入力してください..."
         },
         fr: {
@@ -2025,18 +2142,23 @@
           langCode: "fr-FR",
           langLabel: "フランス語",
           cefr: "B1-B2",
+          levels: { easy: "A2-B1", normal: "B1-B2", hard: "C1" },
           placeholder: "聞こえたフランス語をここに入力してください..."
-        },
-        es: {
-          langPrefix: "es",
-          langCode: "es-ES",
-          langLabel: "スペイン語",
-          cefr: "A1-A2",
-          placeholder: "聞こえたスペイン語をここに入力してください..."
         }
       };
 
-      // 現在表示中の日付の記事データ（外部JSONから読み込み）
+      var THEME_LABELS = {
+        news: "一般ニュース",
+        daily: "暮らし・日常"
+      };
+
+      var LEVEL_LABELS = {
+        easy: "やさしい",
+        normal: "ふつう",
+        hard: "むずかしい"
+      };
+
+      // 現在表示中の日付の記事データ（外部JSONから読み込み・v2/v1両対応）
       var ARTICLES = {};
       // 読み込み済み日付のメモリキャッシュ（過去記事切り替え高速化用）
       var newsCache = {};
@@ -2046,6 +2168,8 @@
          ===================================================================== */
       var STORAGE_KEYS = {
         lang: "kotoba_walk_lang_v1",
+        theme: "kotoba_walk_theme_v1",
+        level: "kotoba_walk_level_v1",
         scale: "kotoba_walk_scale_v1",
         speed: "kotoba_walk_speed_v1",
         passcode: "kotoba_walk_family_passcode_v1"
@@ -2103,6 +2227,8 @@
 
       var state = {
         lang: "en",
+        theme: "news",   // "news" | "daily"
+        level: "normal", // "easy" | "normal" | "hard"
         sentenceIndex: 0,
         tab: "listening",
         showOrig: true, // リスニング初期状態：原文表示ON
@@ -2154,6 +2280,15 @@
         headerLevel: document.getElementById("headerLevel"),
         sizeBtns: document.querySelectorAll(".size-btn"),
         langBtns: document.querySelectorAll(".lang-btn"),
+        langLevelEn: document.getElementById("langLevelEn"),
+        langLevelFr: document.getElementById("langLevelFr"),
+        themeBtns: document.querySelectorAll(".theme-btn"),
+        levelBtns: document.querySelectorAll(".level-btn"),
+        levelCefrEasy: document.getElementById("levelCefrEasy"),
+        levelCefrNormal: document.getElementById("levelCefrNormal"),
+        levelCefrHard: document.getElementById("levelCefrHard"),
+        legacyArticleNote: document.getElementById("legacyArticleNote"),
+        articleThemeBadge: document.getElementById("articleThemeBadge"),
 
         btnTopPrev: document.getElementById("btnTopPrev"),
         btnPlayAll: document.getElementById("btnPlayAll"),
@@ -2290,13 +2425,61 @@
         }, 2000);
       }
 
+      function isV2LangNode(node) {
+        return Boolean(node && !Array.isArray(node.sentences) && (node.news || node.daily));
+      }
+
+      function getLangNode(langKey) {
+        if (!state.isNewsLoaded) return null;
+        return ARTICLES[langKey] || ARTICLES.en || null;
+      }
+
+      function hasThemeInLoadedData(langKey, themeKey) {
+        var node = getLangNode(langKey);
+        if (!node) return themeKey === "news";
+        if (isV2LangNode(node)) {
+          return Boolean(node[themeKey]);
+        }
+        return themeKey === "news";
+      }
+
+      function hasLevelInLoadedData(langKey, themeKey, levelKey) {
+        var node = getLangNode(langKey);
+        if (!node) return levelKey === "normal";
+        if (isV2LangNode(node)) {
+          var themeNode = node[themeKey] || node.news || node.daily;
+          return Boolean(themeNode && themeNode[levelKey] && Array.isArray(themeNode[levelKey].sentences));
+        }
+        return levelKey === "normal";
+      }
+
       function getCurrentArticle() {
         if (!state.isNewsLoaded) return null;
-        return ARTICLES[state.lang] || ARTICLES.en || null;
+        var node = getLangNode(state.lang);
+        if (!node) return null;
+
+        // 旧形式 (v1) の過去記事はそのまま返す
+        if (!isV2LangNode(node)) {
+          return node;
+        }
+
+        // 新形式 (v2): lang -> theme -> level（未存在時は安全フォールバック）
+        var themeNode = node[state.theme] || node.news || node.daily;
+        if (!themeNode) return null;
+        return themeNode[state.level] || themeNode.normal || themeNode.easy || themeNode.hard || null;
       }
 
       function getCurrentLangMeta() {
-        return LANG_META[state.lang] || LANG_META.en;
+        var base = LANG_META[state.lang] || LANG_META.en;
+        var levelCefr = (base.levels && base.levels[state.level]) || base.cefr;
+        return {
+          langPrefix: base.langPrefix,
+          langCode: base.langCode,
+          langLabel: base.langLabel,
+          cefr: levelCefr,
+          levels: base.levels,
+          placeholder: base.placeholder
+        };
       }
 
       function getCurrentSentence() {
@@ -3314,11 +3497,53 @@
       }
 
       function renderLangButtons() {
+        el.langLevelEn.textContent = (LANG_META.en.levels && LANG_META.en.levels[state.level]) || "A2-B1";
+        el.langLevelFr.textContent = (LANG_META.fr.levels && LANG_META.fr.levels[state.level]) || "B1-B2";
         for (var i = 0; i < el.langBtns.length; i++) {
           var btn = el.langBtns[i];
           var active = btn.getAttribute("data-lang") === state.lang;
           btn.classList.toggle("active", active);
           btn.setAttribute("aria-pressed", String(active));
+        }
+      }
+
+      function renderTopicAndLevelControls() {
+        var meta = getCurrentLangMeta();
+        var levelsMap = meta.levels || { easy: "A1-A2", normal: "A2-B1", hard: "B2" };
+        el.levelCefrEasy.textContent = levelsMap.easy;
+        el.levelCefrNormal.textContent = levelsMap.normal;
+        el.levelCefrHard.textContent = levelsMap.hard;
+
+        var node = getLangNode(state.lang);
+        var isV2 = isV2LangNode(node);
+
+        for (var i = 0; i < el.themeBtns.length; i++) {
+          var tBtn = el.themeBtns[i];
+          var tKey = tBtn.getAttribute("data-theme");
+          var tAvail = !state.isNewsLoaded || hasThemeInLoadedData(state.lang, tKey);
+          var tActive = isV2 ? (tKey === state.theme) : (tKey === "news");
+          tBtn.classList.toggle("active", tActive);
+          tBtn.setAttribute("aria-pressed", String(tActive));
+          tBtn.disabled = !tAvail;
+        }
+
+        var effectiveTheme = isV2 ? (hasThemeInLoadedData(state.lang, state.theme) ? state.theme : "news") : "news";
+        for (var j = 0; j < el.levelBtns.length; j++) {
+          var lBtn = el.levelBtns[j];
+          var lKey = lBtn.getAttribute("data-level");
+          var lAvail = !state.isNewsLoaded || hasLevelInLoadedData(state.lang, effectiveTheme, lKey);
+          var lActive = isV2 ? (lKey === state.level) : (lKey === "normal");
+          lBtn.classList.toggle("active", lActive);
+          lBtn.setAttribute("aria-pressed", String(lActive));
+          lBtn.disabled = !lAvail;
+        }
+
+        if (state.isNewsLoaded && !isV2) {
+          el.legacyArticleNote.textContent = "※ この日付の過去記事は「一般ニュース・ふつう」のみ対応しています。";
+          el.legacyArticleNote.classList.remove("hidden");
+        } else {
+          el.legacyArticleNote.textContent = "";
+          el.legacyArticleNote.classList.add("hidden");
         }
       }
 
@@ -3328,7 +3553,9 @@
         el.headerTitle.textContent = "Kotoba Walk";
 
         if (!article) {
-          el.headerLevel.textContent = meta.langLabel + " • CEFR " + meta.cefr;
+          el.headerLevel.textContent = meta.langLabel + " • " + (LEVEL_LABELS[state.level] || "ふつう") + " (" + meta.cefr + ")";
+          el.articleThemeBadge.textContent = state.theme === "daily" ? "DAILY LIFE" : "NEWS NOTE";
+          el.articleThemeBadge.classList.toggle("daily", state.theme === "daily");
           el.articleDate.textContent = state.currentDate || "----";
           el.articleStats.textContent = "--語 • --文";
           el.articleTitle.textContent = state.isLoadingNews ? "ニュースを読み込み中..." : "ニュースを読み込めませんでした";
@@ -3340,7 +3567,11 @@
         }
 
         var words = countTotalWords(article.sentences);
-        el.headerLevel.textContent = article.langLabel + " • CEFR " + article.cefr;
+        var effectiveTheme = article.theme || "news";
+        var effectiveLevelLabel = article.levelLabel || LEVEL_LABELS[article.level] || "ふつう";
+        el.headerLevel.textContent = article.langLabel + " • " + effectiveLevelLabel + " (" + article.cefr + ")";
+        el.articleThemeBadge.textContent = effectiveTheme === "daily" ? "DAILY LIFE" : "NEWS NOTE";
+        el.articleThemeBadge.classList.toggle("daily", effectiveTheme === "daily");
         el.articleDate.textContent = article.date || state.currentDate;
         el.articleStats.textContent = "約" + words + "語 • " + article.sentences.length + "文";
         el.articleTitle.textContent = article.title;
@@ -3528,6 +3759,19 @@
         }
       }
 
+      function refreshAfterContentSelection() {
+        state.sentenceIndex = 0;
+        el.topProgressFill.classList.remove("completed");
+        renderLangButtons();
+        renderTopicAndLevelControls();
+        renderArticleHeader();
+        renderListeningCards();
+        syncDictationUI(true);
+        syncSpeakingUI(true);
+        updateProgressUI();
+        refreshVoiceStatusUI();
+      }
+
       function switchLanguage(newLang) {
         if (!LANG_META[newLang] || newLang === state.lang) return;
 
@@ -3535,20 +3779,39 @@
         stopRecognition();
 
         state.lang = newLang;
-        state.sentenceIndex = 0;
-        el.topProgressFill.classList.remove("completed");
         safeSetStorage(STORAGE_KEYS.lang, newLang);
-
-        renderLangButtons();
-        renderArticleHeader();
-        renderListeningCards();
-        syncDictationUI(true);
-        syncSpeakingUI(true);
-        updateProgressUI();
-        refreshVoiceStatusUI();
+        refreshAfterContentSelection();
 
         var meta = getCurrentLangMeta();
-        showToast(meta.langLabel + "（" + meta.cefr + "）に切り替えました");
+        showToast(meta.langLabel + "（" + (LEVEL_LABELS[state.level] || "ふつう") + " / " + meta.cefr + "）に切り替えました");
+      }
+
+      function switchTheme(newTheme) {
+        if (!THEME_LABELS[newTheme] || newTheme === state.theme) return;
+        if (state.isNewsLoaded && !hasThemeInLoadedData(state.lang, newTheme)) return;
+
+        stopAudio();
+        stopRecognition();
+
+        state.theme = newTheme;
+        safeSetStorage(STORAGE_KEYS.theme, newTheme);
+        refreshAfterContentSelection();
+        showToast("テーマを「" + THEME_LABELS[newTheme] + "」に切り替えました");
+      }
+
+      function switchLevel(newLevel) {
+        if (!LEVEL_LABELS[newLevel] || newLevel === state.level) return;
+        if (state.isNewsLoaded && !hasLevelInLoadedData(state.lang, state.theme, newLevel)) return;
+
+        stopAudio();
+        stopRecognition();
+
+        state.level = newLevel;
+        safeSetStorage(STORAGE_KEYS.level, newLevel);
+        refreshAfterContentSelection();
+
+        var meta = getCurrentLangMeta();
+        showToast("難易度を「" + LEVEL_LABELS[newLevel] + "（" + meta.cefr + "）」に切り替えました");
       }
 
       function switchTab(tabName) {
@@ -4281,12 +4544,13 @@
         state.isNewsLoaded = true;
         state.sentenceIndex = 0;
 
-        if (!ARTICLES[state.lang]) {
+        if (!ARTICLES[state.lang] || !LANG_META[state.lang]) {
           state.lang = "en";
         }
 
         renderDateControls();
         renderLangButtons();
+        renderTopicAndLevelControls();
         renderArticleHeader();
         renderListeningCards();
         syncDictationUI(true);
@@ -4423,7 +4687,20 @@
         var savedLang = safeGetStorage(STORAGE_KEYS.lang, "en");
         if (LANG_META[savedLang]) {
           state.lang = savedLang;
+        } else {
+          state.lang = "en";
         }
+
+        var savedTheme = safeGetStorage(STORAGE_KEYS.theme, "news");
+        if (THEME_LABELS[savedTheme]) {
+          state.theme = savedTheme;
+        }
+
+        var savedLevel = safeGetStorage(STORAGE_KEYS.level, "normal");
+        if (LEVEL_LABELS[savedLevel]) {
+          state.level = savedLevel;
+        }
+
         var savedScale = safeGetStorage(STORAGE_KEYS.scale, "md");
         applyScale(savedScale);
 
@@ -4455,6 +4732,18 @@
         for (var l = 0; l < el.langBtns.length; l++) {
           el.langBtns[l].addEventListener("click", function () {
             switchLanguage(this.getAttribute("data-lang"));
+          });
+        }
+
+        for (var tm = 0; tm < el.themeBtns.length; tm++) {
+          el.themeBtns[tm].addEventListener("click", function () {
+            switchTheme(this.getAttribute("data-theme"));
+          });
+        }
+
+        for (var lv = 0; lv < el.levelBtns.length; lv++) {
+          el.levelBtns[lv].addEventListener("click", function () {
+            switchLevel(this.getAttribute("data-level"));
           });
         }
 
@@ -4674,6 +4963,7 @@
       function init() {
         loadSavedPreferences();
         renderLangButtons();
+        renderTopicAndLevelControls();
         renderArticleHeader();
         renderToggleButtons();
         renderListeningCards();
