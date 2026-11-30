@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T06:52:21+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261201-spain-prime-minister-resigns",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Spain Prime Minister Resigns",
+          "titleJa": "スペインの首相が辞任",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The leader of Spain lost the election and resigned from his post.",
+              "ja": "スペインの指導者が選挙に敗北し、その職を辞任しました。",
+              "audio": "data/audio/2026-12-01/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "His party did not win enough votes to stay in power safely.",
+              "ja": "彼の政党は、安全に政権を維持するための十分な票を獲得できませんでした。",
+              "audio": "data/audio/2026-12-01/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Now the right wing party wants to form a new coalition.",
+              "ja": "今や右派政党が新たな連立政権を作ろうとしています。",
+              "audio": "data/audio/2026-12-01/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "They might work with another group to get a majority.",
+              "ja": "過半数を獲得するために、彼らは別のグループと協力するかもしれません。",
+              "audio": "data/audio/2026-12-01/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261201-spain-prime-minister-resigns",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Spanish Prime Minister Steps Down After Election Loss",
+          "titleJa": "選挙敗北を受け、スペイン首相が辞任",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Following a major defeat in the recent election, the Spanish prime minister decided to step down as party leader.",
+              "ja": "近年の選挙での大きな敗北を受けて、スペインの首相は党首を辞任することを決断しました。",
+              "audio": "data/audio/2026-12-01/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Alberto Nunez Feijoo and his People's Party are now trying to build a new government.",
+              "ja": "アルベルト・ヌニェス・フェイホオ氏と彼の国民党は、現在新しい政府を築こうとしています。",
+              "audio": "data/audio/2026-12-01/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "To achieve a working majority in parliament, they need support from other political groups.",
+              "ja": "議会で有効な過半数を獲得するために、彼らは他の政治グループからの支援を必要としています。",
+              "audio": "data/audio/2026-12-01/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Negotiations are underway with the anti-immigration Vox party to secure enough votes.",
+              "ja": "十分な票を確保するために、反移民のヴォックス党との交渉が進められています。",
+              "audio": "data/audio/2026-12-01/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261201-spain-prime-minister-resigns",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Right Wing Seeks Coalition as Spanish Leader Resigns",
+          "titleJa": "スペイン指導者の辞任に伴い、右派が連立政権を模索",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The Spanish political landscape shifted dramatically when the prime minister relinquished his leadership role following a disappointing electoral outcome.",
+              "ja": "期待外れの結果となった選挙戦の後、首相が指導者の座を退いたことで、スペインの政治情勢は劇的に変化しました。",
+              "audio": "data/audio/2026-12-01/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Although the conservative People's Party emerged ahead, falling short of an absolute majority has complicated their path to governance.",
+              "ja": "保守派の国民党が優勢となったものの、絶対過半数に届かなかったことが政権運営への道を複雑なものにしています。",
+              "audio": "data/audio/2026-12-01/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "To secure the necessary parliamentary backing, party leadership is actively exploring a coalition with the nationalist Vox faction.",
+              "ja": "必要な議会の支持を確保するため、党指導部は民族主義的なヴォックス党との連立を積極的に模索しています。",
+              "audio": "data/audio/2026-12-01/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This potential alliance could reshape the country's political future, drawing intense scrutiny from across the nation.",
+              "ja": "この潜在的な同盟は国の政治的未来を大きく塗り替える可能性があり、全国から厳しい視線が注がれています。",
+              "audio": "data/audio/2026-12-01/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261201-winter-soup-tradition",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Warm Winter Soup",
+          "titleJa": "温かい冬のスープ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "December mornings are very cold and frosty.",
+              "ja": "12月の朝はとても寒くて霜が降りています。",
+              "audio": "data/audio/2026-12-01/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to make a hot soup for breakfast.",
+              "ja": "私は朝食に温かいスープを作るのが好きです。",
+              "audio": "data/audio/2026-12-01/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I use fresh carrots and potatoes from the market.",
+              "ja": "市場で買った新鮮なニンジンとジャガイモを使います。",
+              "audio": "data/audio/2026-12-01/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "It makes our kitchen warm and cozy.",
+              "ja": "そのおかげで私たちの台所は温かく居心地よくなります。",
+              "audio": "data/audio/2026-12-01/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261201-winter-soup-tradition",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Simmering Winter Soup",
+          "titleJa": "ことこと煮込む冬のスープ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As winter arrives, our breakfast habits naturally shift toward warm and nourishing meals.",
+              "ja": "冬が訪れるにつれて、私たちの朝食の習慣は自然と温かくて栄養のある食事へと移り変わります。",
+              "audio": "data/audio/2026-12-01/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I love chopping seasonal root vegetables while the kitchen window is slightly fogged up.",
+              "ja": "台所の窓がうっすらと曇る中、旬の根菜を切る時間がとても好きです。",
+              "audio": "data/audio/2026-12-01/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Allowing the broth to simmer slowly fills the whole house with a comforting aroma.",
+              "ja": "スープをゆっくりと煮込むと、家全体がほっとする香りに包まれます。",
+              "audio": "data/audio/2026-12-01/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sharing a bowl of homemade vegetable soup brings a quiet joy to our weekday mornings.",
+              "ja": "手作りの野菜スープを一杯分かち合うことが、平日の朝に静かな喜びをもたらしてくれます。",
+              "audio": "data/audio/2026-12-01/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261201-winter-soup-tradition",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Winter Soups",
+          "titleJa": "冬のスープが織りなす豊かな食卓",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "With the arrival of frosty December mornings, our culinary routines instinctively gravitate toward the comforting ritual of simmering broth.",
+              "ja": "肌寒い12月の朝の到来とともに、私たちの料理のルーティンは、スープをことこと煮込むという心地よい儀式へと自然に向かっていきます。",
+              "audio": "data/audio/2026-12-01/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "There is a profound mindfulness in peeling earthy parsnips and vibrant carrots harvested at the peak of their seasonal sweetness.",
+              "ja": "旬の甘みが最も高まった泥付きのパースニップや鮮やかなニンジンの皮を剥く作業には、深いマインドフルネスがあります。",
+              "audio": "data/audio/2026-12-01/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "As the ingredients meld together over a gentle heat, the kitchen transforms into a sanctuary against the biting chill outside.",
+              "ja": "弱火で材料が互いに溶け合うにつれて、台所は外の厳しい寒さから身を守る聖域へと変わっていきます。",
+              "audio": "data/audio/2026-12-01/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Savoring a steaming bowl alongside crusty artisan bread grounds us before we brave the demands of the busy day ahead.",
+              "ja": "焼き立ての香ばしいパンと共に湯気の立つスープを味わうことで、忙しい一日の要求に立ち向かう前の心がしっかりと落ち着きます。",
+              "audio": "data/audio/2026-12-01/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261201-hiv-associations-struggle",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La lutte contre le sida en danger",
+          "titleJa": "エイズとの闘いが危機に瀕している",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le premier décembre marque la Journée mondiale de lutte contre le sida.",
+              "ja": "12月1日は世界エイズデーです。",
+              "audio": "data/audio/2026-12-01/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Aujourd hui, les associations de prévention se sentent très isolées et manquent de moyens financiers.",
+              "ja": "今日、予防活動を行う団体は非常に孤立しており、資金が不足していると感じています。",
+              "audio": "data/audio/2026-12-01/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Elles constatent une baisse importante des subventions et une diminution des actions sur le terrain.",
+              "ja": "彼らは補助金の大幅な減少と現場での活動の縮小を目の当たりにしています。",
+              "audio": "data/audio/2026-12-01/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les personnes les plus vulnérables risquent alors d être oubliées par le système de santé.",
+              "ja": "その結果、最も脆弱な人々が医療システムから見捨てられる危険性があります。",
+              "audio": "data/audio/2026-12-01/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261201-hiv-associations-struggle",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Inquiétude des associations face au recul de la lutte contre le VIH",
+          "titleJa": "HIV対策の後退に直面し懸念を抱く支援団体",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l occasion de la Journée mondiale contre le sida, plusieurs associations alertent sur l essoufflement de la mobilisation.",
+              "ja": "世界エイズデーにあたり、複数の団体が動員の失速について警鐘を鳴らしています。",
+              "audio": "data/audio/2026-12-01/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Faute de financements suffisants, les actions de prévention sur le terrain se trouvent considérablement fragilisées.",
+              "ja": "十分な資金がないため、現場での予防活動は著しく弱体化しています。",
+              "audio": "data/audio/2026-12-01/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les responsables associatifs regrettent de se sentir ignorés par les institutions et démunis de ressources.",
+              "ja": "団体の責任者たちは、機関から無視され、資源を奪われていると感じていることを遺憾に思っています。",
+              "audio": "data/audio/2026-12-01/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette situation critique laisse de côté les populations les plus exposées au virus de l immunodéficience humaine.",
+              "ja": "この危機的な状況により、HIVに最もさらされている人々が取り残されています。",
+              "audio": "data/audio/2026-12-01/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261201-hiv-associations-struggle",
+          "date": "2026-12-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Désengagement institutionnel et précarité des structures de lutte contre le sida",
+          "titleJa": "公的機関の関与低下とエイズ対策団体の不安定な状況",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261130-associations-lutte-contre-sida-on-se-sent-ignor%C3%A9s-d%C3%A9munis-moyens-vih",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Profitant de la Journée mondiale de lutte contre le sida, les acteurs associatifs dénoncent un recul préoccupant de la conscience collective.",
+              "ja": "世界エイズデーを利用して、支援活動の担い手たちは、集団的意識の懸念すべき後退を非難しています。",
+              "audio": "data/audio/2026-12-01/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Confrontées à une contraction drastique des subventions publiques, les organisations voient leurs missions de prévention s effriter.",
+              "ja": "公的補助金の劇的な縮小に直面し、諸機関はその予防という使命が崩れていくのを目の当たりにしています。",
+              "audio": "data/audio/2026-12-01/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Estimant qu ils sont relégués au second plan, les militants réclament des moyens durables pour endiguer l épidémie.",
+              "ja": "自分たちが二の次に追いやられていると感じている活動家たちは、流行を食い止めるための持続可能な資金を求めています。",
+              "audio": "data/audio/2026-12-01/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Faute d une écoute attentive des pouvoirs publics, les franges les plus marginalisées de la société demeurent dangereusement isolées.",
+              "ja": "公権力の真摯な耳傾けがないため、社会の最も周縁化された人々が危険なほど孤立したままとなっています。",
+              "audio": "data/audio/2026-12-01/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261201-handwritten-notebook-habit",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un carnet de notes",
+          "titleJa": "小さな手帳とメモ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, j'aime écrire mes petites pensées dans un carnet.",
+              "ja": "朝、お気に入りの手帳にちょっとした思いつきを書き留めるのが好きです。",
+              "audio": "data/audio/2026-12-01/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "J'achète un beau stylo et je commence ma page avec le sourire.",
+              "ja": "お気に入りのペンを手にして、笑顔でページを開きます。",
+              "audio": "data/audio/2026-12-01/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je note le parfum du café et la lumière douce sur la table.",
+              "ja": "コーヒーの香りと、テーブルを照らす優しい光をメモします。",
+              "audio": "data/audio/2026-12-01/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce simple geste donne un beau rythme à toute ma journée.",
+              "ja": "このシンプルな習慣が、一日の素敵なリズムを作ってくれます。",
+              "audio": "data/audio/2026-12-01/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261201-handwritten-notebook-habit",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le charme de l'écriture",
+          "titleJa": "手書きが紡ぐ日々の魅力",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dans le silence de l'aube, le bruit de la plume sur le papier me procure un apaisement immédiat.",
+              "ja": "夜明けの静けさの中、紙の上を走るペンの音が心地よい安らぎをもたらしてくれます。",
+              "audio": "data/audio/2026-12-01/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prends le temps de consigner des détails éphémères comme le chant d'un oiseau ou la couleur du ciel.",
+              "ja": "鳥のさえずりや空の色といった、はかないディテールを書き留める時間を大切にしています。",
+              "audio": "data/audio/2026-12-01/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ces quelques lignes manuscrites deviennent le reflet sincère de mes émotions quotidiennes.",
+              "ja": "手書きの数行は、日々の感情を映し出す素直な鏡となります。",
+              "audio": "data/audio/2026-12-01/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel discret ancre mon esprit dans le moment présent avant de commencer les activités.",
+              "ja": "この控えめな習慣が、活動を始める前に心を「今ここ」にしっかりと定着させてくれます。",
+              "audio": "data/audio/2026-12-01/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261201-handwritten-notebook-habit",
+          "date": "2026-12-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Confidences sur le papier",
+          "titleJa": "紙の上の静かな告白",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'ère du tout-numérique, confier ses humeurs à un carnet en cuir relève d'une résistance poétique fort appréciable.",
+              "ja": "すべてがデジタル化された現代において、革張りの手帳に気分を委ねることは、非常に価値ある詩的な抵抗です。",
+              "audio": "data/audio/2026-12-01/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En traçant de l'encre noire, on ralentit consciemment le temps pour mieux savourer l'instant présent.",
+              "ja": "黒いインクを走らせることで、私たちは意識的に時間をスローダウンさせ、今という瞬間をより深く味わうことができます。",
+              "audio": "data/audio/2026-12-01/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Puissé-je toujours préserver cet espace intime où s'entremêlent esquisses, citations inspirantes et projets d'avenir.",
+              "ja": "スケッチや心に響く引用、未来の計画が入り混じるこの親密な空間を、いつまでも大切に守っていきたいものです。",
+              "audio": "data/audio/2026-12-01/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Laissant derrière soi l'agitation urbaine, chaque page tournée offre une page blanche à notre propre introspection.",
+              "ja": "都会の喧騒をあとにし、ページをめくるたびに、私たち自身の内省のための真っ白なキャンバスが広がります。",
+              "audio": "data/audio/2026-12-01/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
