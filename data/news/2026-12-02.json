@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T07:38:39+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261202-jensen-huang-congress-hearing",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Nvidia Boss Speaks to US Congress",
+          "titleJa": "エヌビディアのCEOが米議会で証言",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The head of Nvidia went to the US Congress to answer important questions.",
+              "ja": "エヌビディアのトップが重要な質問に答えるため米議会を訪れました。",
+              "audio": "data/audio/2026-12-02/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "People asked him about a person who is accused of being a spy for China.",
+              "ja": "人々は中国のスパイだと言われている人物について彼に質問しました。",
+              "audio": "data/audio/2026-12-02/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Jensen Huang said he did not give any secret information to that person.",
+              "ja": "ジェンスン・ファンはその人物にいかなる秘密情報も渡していないと述べました。",
+              "audio": "data/audio/2026-12-02/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The government wants to check if national security was kept safe.",
+              "ja": "政府は国の安全が守られていたかどうかを確認したいと考えています。",
+              "audio": "data/audio/2026-12-02/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261202-jensen-huang-congress-hearing",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Nvidia CEO Denies Sharing Secrets with Alleged Spy",
+          "titleJa": "エヌビディアCEO、スパイ容疑者への機密提供を否定",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Nvidia Chief Executive Jensen Huang faced tough questions from two congressional committees on Capitol Hill.",
+              "ja": "エヌビディアのジェンスン・ファン最高経営責任者は、国会議事堂の2つの委員会から厳しい質問を受けました。",
+              "audio": "data/audio/2026-12-02/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Lawmakers questioned him about his past interactions with an individual suspected of spying for China.",
+              "ja": "議員らは、中国のスパイ容疑がかけられている人物との過去のやり取りについて彼を問い質しました。",
+              "audio": "data/audio/2026-12-02/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Huang firmly stated that he believes he never shared any sensitive technology details with that person.",
+              "ja": "ファン氏は、その人物と機密技術の詳細を共有したことは一切ないと確信していると強く述べました。",
+              "audio": "data/audio/2026-12-02/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The ongoing hearings highlight growing concerns in Washington over technology security and foreign influence.",
+              "ja": "一連の公聴会は、技術の安全保障や外国からの影響力をめぐり、ワシントンで高まる懸念浮き彫りにしています。",
+              "audio": "data/audio/2026-12-02/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261202-jensen-huang-congress-hearing",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Jensen Huang Defends His Integrity Before Congressional Committees",
+          "titleJa": "ジェンスン・ファン氏、議会委員会で自身の潔白を主張",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Nvidia CEO Jensen Huang found himself under intense scrutiny while testifying before two congressional panels on Capitol Hill.",
+              "ja": "エヌビディアのジェンスン・ファンCEOは、国会議事堂における2つの議会委員会の公聴会で証言し、厳しい監視の目にさらされました。",
+              "audio": "data/audio/2026-12-02/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The high-profile hearing focused heavily on his alleged association with an individual currently accused of espionage on behalf of China.",
+              "ja": "注目を集めたこの公聴会では、中国のためにスパイ行為を行ったとして現在告発されている人物との関係が厳しく追及されました。",
+              "audio": "data/audio/2026-12-02/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Addressing the lawmakers directly, Huang maintained that he had never knowingly disclosed classified corporate intelligence to the suspect.",
+              "ja": "ファン氏は議員らに直接説明し、機密扱いの企業情報を容疑者に意図的に漏らしたことは決してないと主張しました。",
+              "audio": "data/audio/2026-12-02/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This parliamentary confrontation underscores the escalating anxiety among legislators regarding the protection of critical American technological assets.",
+              "ja": "今回の議会での対立は、アメリカの重要な技術資産の保護に関する議員らの懸念がエスカレートしていることを浮き彫りにしています。",
+              "audio": "data/audio/2026-12-02/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261202-morning-neighborhood-walk",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Quiet Morning Walk",
+          "titleJa": "静かな朝の散歩",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I like to take a slow walk in my local park before work.",
+              "ja": "仕事の前に近所の公園をゆっくり散歩するのが好きです。",
+              "audio": "data/audio/2026-12-02/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The morning air is cold and fresh in early December.",
+              "ja": "12月上旬の朝の空気は冷たくて爽やかです。",
+              "audio": "data/audio/2026-12-02/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I watch the friendly dogs playing happily on the green grass.",
+              "ja": "緑の芝生の上で楽しそうに遊ぶ人懐っこい犬たちを眺めます。",
+              "audio": "data/audio/2026-12-02/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This peaceful time gives me a wonderful start to my day.",
+              "ja": "この穏やかな時間が、1日の素晴らしいスタートを与えてくれます。",
+              "audio": "data/audio/2026-12-02/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261202-morning-neighborhood-walk",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Discovering the Neighborhood",
+          "titleJa": "街並みの発見",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping outside for a morning stroll offers a wonderful chance to notice small seasonal changes.",
+              "ja": "朝の散歩に外に出ると、小さな季節の変化に気づく素敵な機会が生まれます。",
+              "audio": "data/audio/2026-12-02/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Frost covers the fallen leaves on the pavement, glittering under the pale winter sun.",
+              "ja": "歩道に落ちた葉に霜が降り、淡い冬の太陽の下できらめいています。",
+              "audio": "data/audio/2026-12-02/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Neighbors smile and greet each other warmly while walking their dogs along the quiet street.",
+              "ja": "静かな通りを犬と散歩しながら、近所の人々が温かく笑顔で挨拶を交わしています。",
+              "audio": "data/audio/2026-12-02/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These familiar daily routines bring a deep sense of comfort and connection to the community.",
+              "ja": "こうした見慣れた日々の習慣は、地域社会への深い安心感とつながりをもたらしてくれます。",
+              "audio": "data/audio/2026-12-02/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261202-morning-neighborhood-walk",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Slow Wandering",
+          "titleJa": "ゆっくり歩くという贅沢",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Allowing yourself to wander aimlessly through familiar residential streets can completely shift your perspective on daily life.",
+              "ja": "見慣れた住宅街をあてもなく歩いてみることで、日常生活に対する視点がガラリと変わることがあります。",
+              "audio": "data/audio/2026-12-02/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Wreathed in the crisp morning mist, the historic brick houses reveal subtle architectural details often missed in a rush.",
+              "ja": "澄んだ朝もやに包まれた歴史あるレンガ造りの家々は、慌ただしい中では見落しがちな繊細な建築のディテールを教えてくれます。",
+              "audio": "data/audio/2026-12-02/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The aroma of freshly roasted coffee beans drifting from a corner cafe invites a momentary pause in the brisk air.",
+              "ja": "角のカフェから漂う淹れたてのコーヒー豆の香りが、肌寒い空気の中で思わず足を止めたくなります。",
+              "audio": "data/audio/2026-12-02/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Embracing this unhurried rhythm transforms an ordinary commute into a deeply grounding and restorative ritual.",
+              "ja": "このゆったりとしたリズムを受け入れることで、普通の通勤路が、心を落ち着かせ英気を養う特別な儀式へと変わります。",
+              "audio": "data/audio/2026-12-02/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261202-syria-chemical-attacks-lebanon-france",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un ancien général syrien bientôt remis à la France",
+          "titleJa": "シリアの元将軍、まもなくフランスへ引き渡しへ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Liban a décidé de donner un ancien général syrien à la justice française.",
+              "ja": "レバノンは、シリアの元将軍をフランスの司法当局に引き渡すことを決定しました。",
+              "audio": "data/audio/2026-12-02/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cet homme était le conseiller de l'ancien président syrien Bachar al-Assad.",
+              "ja": "この人物は、シリアの元大統領バッシャール・アル＝アサドの側近でした。",
+              "audio": "data/audio/2026-12-02/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Il a été arrêté la semaine dernière dans la capitale du Liban.",
+              "ja": "彼は先週、レバノンの首都で逮捕されました。",
+              "audio": "data/audio/2026-12-02/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "La France le recherche depuis deux ans pour des crimes très graves.",
+              "ja": "フランスは、非常に重大な犯罪に関与したとして、2年前から彼を指名手配しています。",
+              "audio": "data/audio/2026-12-02/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261202-syria-chemical-attacks-lebanon-france",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Affaire Bassam al-Hassan : le Liban va extrader un ex-général syrien vers la France",
+          "titleJa": "バッサム・アル＝ハッサン事件：レバノンが元シリア将軍をフランスへ身柄引き渡しへ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Selon une source judiciaire, les autorités libanaises vont transférer l'ancien général Bassam al-Hassan à la France.",
+              "ja": "司法筋によると、レバノン当局は元将軍バッサム・アル＝ハッサンの身柄をフランスに移送する予定です。",
+              "audio": "data/audio/2026-12-02/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il occupait autrefois les fonctions de conseiller aux affaires stratégiques auprès du régime de Bachar al-Assad.",
+              "ja": "彼はかつて、バッシャール・アル＝アサド政権で戦略問題担当顧問を務めていました。",
+              "audio": "data/audio/2026-12-02/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Interpellé la semaine dernière à Beyrouth, il fait l'objet d'un mandat d'arrêt international émis en 2023.",
+              "ja": "先週ベイルートで拘束された彼は、2023年に発付された国際逮捕状の対象となっています。",
+              "audio": "data/audio/2026-12-02/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette extradition concerne son implication présumée dans des attaques chimiques et des crimes contre l'humanité en Syrie.",
+              "ja": "今回の身柄引き渡しは、シリアにおける化学兵器攻撃や人道に対する罪への関与の疑いに関連しています。",
+              "audio": "data/audio/2026-12-02/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261202-syria-chemical-attacks-lebanon-france",
+          "date": "2026-12-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Extradition imminente vers la France de l'ex-général Bassam al-Hassan",
+          "titleJa": "元将軍バッサム・アル＝ハッサンのフランスへの身柄引き渡しが間近に迫る",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261201-attaques-chimiques-syrie-liban-va-livrer-france-g%C3%A9n%C3%A9ral-bassam-al-hassan-ancien-conseiller-bachar-al-assad",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Visé par une procédure d'extradition, l'ancien conseiller stratégique Bassam al-Hassan s'apprête à être livré par Beyrouth à la justice française.",
+              "ja": "引き渡し手続きの対象となっている元戦略顧問バッサム・アル＝ハッサンは、ベイルートによってフランスの司法当局に引き渡されようとしています。",
+              "audio": "data/audio/2026-12-02/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ayant opéré au cœur du pouvoir syrien déchu, il est soupçonné d'avoir joué un rôle déterminant dans de sombres épisodes de répression.",
+              "ja": "かつてのシリア権力の中枢で活動していた彼は、暗い弾圧の場面において決定的な役割を果たした疑いが持たれています。",
+              "audio": "data/audio/2026-12-02/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Son arrestation intervenue la semaine dernière à Beyrouth donne enfin suite à un mandat d'arrêt émis en deux mille vingt-trois.",
+              "ja": "先週ベイルートで行われた彼の逮捕により、2023年に発付された逮捕状にようやく執行の道が開かれました。",
+              "audio": "data/audio/2026-12-02/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette remise en cause judiciaire met en lumière sa complicité présumée dans des attaques chimiques constituant des crimes de guerre et des crimes contre l'humanité.",
+              "ja": "今回の司法的な責任追及は、戦争犯罪および人道に対する罪に該当する化学兵器攻撃への彼の関与の疑いを明るみにしています。",
+              "audio": "data/audio/2026-12-02/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261202-tidy-desk-stationery",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un bureau bien ordonné",
+          "titleJa": "すっきりと整ったデスク",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, je prends un peu de temps pour ranger mon bureau.",
+              "ja": "今朝、私はデスクを片付けるために少し時間をとります。",
+              "audio": "data/audio/2026-12-02/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je jette les vieux papiers et je garde seulement l'essentiel.",
+              "ja": "古い紙を捨てて、必要なものだけを残します。",
+              "audio": "data/audio/2026-12-02/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "J'aime choisir de beaux crayons et un carnet simple.",
+              "ja": "お気に入りの鉛筆とシンプルなノートを選ぶのが好きです。",
+              "audio": "data/audio/2026-12-02/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite habitude m'aide à commencer ma journée avec calme.",
+              "ja": "この小さな習慣が、穏やかな気持ちで一日を始める助けになります。",
+              "audio": "data/audio/2026-12-02/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261202-tidy-desk-stationery",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "L'art du rangement et des carnets",
+          "titleJa": "片付けと文房具選びの心地よさ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le mois de décembre invite souvent à faire un peu de tri dans nos espaces de travail.",
+              "ja": "12月という季節は、私たちのワークスペースをすっきりと整えたくなる気分にさせてくれます。",
+              "audio": "data/audio/2026-12-02/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En rangeant mon bureau, je prends le temps de sélectionner quelques jolies fournitures.",
+              "ja": "デスクを片付けながら、私はお気に入りの素敵な文房具を厳選する時間を楽しみます。",
+              "audio": "data/audio/2026-12-02/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Un nouveau carnet aux pages douces et un stylo à l'encre fluide suffisent à stimuler mon inspiration.",
+              "ja": "柔らかな手触りの新しいノートと、滑らかなインクのペンがあれば、それだけでインスピレーションが刺激されます。",
+              "audio": "data/audio/2026-12-02/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Dans cette atmosphère épurée, chaque tâche quotidienne devient un moment de véritable plaisir.",
+              "ja": "洗練された静かな空気の中では、日々のどんな作業も心から楽しめる時間へと変わっていきます。",
+              "audio": "data/audio/2026-12-02/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261202-tidy-desk-stationery",
+          "date": "2026-12-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Harmonie quotidienne au coin du bureau",
+          "titleJa": "デスク周りがもたらす日常の調和",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'approche de l'hiver, purifier son espace de travail devient un rituel aussi apaisant que nécessaire.",
+              "ja": "冬の訪れとともにワークスペースを整えることは、心を落ち着かせるために欠かせない大切な儀式です。",
+              "audio": "data/audio/2026-12-02/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En choisissant avec soin de nouveaux instruments d'écriture, on insuffle une élégance intemporelle au quotidien.",
+              "ja": "新しい筆記用具を丁寧に選ぶことで、日々の暮らしの中に時代を超えた優美さが吹き込まれます。",
+              "audio": "data/audio/2026-12-02/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le papier texturé d'un carnet neuf s'associe à la fluidité d'un beau stylo pour inviter à la concentration et à la sérénité.",
+              "ja": "新しいノートの質感のある紙と上質なペンの滑らかさが調和し、深い集中と静けさへと誘います。",
+              "audio": "data/audio/2026-12-02/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce minimalisme chaleureux transforme la routine matinale en une parenthèse d'une infinie douceur.",
+              "ja": "この温もりのあるミニマリズムが、慌ただしい朝のルーティンを無限に優しいひとときへと昇華させてくれます。",
+              "audio": "data/audio/2026-12-02/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
