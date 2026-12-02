@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T07:45:22+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261203-rubio-warns-ukraine-war",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Rubio Warns About Ukraine War",
+          "titleJa": "ルビオ国務長官がウクライナ戦争について警告",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The US Secretary of State spoke at a big meeting in Brussels.",
+              "ja": "アメリカの国務長官がブリュッセルでの大きな会議で発言しました。",
+              "audio": "data/audio/2026-12-03/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He said the war in Ukraine could spread to other countries.",
+              "ja": "彼はウクライナでの戦争が他の国に広がるかもしれないと述べました。",
+              "audio": "data/audio/2026-12-03/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Many allies are worried because hostile actions are increasing.",
+              "ja": "敵対的な行動が増えているため、多くの同盟国が心配しています。",
+              "audio": "data/audio/2026-12-03/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "They want to protect their borders and keep everyone safe.",
+              "ja": "彼らは国境を守り、すべての人を安全に保ちたいと考えています。",
+              "audio": "data/audio/2026-12-03/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261203-rubio-warns-ukraine-war",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "US Warns Ukraine War May Spread",
+          "titleJa": "ウクライナ戦争の拡大リスクに米国が警告",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The US Secretary of State addressed a Nato summit held in Brussels recently.",
+              "ja": "アメリカの国務長官は、最近ブリュッセルで開催されたNATO首脳会議で演説を行いました。",
+              "audio": "data/audio/2026-12-03/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He warned that the ongoing conflict in Ukraine risks spreading into neighboring nations.",
+              "ja": "彼は、現在続いているウクライナ紛争が隣国に飛び火する危険性があると警告しました。",
+              "audio": "data/audio/2026-12-03/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This statement comes as Western allies grow increasingly concerned about security threats.",
+              "ja": "この発言は、西側の同盟国が安全保障上の脅威に対して懸念を強めている中でなされました。",
+              "audio": "data/audio/2026-12-03/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Member countries are discussing how to respond to these growing regional tensions.",
+              "ja": "加盟国は、高まる地域的緊張にどのように対応すべきか協議を進めています。",
+              "audio": "data/audio/2026-12-03/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261203-rubio-warns-ukraine-war",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Secretary Rubio Highlights Expanding War Risks",
+          "titleJa": "戦争の深刻化と拡大リスクを強調するルビオ長官",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "During a high-level Nato summit in Brussels, the US Secretary of State raised alarms regarding the war.",
+              "ja": "ブリュッセルで開催された高官級のNATO首脳会議において、アメリカの国務長官は同戦争に関する強い警戒感を表明しました。",
+              "audio": "data/audio/2026-12-03/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He emphasized that the protracted conflict in Ukraine possesses a genuine threat of spilling across international borders.",
+              "ja": "彼は、長引くウクライナ紛争が国境を越えて飛び火する現実的な脅威を孕んでいると強く訴えました。",
+              "audio": "data/audio/2026-12-03/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Gathered allies expressed profound apprehension as hostile incidents began to manifest within alliance territory.",
+              "ja": "参集した同盟国は、同盟域内で敵対的事件が表面化し始めたことを受けて、深刻な懸念を表明しました。",
+              "audio": "data/audio/2026-12-03/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Consequently, member states are intensifying diplomatic and strategic efforts to contain the escalating security crisis.",
+              "ja": "その結果、加盟国はエスカレートする安全保障上の危機を封じ込めるため、外交的および戦略的な取り組みを強化しています。",
+              "audio": "data/audio/2026-12-03/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261203-evening-wind-down-routine",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Cozy Night",
+          "titleJa": "居心地の良い夜",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter nights are long and cold outside.",
+              "ja": "冬の夜は外も長くて寒いです。",
+              "audio": "data/audio/2026-12-03/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to turn off bright lights early.",
+              "ja": "私は早めに明るい明かりを消すのが好きです。",
+              "audio": "data/audio/2026-12-03/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Drinking warm chamomile tea helps me relax.",
+              "ja": "温かいカモミールティーを飲むとリラックスできます。",
+              "audio": "data/audio/2026-12-03/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Good sleep gives me energy for tomorrow.",
+              "ja": "質の良い睡眠は明日へのエネルギーをくれます。",
+              "audio": "data/audio/2026-12-03/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261203-evening-wind-down-routine",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Winding Down",
+          "titleJa": "心を休めるひととき",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As the winter temperature drops, creating a calm evening routine becomes essential.",
+              "ja": "冬の気温が下がるにつれて、落ち着いた夜のルーティンを作ることは大切になります。",
+              "audio": "data/audio/2026-12-03/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I dim the living room lamps and light a gentle candle.",
+              "ja": "リビングのランプを暗くして、優しいキャンドルを灯します。",
+              "audio": "data/audio/2026-12-03/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Reading a paperback book helps quiet my racing thoughts before bed.",
+              "ja": "ペーパーバックの本を読むことで、寝る前の忙しい思考を静めることができます。",
+              "audio": "data/audio/2026-12-03/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple habit prepares my body for a deep and restorative sleep.",
+              "ja": "このシンプルな習慣が、深く回復力のある睡眠へと体を準備してくれます。",
+              "audio": "data/audio/2026-12-03/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261203-evening-wind-down-routine",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Embracing the Evening Calm",
+          "titleJa": "夜の静けさに身を委ねて",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Transitioning from a bustling day into a tranquil evening requires intentional unwinding.",
+              "ja": "慌ただしい一日から静かな夜へと移行するには、意図的なリラックスタイムが必要です。",
+              "audio": "data/audio/2026-12-03/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By replacing screen time with soothing instrumental music, I signal to my mind that the day is finally over.",
+              "ja": "画面を見る時間を心地よいインストゥルメンタル音楽に置き換えることで、一日はついに終わったのだと心に合図を送ります。",
+              "audio": "data/audio/2026-12-03/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Holding a warm mug of herbal tea anchors me in the present moment, melting away lingering stress.",
+              "ja": "温かいハーブティーのマグカップを両手で包み込むと現在に引き戻され、名残のストレスが溶けていきます。",
+              "audio": "data/audio/2026-12-03/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This mindful nocturnal ritual ensures that I wake up refreshed and ready to embrace the chilly morning.",
+              "ja": "このマインドフルな夜の儀式により、すっきりと目覚めて肌寒い朝を迎える準備が整います。",
+              "audio": "data/audio/2026-12-03/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261203-david-lisnard-ai-bear",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un ours en peluche intelligent fait parler de lui",
+          "titleJa": "話題を集める賢いテディベア",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Depuis novembre, une peluche d'ours attire des centaines de milliers de vues sur Internet.",
+              "ja": "11月以来、1匹のクマのぬいぐるみインターネット上で数十万回の閲覧数を集めています。",
+              "audio": "data/audio/2026-12-03/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cet ours utilise l'intelligence artificielle pour donner des avis politiques très libéraux.",
+              "ja": "このクマは人工知能を使って、非常に自由主義的な政治的意見を述べています。",
+              "audio": "data/audio/2026-12-03/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Beaucoup de personnes pensent que c'est une campagne publicitaire pour le maire David Lisnard.",
+              "ja": "多くの人々は、これがダヴィッド・リスナール市長のための広告キャンペーンであると考えています。",
+              "audio": "data/audio/2026-12-03/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cependant, pour l'instant, aucune preuve ne confirme un lien entre la peluche et le politicien.",
+              "ja": "しかし今のところ、そのぬいぐるみと政治家の間に何らかのつながりがあることを確認する証拠はありません。",
+              "audio": "data/audio/2026-12-03/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261203-david-lisnard-ai-bear",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "L'énigme de l'ours Grogneur et des réseaux sociaux",
+          "titleJa": "グロニュール熊の謎とソーシャルメディア",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un ours en peluche baptisé Grogneur agite la toile depuis la mi-novembre avec ses vidéos virales.",
+              "ja": "グロニュールと名付けられたクマのぬいぐるみが、そのバイラル動画によって11月中旬からネットを騒がせています。",
+              "audio": "data/audio/2026-12-03/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En recourant à l'intelligence artificielle, le personnage détourne des interviews pour exprimer des idées libérales proches de David Lisnard.",
+              "ja": "人工知能を駆使して、そのキャラクターはダヴィッド・リスナールに近い自由主義的思想を表現するためにインタビューを改変しています。",
+              "audio": "data/audio/2026-12-03/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette stratégie numérique pousse certains observateurs à soupçonner une opération de communication politique du candidat.",
+              "ja": "このデジタル戦略により、一部のオブザーバーはその候補者による政治的広報工作ではないかと疑っています。",
+              "audio": "data/audio/2026-12-03/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Néanmoins, aucun élément concret ne permet pour l'instant d'établir une connexion officielle entre les deux parties.",
+              "ja": "それにもかかわらず、現時点では両者間に公式なつながりを裏付ける具体的な証拠は何もありません。",
+              "audio": "data/audio/2026-12-03/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261203-david-lisnard-ai-bear",
+          "date": "2026-12-03",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Polémique numérique autour de l'avatar ursin de David Lisnard",
+          "titleJa": "ダヴィッド・リスナールのクマの分身をめぐるデジタル上の論争",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/info-ou-intox/20261202-bots-et-ours-lib%C3%A9ral-grogneur-david-lisnard-manipule-t-il-les-r%C3%A9seaux-sociaux",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Suscitant une fascination nourrie de scepticisme, un ours en peluche artificiellement animé cumule les vues en professant des opinions libérales.",
+              "ja": "懐疑的な見方を交えた魅力を呼び起こしつつ、人工的に動かされるクマのぬいぐるみは、自由主義的な意見を公言しながら再生回数を稼いでいます。",
+              "audio": "data/audio/2026-12-03/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En manipulant des séquences d'entretiens authentiques, le projet baptisé Grogneur épouse singulièrement la ligne politique défendue par David Lisnard.",
+              "ja": "本物のインタビューの映像を操作することにより、グロニュールと名付けられたプロジェクトは、ダヴィッド・リスナールが掲げる政治路線と奇妙なまでに一致しています。",
+              "audio": "data/audio/2026-12-03/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Face à cette mise en scène, bon nombre d'observateurs s'interrogent sur une éventuelle machination orchestrée par le mouvement Nouvelle Energie.",
+              "ja": "こうした演出に直面し、多くの観察者たちはヌーベル・エネルギームーブメントによって仕組まれた可能性のある陰謀について疑問を呈しています。",
+              "audio": "data/audio/2026-12-03/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Toutefois, en l'absence de preuves factuelles irréfutables, toute corrélation directe entre le stratagème virtuel et le personnel politique demeure purement spéculative.",
+              "ja": "しかしながら、反駁しえない客観的証拠がない現状では、その仮想の戦略と政治家個人との間の直接的な相関関係は、あくまでも憶測の域を出ません。",
+              "audio": "data/audio/2026-12-03/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261203-discovering-local-life",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un regard sur la vie locale",
+          "titleJa": "地元の暮らしに目を向けて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Pendant mon voyage, j aime observer le quotidien des habitants dans les petites rues.",
+              "ja": "旅先では、小さな通りで暮らす人々の日常を眺めるのが好きです。",
+              "audio": "data/audio/2026-12-03/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je m installe souvent dans un café de quartier pour regarder les gens passer.",
+              "ja": "私はよく近所のカフェに腰掛けて、人々が行き交う様子を眺めます。",
+              "audio": "data/audio/2026-12-03/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le boulanger sort une nouvelle fournée de pain croustillant avec le sourire.",
+              "ja": "パン職人が笑顔で焼き立ての香ばしいパンを店頭に並べます。",
+              "audio": "data/audio/2026-12-03/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces petits moments simples me font sentir la vraie vie de la ville.",
+              "ja": "こうした素朴な一瞬一瞬が、その街の本当の暮らしを感じさせてくれます。",
+              "audio": "data/audio/2026-12-03/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261203-discovering-local-life",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Au rythme des habitants",
+          "titleJa": "街の人々のリズムに寄り添って",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Explorer une nouvelle ville loin des grands sites touristiques révèle souvent son âme véritable.",
+              "ja": "有名な観光地から離れて新しい街を散策すると、その本当の素顔が見えてきます。",
+              "audio": "data/audio/2026-12-03/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Au marché provençal, les clients discutent joyeusement avec les marchands de produits locaux.",
+              "ja": "南仏のマルシェでは、客たちが地元の生産者たちと楽しげに言葉を交わしています。",
+              "audio": "data/audio/2026-12-03/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sentir les épices et écouter les accents régionaux procure un sentiment de douce quiétude.",
+              "ja": "スパイスの香りを感じたり地方なまりの言葉を聞いたりすると、穏やかな安心感に包まれます。",
+              "audio": "data/audio/2026-12-03/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S imprégner de ces habitudes quotidiennes transforme un simple voyage en une expérience humaine inoubliable.",
+              "ja": "こうした日々の習慣に浸ることで、ただの旅行が忘れられない人との体験に変わります。",
+              "audio": "data/audio/2026-12-03/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261203-discovering-local-life",
+          "date": "2026-12-03",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L art de saisir l instantané quotidien",
+          "titleJa": "日常の瞬間を捉える芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Voyager ne consiste pas seulement à contempler des monuments, mais à s accorder au diapason d une communauté.",
+              "ja": "旅とは単なる名所の見学ではなく、ひとつのコミュニティの波長に自分を合わせることです。",
+              "audio": "data/audio/2026-12-03/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En flânant sans hâte au détour d une venelle pavée, on surprend des fragments d une existence authentique.",
+              "ja": "石畳の小道を気の向くままに歩いていると、飾らない日常の断片に出会うことができます。",
+              "audio": "data/audio/2026-12-03/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Qu il s agisse d un échange furtif chez le primeur ou du tintement des tasses sur une terrasse, chaque détail résonne.",
+              "ja": "八百屋での何気ないやり取りやテラスでのカップの音など、あらゆるディテールが心に響きます。",
+              "audio": "data/audio/2026-12-03/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces fugaces épiphanies urbaines nourrissent notre curiosité et nous ancrés durablement dans le moment présent.",
+              "ja": "こうした束の間の街のきらめきが私たちの好奇心を刺激し、今この瞬間に深く根付かせてくれるのです。",
+              "audio": "data/audio/2026-12-03/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
