@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T07:37:44+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261204-nvidia-boss-senate-hearing",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Nvidia Boss Faces Senate Hearing",
+          "titleJa": "エヌビディアのCEOが上院公聴会に出席",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The head of Nvidia went to a big meeting in Washington today.",
+              "ja": "エヌビディアのトップが本日、ワシントンでの重要な会議に出席しました。",
+              "audio": "data/audio/2026-12-04/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Lawmakers asked him many hard questions about computer chips.",
+              "ja": "議員らは彼に、半導体チップに関する多くの厳しい質問を投げかけました。",
+              "audio": "data/audio/2026-12-04/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "People talked about how some chips were sent to China secretly.",
+              "ja": "一部のチップがどのようにして秘密裏に中国へ送られたのかが話し合われました。",
+              "audio": "data/audio/2026-12-04/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "He said he wants to keep the country safe and follows all rules.",
+              "ja": "彼は国の安全を守りたいし、すべての規則に従っていると述べました。",
+              "audio": "data/audio/2026-12-04/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261204-nvidia-boss-senate-hearing",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Nvidia CEO Questioned Over Chip Smuggling",
+          "titleJa": "エヌビディアCEO、チップ密輸問題で追及を受ける",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Nvidia Chief Executive Jensen Huang faced intense questioning during a recent Senate hearing.",
+              "ja": "エヌビディアのジェンスン・ファン最高経営責任者は、最近の上院公聴会で厳しい追及を受けました。",
+              "audio": "data/audio/2026-12-04/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "US lawmakers raised serious concerns regarding advanced AI chips smuggled into China.",
+              "ja": "米国の議員らは、中国に密輸された高度なAIチップに関して深刻な懸念を示しました。",
+              "audio": "data/audio/2026-12-04/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The tech leader also answered questions about his personal life and national security.",
+              "ja": "このハイテク企業のリーダーは、自身の私生活や国家安全保障に関する質問にも答えました。",
+              "audio": "data/audio/2026-12-04/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "He defended his company while addressing the lawmakers about these important global issues.",
+              "ja": "彼はこれら重要な国際問題について議員らに説明しつつ、自社の立場を擁護しました。",
+              "audio": "data/audio/2026-12-04/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261204-nvidia-boss-senate-hearing",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Intense Senate Scrutiny Surrounds Nvidia CEO",
+          "titleJa": "エヌビディアCEOをめぐる上院での厳しい追及",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Jensen Huang, the prominent chief executive of Nvidia, endured a grueling session before United States lawmakers.",
+              "ja": "エヌビディアの著名なCEOであるジェンスン・ファン氏は、米国の議員らの前で過酷な尋問に耐えました。",
+              "audio": "data/audio/2026-12-04/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The hearing focused heavily on allegations that critical artificial intelligence semiconductors were illicitly diverted to China.",
+              "ja": "公聴会では、重要なAI半導体が不正に中国へ流出したという疑惑が厳しく追及されました。",
+              "audio": "data/audio/2026-12-04/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Furthermore, committee members probed deeply into potential national security vulnerabilities and personal entanglements.",
+              "ja": "さらに、委員会のメンバーらは国家安全保障上の潜在的な脆弱性や個人の交友関係について深く調査しました。",
+              "audio": "data/audio/2026-12-04/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Despite the severe political pressure, the executive maintained that his enterprise remains fully committed to American interests.",
+              "ja": "厳しい政治的圧力にもかかわらず、同CEOは企業として米国の国益に完全にコミットし続けていると主張しました。",
+              "audio": "data/audio/2026-12-04/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261204-cozy-winter-reading",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Warm Corner in the Library",
+          "titleJa": "図書館の温かいコーナー",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter is a wonderful time to visit the local library.",
+              "ja": "冬は地域の図書館を訪れるのに素晴らしい季節です。",
+              "audio": "data/audio/2026-12-04/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The building is warm and quiet inside.",
+              "ja": "建物の中は暖かくて静かです。",
+              "audio": "data/audio/2026-12-04/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I like to find a comfortable chair near the window.",
+              "ja": "私は窓際の心地よい椅子を見つけるのが好きです。",
+              "audio": "data/audio/2026-12-04/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Reading a good book with hot tea makes me happy.",
+              "ja": "温かいお茶と一緒に良い本を読むと幸せな気持ちになります。",
+              "audio": "data/audio/2026-12-04/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261204-cozy-winter-reading",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "The Magic of Local Bookshops",
+          "titleJa": "地元の本屋さんが持つ魔法",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping into an independent bookstore always feels like escaping the cold city.",
+              "ja": "独立系の本屋に足を踏み入れると、いつだって冷たい街の喧騒から逃れられたような気がします。",
+              "audio": "data/audio/2026-12-04/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The scent of old paper and freshly brewed coffee fills the small wooden room.",
+              "ja": "古い紙と淹れたてのコーヒーの香りが、小さな木の部屋を満たしています。",
+              "audio": "data/audio/2026-12-04/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I love browsing the shelves to discover unexpected stories by unknown authors.",
+              "ja": "まだ知られていない作家の思わぬ物語を見つけるために、棚を見て回るのが大好きです。",
+              "audio": "data/audio/2026-12-04/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Spending a quiet afternoon surrounded by books is the best winter ritual.",
+              "ja": "本に囲まれて静かな午後を過ごすことは、最高の冬のルーティンです。",
+              "audio": "data/audio/2026-12-04/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261204-cozy-winter-reading",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Sanctuary Among the Shelves",
+          "titleJa": "本棚の間に見出す聖域",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "On particularly brisk December afternoons, I seek refuge in the mahogany embrace of our neighbourhood library.",
+              "ja": "とりわけ肌寒い12月の午後は、近所の図書館のマホガニーに包まれた温もりの中に逃げ込みます。",
+              "audio": "data/audio/2026-12-04/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Tracing my fingers along the spines of well-worn volumes offers a profound sense of timeless comfort.",
+              "ja": "読み古された本の背表紙を指でなぞるだけで、時代を超越した深い安心感を得ることができます。",
+              "audio": "data/audio/2026-12-04/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Lost in the pages of a captivating novel, the howling winter wind outside fades entirely from consciousness.",
+              "ja": "魅力的な小説のページに没頭していると、外で吹き荒れる冬の風は完全に意識から薄れていきます。",
+              "audio": "data/audio/2026-12-04/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet hours spent among the stacks remain my most cherished antidote to the seasonal rush.",
+              "ja": "書棚の間に佇んで過ごす静かな時間こそが、季節の慌ただしさに対する私にとって最も大切なお守りなのです。",
+              "audio": "data/audio/2026-12-04/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261204-trappes-attack-homage-controversy",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Hommage national aux victimes",
+          "titleJa": "犠牲者への国家的追悼",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un hommage national sera rendu aux victimes de l'attentat de Trappes.",
+              "ja": "トラップのテロ事件の犠牲者を追う国家的式典が、アンヴァリッドで行われます。",
+              "audio": "data/audio/2026-12-04/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cet attentat raciste a eu lieu le vingt-trois octobre dernier.",
+              "ja": "この人種差別的なテロ事件は、先月10月23日に発生しました。",
+              "audio": "data/audio/2026-12-04/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cependant, les victimes refusent la présence du parti Rassemblement national.",
+              "ja": "しかし、犠牲者たちは国民連合党の参列を拒否しています。",
+              "audio": "data/audio/2026-12-04/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elles demandent que les personnalités de ce parti n'assistent pas à la cérémonie.",
+              "ja": "彼らは、同党の要人たちが式典に出席しないよう求めています。",
+              "audio": "data/audio/2026-12-04/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261204-trappes-attack-homage-controversy",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Polémique autour de l'hommage national",
+          "titleJa": "国家的追悼式典をめぐる波紋",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La France se prépare à rendre un hommage solennel aux victimes de l'attentat de Trappes.",
+              "ja": "フランスは、トラップのテロ事件の犠牲者に対する厳粛な追悼式典の準備を進めています。",
+              "audio": "data/audio/2026-12-04/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'attaque tragique et raciste du vingt-trois octobre a profondément marqué le pays.",
+              "ja": "10月23日の悲劇的で人種差別的な攻撃は、国全体に深い傷跡を残しました。",
+              "audio": "data/audio/2026-12-04/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Toutefois, les victimes et leurs familles contestent la participation du Rassemblement national.",
+              "ja": "しかしながら、犠牲者とその家族は国民連合の参加に異議を唱えています。",
+              "audio": "data/audio/2026-12-04/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ils ont ainsi demandé publiquement le retrait des représentants de ce mouvement politique.",
+              "ja": "彼らはその政治団体の代表者たちの出席見送りを公に要求しました。",
+              "audio": "data/audio/2026-12-04/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261204-trappes-attack-homage-controversy",
+          "date": "2026-12-04",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Tensions politiques lors de l'hommage aux victimes",
+          "titleJa": "犠牲者追悼式典における政治的緊張",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261203-attentat-de-trappes-les-victimes-refusent-que-le-rn-participe-%C3%A0-l-hommage-national",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alors que s'organise aux Invalides l'hommage national destiné aux victimes de l'attentat de Trappes, une vive polémique éclate.",
+              "ja": "アンヴァリッドでトラップのテロ事件犠牲者のための国家的追悼式典の準備が進められる中、激しい波紋が広がっています。",
+              "audio": "data/audio/2026-12-04/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cet acte raciste perpétré le vingt-trois octobre continue de susciter une profunda émotion au sein de la société française.",
+              "ja": "10月23日に引き起こされたこの人種差別的な犯行は、フランス社会において依然として深い感動と衝撃を与え続けています。",
+              "audio": "data/audio/2026-12-04/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "S'estimant bafouées, les victimes ont formellement exigé que les figures politiques du Rassemblement national soient exclues de la cérémonie.",
+              "ja": "自分たちが軽視されていると感じた犠牲者たちは、国民連合の政治家たちが式典から排除されるよう正式に要求しました。",
+              "audio": "data/audio/2026-12-04/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette requête met en lumière les fractures persistantes concernant la représentation des partis d'extrême droite lors des rassemblements républicains.",
+              "ja": "この要望は、共和制の集会における極右政党の参列をめぐる根深い亀裂を浮き彫りにしています。",
+              "audio": "data/audio/2026-12-04/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261204-music-and-housework",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La musique et les tâches ménagères",
+          "titleJa": "音楽と家事の時間",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, j'aime écouter de la musique douce en préparant mon café.",
+              "ja": "朝、コーヒーを淹れながら優しい音楽を聴くのが好きです。",
+              "audio": "data/audio/2026-12-04/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Une belle mélodie rend le nettoyage de la cuisine beaucoup plus facile.",
+              "ja": "美しいメロディーが流れると、キッチンの掃除がぐっと楽になります。",
+              "audio": "data/audio/2026-12-04/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je chante souvent tout en rangeant le salon avec le sourire.",
+              "ja": "リビングを片付けながら、よく笑顔で鼻歌を歌います。",
+              "audio": "data/audio/2026-12-04/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite habitude apporte une belle énergie pour toute la journée.",
+              "ja": "この小さな習慣が、一日全体に素敵な活力を与えてくれます。",
+              "audio": "data/audio/2026-12-04/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261204-music-and-housework",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Un rythme musical pour la maison",
+          "titleJa": "家事に寄り添う音楽のリズム",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque les premières lueurs de l'aube apparaissent, je choisis une playlist apaisante pour accompagner mes gestes.",
+              "ja": "夜明けの最初の光が差し込む頃、私は動きに寄り添う心地よいプレイリストを選びます。",
+              "audio": "data/audio/2026-12-04/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Balayer le parquet ou faire la vaisselle devient un rituel presque poétique grâce aux notes de jazz.",
+              "ja": "床を掃いたり皿を洗ったりする作業も、ジャズの調べのおかげで詩的な儀式のように変わります。",
+              "audio": "data/audio/2026-12-04/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La radio diffuse une émission culturelle qui me tient compagnie pendant que je range mon intérieur.",
+              "ja": "ラジオからは文化番組が流れ、部屋を整える間、私に寄り添って話し相手になってくれます。",
+              "audio": "data/audio/2026-12-04/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces moments de solitude partagée transforment les corvées en une parenthèse de bien-être absolu.",
+              "ja": "こうした一人の時間でありながら何かに満たされたひとときが、面倒な家事を極上の安らぎの時間に変えてくれます。",
+              "audio": "data/audio/2026-12-04/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261204-music-and-housework",
+          "date": "2026-12-04",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Symphonie domestique et douce mélancolie",
+          "titleJa": "家庭の交響曲と柔らかな余韻",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Enveloppé par les accords feutrés d'une vieille radio, je m'adonne aux menues tâches qui structurent mon matin.",
+              "ja": "古いラジオのくぐもった和音に包まれながら、私は朝の営みを形作る細々とした家事に身を委ねます。",
+              "audio": "data/audio/2026-12-04/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le balancement d'une valse de Chopin insuffle une légèreté inattendue aux gestes les plus machinales.",
+              "ja": "ショパンのワルツの揺らぎが、最も機械的な動作にも思いがけない軽やかさを吹き込んでくれます。",
+              "audio": "data/audio/2026-12-04/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tandis que la vapeur s'élève de la théière, les voix chaleureuses des chroniqueurs dissipent la morosité hivernale.",
+              "ja": "ティーポットから湯気が立ち上る傍らで、コメンテーターたちの温かな声が冬の憂鬱を払い落としてくれます。",
+              "audio": "data/audio/2026-12-04/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sublimer ainsi le quotidien par le son permet de transformer l'ordinaire en une véritable œuvre d'art éphémère.",
+              "ja": "このように音によって日常を昇華させることで、平凡な時間を真に儚い芸術作品へと変えることができるのです。",
+              "audio": "data/audio/2026-12-04/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
