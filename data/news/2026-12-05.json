@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T06:48:08+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261205-russian-nuclear-centre-explosion",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Five people die in Russia",
+          "titleJa": "ロシアで5人が死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "An explosion happened at a Russian nuclear center today.",
+              "ja": "今日、ロシアの原子力施設で爆発事故が起きました。",
+              "audio": "data/audio/2026-12-05/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Officials say that five people died in this accident.",
+              "ja": "当局によると、この事故で5人が死亡したとのことです。",
+              "audio": "data/audio/2026-12-05/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This place is used to study nuclear weapons.",
+              "ja": "この場所は核兵器の研究に使われています。",
+              "audio": "data/audio/2026-12-05/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The government says there is no danger now.",
+              "ja": "政府は現在、危険はないと発表しています。",
+              "audio": "data/audio/2026-12-05/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261205-russian-nuclear-centre-explosion",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Five dead after blast at Russian nuclear facility",
+          "titleJa": "ロシアの原子力施設で爆発、5人死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Five people have been killed following a sudden explosion at a Russian nuclear research facility.",
+              "ja": "ロシアの原子力研究施設で突然の爆発があり、5人が死亡しました。",
+              "audio": "data/audio/2026-12-05/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The tragic incident occurred at a secure location known for developing nuclear weapons.",
+              "ja": "この悲惨な事故は、核兵器の開発で知られる厳重な警備区域で発生しました。",
+              "audio": "data/audio/2026-12-05/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Emergency services quickly rushed to the scene to handle the dangerous situation.",
+              "ja": "緊急サービスが直ちに現場に駆けつけ、危険な状況に対処しました。",
+              "audio": "data/audio/2026-12-05/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Local authorities assured the public that radiation levels remain normal with no ongoing threat.",
+              "ja": "地元当局は、放射線量は正常なままであり、継続的な脅威はないと一般市民に保証しました。",
+              "audio": "data/audio/2026-12-05/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261205-russian-nuclear-centre-explosion",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Fatal explosion strikes Russian nuclear development centre",
+          "titleJa": "ロシアの核開発センターで致命的な爆発事故",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A catastrophic explosion at a prominent Russian nuclear weapons research facility has tragically claimed five lives.",
+              "ja": "ロシアの著名な核兵器研究施設で発生した大爆発により、悲劇的にも5人の命が奪われました。",
+              "audio": "data/audio/2026-12-05/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Emergency response teams were immediately deployed to the site as officials scrambled to assess the damage.",
+              "ja": "被害状況の確認に当局が奔走する中、緊急対応チームが直ちに現場へ派遣されました。",
+              "audio": "data/audio/2026-12-05/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Although the installation is dedicated to advanced military research, details regarding the cause remain scarce.",
+              "ja": "この施設は高度な軍事研究に特化しているものの、原因に関する詳細は依然としてほとんど明かされていません。",
+              "audio": "data/audio/2026-12-05/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Nevertheless, disaster management officials have firmly maintained that the surrounding region faces no lingering radiation threat.",
+              "ja": "それにもかかわらず、災害管理当局は、周辺地域が放射線の残存する危険にさらされることはないと強く主張しています。",
+              "audio": "data/audio/2026-12-05/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261205-local-bakery-weekend",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Morning at the Bakery",
+          "titleJa": "パン屋さんでの朝のひととき",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Saturday morning starts with a lovely walk to the local bakery.",
+              "ja": "土曜日の朝は、地元のパン屋さんへの素敵な散歩から始まります。",
+              "audio": "data/audio/2026-12-05/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The warm smell of fresh bread fills the chilly winter air.",
+              "ja": "焼きたてのパンの温かい香りが、肌寒い冬の空気に広がります。",
+              "audio": "data/audio/2026-12-05/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I buy a crispy croissant and a hot cup of coffee.",
+              "ja": "私はサクサクのクロワッサンと温かいコーヒーを買います。",
+              "audio": "data/audio/2026-12-05/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The friendly baker always greets me with a bright smile.",
+              "ja": "気さくなパン屋の店主が、いつも明るい笑顔で迎えてくれます。",
+              "audio": "data/audio/2026-12-05/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261205-local-bakery-weekend",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Weekend Visits to the Neighborhood Bakery",
+          "titleJa": "週末の近所のパン屋さん巡り",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping out into the crisp December air, I head straight to my favorite corner bakery.",
+              "ja": "キリッとした12月の空気に踏み出し、私はお気に入りの街角のパン屋さんへまっすぐ向かいます。",
+              "audio": "data/audio/2026-12-05/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The tiny shop is always bustling with neighbors eager to warm up with something sweet.",
+              "ja": "小さな店内は、甘いもので温まりたい近所の人々でいつも賑わっています。",
+              "audio": "data/audio/2026-12-05/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I choose a golden pastry that flakes gently at the very first touch.",
+              "ja": "私は触れただけでほろりと崩れる、黄金色のペイストリーを選びます。",
+              "audio": "data/audio/2026-12-05/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple Saturday routine brings a quiet comfort to my busy winter weeks.",
+              "ja": "このシンプルな土曜日の日課が、忙しい冬の週に静かな安らぎをもたらしてくれます。",
+              "audio": "data/audio/2026-12-05/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261205-local-bakery-weekend",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Morning Ritual of the Local Bakery",
+          "titleJa": "地元のパン屋がくれる朝のルーティン",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Basking in the gentle morning light, I stroll down the avenue toward our neighborhood bakery.",
+              "ja": "柔らかな朝の光を浴びながら、私は近所のパン屋を目指して並木道を歩きます。",
+              "audio": "data/audio/2026-12-05/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Steamed glass windows hint at the bustling warmth within, offering a welcome refuge from the frost.",
+              "ja": "曇りガラスの窓が店内の賑やかな温もりを物語り、霜から身を守る心地よい避難所となっています。",
+              "audio": "data/audio/2026-12-05/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Trading cheerful hellos with familiar faces, I select a freshly baked loaf wrapped in brown paper.",
+              "ja": "顔なじみと元気にあいさつを交わしながら、茶色い紙に包まれた焼きたてのローフパンを選びます。",
+              "audio": "data/audio/2026-12-05/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such unhurried neighborhood traditions anchor us deeply in the rhythms of the changing seasons.",
+              "ja": "こうしたゆったりとした地域の伝統こそが、移り変わる季節のリズムに私たちをしっかりと根付かせてくれるのです。",
+              "audio": "data/audio/2026-12-05/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261205-caf-awards-morocco",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Achraf Hakimi gagne le prix",
+          "titleJa": "アクラフ・ハキミ選手が賞を受賞",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Maroc a gagne les prix du football africain cette annee.",
+              "ja": "モロッコは今年のアフリカサッカー賞で多くの賞を獲得しました。",
+              "audio": "data/audio/2026-12-05/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Achraf Hakimi qui joue pour le PSG a recu le titre de meilleur joueur.",
+              "ja": "パリ・サンジェルマンでプレイするアクラフ・ハキミ選手が最優秀選手賞に輝きました。",
+              "audio": "data/audio/2026-12-05/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Il garde ce grand titre pour la deuxieme annee de suite.",
+              "ja": "彼は2年連続でこの素晴らしいタイトルを維持しました。",
+              "audio": "data/audio/2026-12-05/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Chez les femmes, la joueuse Temwa Chawinga a ete sacree.",
+              "ja": "女性部門では、テンワ・チャウィンガ選手が受賞しました。",
+              "audio": "data/audio/2026-12-05/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261205-caf-awards-morocco",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le Maroc triomphe aux CAF Awards",
+          "titleJa": "モロッコがCAFアワードで大勝利",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La ceremonie des CAF Awards 2026 s'est deroulee a Lagos avec de grands succes pour le Maroc.",
+              "ja": "2026年のCAFアワード授賞式がラゴスで開催され、モロッコにとって大成功となりました。",
+              "audio": "data/audio/2026-12-05/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le defenseur marocain Achraf Hakimi a conserve son titre de meilleur joueur africain de l'annee.",
+              "ja": "モロッコ代表のディフェンダーであるアクラフ・ハキミは、アフリカ年間最優秀選手のタイトルを守り抜きました。",
+              "audio": "data/audio/2026-12-05/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette distinction confirme son role essentiel au sein du Paris Saint-Germain et de sa selection nationale.",
+              "ja": "この栄誉は、パリ・サンジェルマンおよび代表チームにおける彼の不可欠な役割を裏付けています。",
+              "audio": "data/audio/2026-12-05/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Parallelement, la Malawite Temwa Chawinga a ete couronnee meilleure joueuse de la competition.",
+              "ja": "同時に、マラウイのテンワ・チャウィンガが大会最優秀女子選手に選ばれました。",
+              "audio": "data/audio/2026-12-05/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261205-caf-awards-morocco",
+          "date": "2026-12-05",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Triomphe marocain et sacre d'Hakimi aux CAF Awards",
+          "titleJa": "CAFアワードにおけるモロッコの栄冠とハキミの戴冠",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A l'issue d'une edition memorable des CAF Awards organises a Lagos, le football marocain a rayonne sur la scene continentale.",
+              "ja": "ラゴスで開催された記憶に残るCAFアワードの閉幕にあたり、モロッコサッカーは大陸の舞台でその輝きを放ちました。",
+              "audio": "data/audio/2026-12-05/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Consacrant sa constance au plus haut niveau, le lateral parisien Achraf Hakimi s'est adjuge une nouvelle fois le prestigieux Ballon d'or africain.",
+              "ja": "最高峰のレベルでの安定性を証明し、パリのサイドバックであるアクラフ・ハキミが再び名誉あるアフリカ年間最優秀選手賞を獲得しました。",
+              "audio": "data/audio/2026-12-05/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Malgré les debats passionnes qu'suscitent regulierement les choix du jury, la domination des laureats ne fait guere de doute.",
+              "ja": "審査員の選択が常に熱い議論を呼ぶにもかかわらず、今回の受賞者たちの圧倒的な優位性に疑問の余地はありません。",
+              "audio": "data/audio/2026-12-05/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Du cote feminin, le sacre de la Malawite Temwa Chawinga vient parachever une soiree riche en emotions et en performances remarquables.",
+              "ja": "女性部門では、マラウイのテンワ・チャウィンガの戴冠が、感動と卓越したパフォーマンスに満ちた夜の締めくくりとなりました。",
+              "audio": "data/audio/2026-12-05/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261205-winter-warming-soup",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une soupe chaude en hiver",
+          "titleJa": "冬の温かいスープ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, le vent d'hiver souffle fort dans les rues de Paris.",
+              "ja": "朝、パリの街には冬の強い風が吹いています。",
+              "audio": "data/audio/2026-12-05/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Pour bien commencer la journée, je prépare une soupe de légumes.",
+              "ja": "一日の素晴らしいスタートのために、野菜スープを作ります。",
+              "audio": "data/audio/2026-12-05/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je coupe des carottes et des poireaux avec beaucoup de soin.",
+              "ja": "ニンジンとポアロネギをとても丁寧に切ります。",
+              "audio": "data/audio/2026-12-05/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette boisson chaude me redonne immédiatement toute mon énergie.",
+              "ja": "この温かいスープが、すぐにすべての活力を取り戻させてくれます。",
+              "audio": "data/audio/2026-12-05/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261205-winter-warming-soup",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le rituel de la soupe matinale",
+          "titleJa": "朝のスープのルーティン",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque le givre matinal recouvre les toits parisiens, la recherche de chaleur devient une priorité.",
+              "ja": "パリの屋根に朝の霜が降りる頃、温かさを求めることが何よりも大切になります。",
+              "audio": "data/audio/2026-12-05/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dans ma petite cuisine baignée d'une douce lumière, je mijote un bouillon parfumé aux herbes fraîches.",
+              "ja": "柔らかな光に包まれた小さなキッチンで、ハーブの香るスープをコトコト煮込みます。",
+              "audio": "data/audio/2026-12-05/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Prendre le temps de savourer ce bol fumant permet d'affronter sereinement le froid extérieur.",
+              "ja": "湯気の立つこの一杯を味わう時間を取ることで、外の寒さに穏やかに立ち向かうことができます。",
+              "audio": "data/audio/2026-12-05/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce simple geste quotidien transforme un matin d'hiver ordinaire en un moment de pur réconfort.",
+              "ja": "この何げない毎日の習慣が、普通の冬の朝を純粋な安らぎの時間に変えてくれます。",
+              "audio": "data/audio/2026-12-05/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261205-winter-warming-soup",
+          "date": "2026-12-05",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'alchimie du bouillon d'hiver",
+          "titleJa": "冬のスープがもたらす魔法",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À mesure que les températures hivernales s'installent durablement, l'organisme réclame instinctivement des mets réconfortants.",
+              "ja": "冬の気温がすっかり定着するにつれて、私たちの体は本能的に心を慰める食べ物を求めます。",
+              "audio": "data/audio/2026-12-05/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En épluchant de saisonnaux légumes au marché de quartier, on renoue avec un art de vivre authentique et apaisant.",
+              "ja": "近所のマルシェで旬の野菜の皮をむきながら、私たちは本物で心安らぐライフスタイルを取り戻します。",
+              "audio": "data/audio/2026-12-05/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La vapeur qui s'échappe de la casserole insuffle une douce quiétude au cœur de la grisaille matinale.",
+              "ja": "鍋から立ち上る湯気が、朝のどんよりとした空模様の中に穏やかな静けさを吹き込みます。",
+              "audio": "data/audio/2026-12-05/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Savourer ce breuvage chaud s'apparente à une parenthèse enchantée, protégeant l'esprit des rigueurs de la saison.",
+              "ja": "この温かい飲み物を味わうことは、季節の厳しさから心を守る魔法のようなひとときそのものです。",
+              "audio": "data/audio/2026-12-05/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
