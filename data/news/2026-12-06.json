@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T06:42:57+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261206-military-execution-fort-hood",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "US Military Execution",
+          "titleJa": "アメリカ軍が死刑を執行",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The US military carried out an execution by firing squad recently.",
+              "ja": "アメリカ軍は最近、銃殺刑を執行しました。",
+              "audio": "data/audio/2026-12-06/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This was the first military execution since the year nineteen sixty-one.",
+              "ja": "これは1961年以来、初の軍による死刑執行でした。",
+              "audio": "data/audio/2026-12-06/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The prisoner was the man who attacked Fort Hood years ago.",
+              "ja": "その死刑囚は、何年か前にフォート・フッド基地で襲撃を起こした男でした。",
+              "audio": "data/audio/2026-12-06/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "His case was a very long legal battle before today.",
+              "ja": "彼の裁判は、今日に至るまで非常に長い法的闘争となりました。",
+              "audio": "data/audio/2026-12-06/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261206-military-execution-fort-hood",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "First US Military Execution Since 1961",
+          "titleJa": "1961年以来初となるアメリカ軍の死刑執行",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United States military has executed a prisoner by firing squad for the first time in decades.",
+              "ja": "アメリカ軍は何十年ぶりかに、銃殺刑による死刑囚の執行を行いました。",
+              "audio": "data/audio/2026-12-06/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Military authorities confirmed that this rare execution took place after a lengthy legal battle.",
+              "ja": "軍当局は、この異例の死刑執行が長期にわたる法廷闘争の末に行われたと確認しました。",
+              "audio": "data/audio/2026-12-06/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The inmate was convicted of the deadly shooting at Fort Hood that shocked the nation.",
+              "ja": "その受刑者は、全米に衝撃を与えたフォート・フッド基地での銃撃事件で有罪判決を受けていました。",
+              "audio": "data/audio/2026-12-06/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This event marks the first military execution carried out by the nation since nineteen sixty-one.",
+              "ja": "この出来事は、1961年以来同国が実施した初めての軍事死刑となります。",
+              "audio": "data/audio/2026-12-06/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261206-military-execution-fort-hood",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Rare Military Execution Carried Out After Decades",
+          "titleJa": "数十年ぶりに異例の軍事死刑執行が実施される",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United States military recently executed a convicted offender by firing squad, ending a decades-long hiatus.",
+              "ja": "アメリカ軍は最近、銃殺刑により死刑囚の刑を執行し、何十年にも及ぶ執行停止期間に終止符を打ちました。",
+              "audio": "data/audio/2026-12-06/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This controversial execution followed a protracted legal battle that scrutinized the boundaries of military justice.",
+              "ja": "この物議を醸した死刑執行は、軍事司法の境界線を精査する長期にわたる法廷闘争の末に行われました。",
+              "audio": "data/audio/2026-12-06/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The inmate was responsible for the infamous Fort Hood shooting rampage that left numerous victims in its wake.",
+              "ja": "その受刑者は、多くの犠牲者を出した悪名高いフォート・フッド基地での銃撃乱射事件の責任者でした。",
+              "audio": "data/audio/2026-12-06/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "As the first such military action since nineteen sixty-one, the event has reignited intense debate surrounding capital punishment.",
+              "ja": "1961年以来初となるこの軍の措置は、死刑制度を巡る激しい議論を再び巻き起こしています。",
+              "audio": "data/audio/2026-12-06/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261206-greenery-winter-home",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Winter Houseplants",
+          "titleJa": "冬の観葉植物",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter days are cold and short.",
+              "ja": "冬の日は寒くて短い。",
+              "audio": "data/audio/2026-12-06/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I put green plants in my living room.",
+              "ja": "リビングルームに緑の植物を置いた。",
+              "audio": "data/audio/2026-12-06/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "They make the warm room feel like spring.",
+              "ja": "植物があるだけで温かい部屋が春のように感じられる。",
+              "audio": "data/audio/2026-12-06/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "I like watering them every single morning.",
+              "ja": "毎朝、植物に水をやるのがお気に入りだ。",
+              "audio": "data/audio/2026-12-06/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261206-greenery-winter-home",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Bringing Nature Inside",
+          "titleJa": "室内に自然を取り入れる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As December snow begins to fall outside, my apartment feels much cozier with indoor plants.",
+              "ja": "外に12月の雪が降り始める頃、室内植物のおかげでアパートがぐっと居心地よく感じられる。",
+              "audio": "data/audio/2026-12-06/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I recently placed a small pine branch and a pot of ferns on my wooden windowsill.",
+              "ja": "最近、木の窓辺に小さな松の枝とシダの鉢植えを飾ってみた。",
+              "audio": "data/audio/2026-12-06/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Their vibrant green colors instantly brighten up the gloomy gray afternoons.",
+              "ja": "その鮮やかな緑色が、どんよりとした灰色の午後の雰囲気をパッと明るくしてくれる。",
+              "audio": "data/audio/2026-12-06/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Taking care of these living decorations brings a quiet sense of peace to my daily routine.",
+              "ja": "こうした生き生きとした飾りを手入れすることで、毎日の日課に穏やかな安らぎが生まれる。",
+              "audio": "data/audio/2026-12-06/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261206-greenery-winter-home",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "A Botanical Sanctuary",
+          "titleJa": "植物に囲まれた癒しの空間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "With the arrival of winter frost, cultivating a lush indoor sanctuary has become my favorite seasonal ritual.",
+              "ja": "冬の訪れとともに霜が降りる中、室内に緑豊かな癒しの空間を育てるのが私のお気に入りの季節の習慣となった。",
+              "audio": "data/audio/2026-12-06/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Strategically placing potted evergreens and delicate seasonal blossoms throughout the apartment softens the stark winter light.",
+              "ja": "アパートのあちこちに鉢植えの常緑樹や繊細な季節の花々を巧みに配置することで、厳しい冬の光が和らいで感じられる。",
+              "audio": "data/audio/2026-12-06/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tending to these resilient botanical companions offers a grounding distraction from the biting chill outside.",
+              "ja": "このたくましい植物の仲間たちに目を配ることは、外の身を切るような寒さから気を紛らわせ、心を落ち着かせてくれる。",
+              "audio": "data/audio/2026-12-06/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, inviting nature indoors transforms a simple living space into a warm, living refuge of calm.",
+              "ja": "結局のところ、室内に自然を招き入れることで、ありふれた居住空間が温かく穏やかな避難所へと生まれ変わるのだ。",
+              "audio": "data/audio/2026-12-06/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261206-putin-history-propaganda",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La propagande en Russie",
+          "titleJa": "ロシアにおけるプロパガンダ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vladimir Poutine met la pression sur l'Ukraine et menace les pays baltes.",
+              "ja": "ウラジーミル・プーチンはウクライナに圧力をかけ、バルト三国を脅迫している。",
+              "audio": "data/audio/2026-12-06/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le peuple russe écoute chaque jour la propagande des chaînes officielles.",
+              "ja": "ロシアの人々は毎日、公式テレビチャンネルのプロパガンダを聞いている。",
+              "audio": "data/audio/2026-12-06/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le journal indépendant Novaïa Gazeta a dû fermer ses portes en Russie.",
+              "ja": "独立系新聞「ノーヴァヤ・ガゼータ」はロシアで閉鎖を余儀なくされた。",
+              "audio": "data/audio/2026-12-06/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Un journaliste explique comment le pouvoir utilise l'histoire pour se renforcer.",
+              "ja": "あるジャーナリストが、権力が自らを強化するために歴史をどのように利用しているかを説明している。",
+              "audio": "data/audio/2026-12-06/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261206-putin-history-propaganda",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La réécriture de l'histoire par Poutine",
+          "titleJa": "プーチンによる歴史の書き換え",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vladimir Poutine intensifie la pression sur Kiev tout en menaçant ouvertement les pays baltes.",
+              "ja": "ウラジーミル・プーチンは、バルト三国を公然と脅す一方で、キーウへの圧力を強めている。",
+              "audio": "data/audio/2026-12-06/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "La population russe est constamment baignée dans le discours des médias officiels.",
+              "ja": "ロシアの住民は、公式メディアの語り口に常に浸されている。",
+              "audio": "data/audio/2026-12-06/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les dernières voix d'opposition ont totalement disparu après la fermeture de Novaïa Gazeta.",
+              "ja": "「ノーヴァヤ・ガゼータ」の閉鎖により、最後の反対派の声も完全に消え去った。",
+              "audio": "data/audio/2026-12-06/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Selon un ancien correspondant, le président utilise habilement le passé pour asseoir son autorité.",
+              "ja": "ある元特派員によれば、大統領は自身の権威を確固たるものにするために過去を巧みに利用しているという。",
+              "audio": "data/audio/2026-12-06/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261206-putin-history-propaganda",
+          "date": "2026-12-06",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Usurpation historique et emprise autoritaire en Russie",
+          "titleJa": "ロシアにおける歴史の悪用と権威主義的支配",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261205-paul-gogo-poutine-s-est-beaucoup-servi-de-la-r%C3%A9%C3%A9criture-de-l-histoire-pour-asseoir-son-pouvoir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alors que Vladimir Poutine accroît ses menaces envers l'Ukraine et les pays baltes, la société russe demeure hermétique à toute réalité alternative.",
+              "ja": "ウラジーミル・プーチンがウクライナやバルト諸国への脅威を強める中、ロシア社会はいかなる代替的な現実に対しても頑なに閉ざされたままである。",
+              "audio": "data/audio/2026-12-06/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Étant abreuvée par la propagande des chaînes d'État, la population assiste impuissante à l'extinction des dernières voix discordantes.",
+              "ja": "国家チャンネルのプロパガンダを浴びせられながら、国民は最後の異論の声が消えゆくのをなす術もなく見守っている。",
+              "audio": "data/audio/2026-12-06/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La fermeture définitive du journal Novaïa Gazeta a scellé le silence médiatique dans le pays.",
+              "ja": "ノーヴァヤ・ガゼータ紙の完全な閉鎖は、国内におけるメディアの沈黙を決定づけた。",
+              "audio": "data/audio/2026-12-06/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Invité sur notre plateau, un ancien correspondant décrypte comment le Kremlin réécrit l'histoire pour légitimer son pouvoir hégémonique.",
+              "ja": "スタジオに招かれた元特派員が、クレムリンが覇権的な権力を正当化するためにいかに歴史を書き換えているかを分析する。",
+              "audio": "data/audio/2026-12-06/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261206-cozy-home-dinner-table",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une table simple entre amis",
+          "titleJa": "友人たちと囲むシンプルな食卓",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce soir, nous préparons un dîner simple pour nos amis dans notre petit appartement parisien.",
+              "ja": "今夜、私たちはパリの小さなアパートで、友人たちのために簡単な夕食の準備をします。",
+              "audio": "data/audio/2026-12-06/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Nous mettons une jolie nappe à carreaux sur la table de la cuisine.",
+              "ja": "キッチンのテーブルには、可愛らしいチェック柄のクロスをかけます。",
+              "audio": "data/audio/2026-12-06/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le four chauffe doucement et embaume la pièce d'une délicieuse odeur de poulet rôti.",
+              "ja": "オーブンがゆっくりと温まり、部屋中がローストチキンの美味しそうな香りに包まれます。",
+              "audio": "data/audio/2026-12-06/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Partager ce repas chaleureux ensemble fait toujours oublier la fatigue de la semaine.",
+              "ja": "こうして温かい食事を分かち合うと、一週間の疲れがいつも吹き飛びます。",
+              "audio": "data/audio/2026-12-06/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261206-cozy-home-dinner-table",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Autour de la table, le temps s'arrête",
+          "titleJa": "テーブルを囲めば、時間がゆっくりと流れる",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'approche de l'hiver, rien ne vaut une tablée conviviale partagée avec des personnes qu'on aime.",
+              "ja": "冬の気配が近づく頃、愛する人たちと囲む気取らない食卓ほど素晴らしいものはありません。",
+              "audio": "data/audio/2026-12-06/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Chacun apporte sa contribution, qu'il s'agisse d'un vin chaud épicé ou d'un gratin de saison fait maison.",
+              "ja": "スパイシーなホットワインであれ、自家製の季節のグラタンであれ、誰もが持ち寄りで参加します。",
+              "audio": "data/audio/2026-12-06/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Autour des bougies qui illuminent la pièce, les rires et les discussions animées se prolongent tard dans la soirée.",
+              "ja": "部屋を照らすキャンドルの周りで、笑い声と弾む会話が夜遅くまで続きます。",
+              "audio": "data/audio/2026-12-06/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces moments de partage simples rappellent combien la douceur de vivre réside dans ces instants authentiques.",
+              "ja": "こうした素朴な分かち合いの時間は、暮らしの豊かさがまさにこうした飾らない瞬間にあることを思い出させてくれます。",
+              "audio": "data/audio/2026-12-06/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261206-cozy-home-dinner-table",
+          "date": "2026-12-06",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art discret de recevoir chez soi",
+          "titleJa": "自宅で人を招く、さりげない美学",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dans l'effervescence de la vie urbaine, convier des proches autour d'un repas improvisé demeure un rituel infiniment précieux.",
+              "ja": "慌ただしい都会の喧騒の中、気心の知れた人々を即興の食卓へ招くことは、この上なく尊い儀式であり続けます。",
+              "audio": "data/audio/2026-12-06/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Loin des réceptions protocolaires, la magie opère grâce à une atmosphère feutrée où chacun trouve immédiatement sa place.",
+              "ja": "形式張ったおもてなしとは程遠く、誰もがすぐに自分の居場所を見出せるような落ち着いた雰囲気の中で、魔法のような時間が生まれます。",
+              "audio": "data/audio/2026-12-06/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tandis que les saveurs réconfortantes se mêlent aux éclats de voix, le tumulte extérieur s'efface pour laisser place à une parenthèse hors du temps.",
+              "ja": "心温まる味わいが弾む声と溶け合うにつれ、外の喧騒は薄れ、時が止まったかのような特別な空間が広がっていきます。",
+              "audio": "data/audio/2026-12-06/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cultiver ainsi la chaleur humaine au cœur de l'hiver constitue sans doute la plus belle des réponses à la morosité ambiante.",
+              "ja": "冬の真ん中でこうして人の温もりを育むことこそが、漂う憂鬱に対する最も素晴らしい答えに違いありません。",
+              "audio": "data/audio/2026-12-06/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
