@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T06:43:14+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261207-bondi-beach-anniversary",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Crowds Gather at Bondi Beach",
+          "titleJa": "ボンダイビーチに集まる人々",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Thousands of people met at Bondi Beach today.",
+              "ja": "今日、何千もの人々がボンダイビーチに集まりました。",
+              "audio": "data/audio/2026-12-07/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "They came to remember a sad event from last year.",
+              "ja": "彼らは昨年の悲しい出来事を追悼するために来ました。",
+              "audio": "data/audio/2026-12-07/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A big shooting happened during a holiday celebration.",
+              "ja": "祝日の祝賀行事の最中に大きな銃撃事件が起きました。",
+              "audio": "data/audio/2026-12-07/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The community stood together in peace and support.",
+              "ja": "地域社会は平和と支えのために一丸となりました。",
+              "audio": "data/audio/2026-12-07/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261207-bondi-beach-anniversary",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Sydney Remembers Shooting Anniversary",
+          "titleJa": "シドニーが銃撃事件の周年を追悼",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Large crowds gathered at Sydney's famous Bondi Beach to mark a somber anniversary.",
+              "ja": "シドニーの有名なボンダイビーチに多くの群衆が集まり、重苦しい記念日を迎えました。",
+              "audio": "data/audio/2026-12-07/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "People wanted to remember the victims of a tragic shooting from one year ago.",
+              "ja": "人々は1年前の悲惨な銃撃事件の犠牲者を追悼したいと考えました。",
+              "audio": "data/audio/2026-12-07/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The original attack took place during a Hanukkah celebration.",
+              "ja": "最初の攻撃はハヌカの祝賀行事の最中に発生しました。",
+              "audio": "data/audio/2026-12-07/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Local residents shared messages of hope and unity during the memorial.",
+              "ja": "地元住民たちは追悼式典の最中に、希望と団結のメッセージを分かち合いました。",
+              "audio": "data/audio/2026-12-07/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261207-bondi-beach-anniversary",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Bondi Beach Commemorates Tragic Shooting",
+          "titleJa": "ボンダイビーチが悲劇的な銃撃事件を追悼",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Thousands of mourners converged on Bondi Beach to mark the solemn anniversary of a devastating mass shooting.",
+              "ja": "壊滅的な大量銃撃事件の厳粛な記念日を迎えるため、数千人の参列者がボンダイビーチに集結しました。",
+              "audio": "data/audio/2026-12-07/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The community paused to honor those who lost their lives during the Hanukkah celebration a year prior.",
+              "ja": "地域社会は、1年前のハヌカのお祝いの最中に命を落とした人々を称えるために黙祷を捧げました。",
+              "audio": "data/audio/2026-12-07/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Surviving family members and local leaders delivered emotional speeches advocating for peace and resilience.",
+              "ja": "生存している家族や地元の指導者たちは、平和と回復力を訴える感情的なスピーチを行いました。",
+              "audio": "data/audio/2026-12-07/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The powerful gathering demonstrated the enduring strength of the neighborhood in the wake of unimaginable grief.",
+              "ja": "この力強い集会は、想像を絶する悲しみを乗り越えたこの地域の不屈の強さを証明しました。",
+              "audio": "data/audio/2026-12-07/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261207-cozy-rainy-day-retreat",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Cozy Rainy Day",
+          "titleJa": "居心地の良い雨の日",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The rain taps softly on the window all morning long.",
+              "ja": "雨が朝の間ずっと窓を優しく叩いています。",
+              "audio": "data/audio/2026-12-07/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I wear my favorite warm sweater and fuzzy woolen socks.",
+              "ja": "お気に入りの温かいセーターとモコモコのウールの靴下を身につけます。",
+              "audio": "data/audio/2026-12-07/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A hot cup of herbal tea keeps my hands warm.",
+              "ja": "温かいハーブティーのカップが手を温めてくれます。",
+              "audio": "data/audio/2026-12-07/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Reading a good book makes this quiet day feel very special.",
+              "ja": "良い本を読むことで、この静かな日がとても特別なものに感じられます。",
+              "audio": "data/audio/2026-12-07/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261207-cozy-rainy-day-retreat",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Comfort in Winter Rain",
+          "titleJa": "冬の雨に見出す心地よさ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Listening to the steady drumming of raindrops creates a peaceful atmosphere indoors.",
+              "ja": "一定のリズムで響く雨音を聞いていると、室内が穏やかな雰囲気に包まれます。",
+              "audio": "data/audio/2026-12-07/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I love wrapping myself in a thick blanket while watching the gray mist outside.",
+              "ja": "外の灰色の霧を眺めながら、厚手の毛布にくるまるのが大好きです。",
+              "audio": "data/audio/2026-12-07/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The kitchen fills with the rich aroma of freshly baked cinnamon rolls.",
+              "ja": "キッチンには焼きたてのシナモンロールの豊かな香りが広がります。",
+              "audio": "data/audio/2026-12-07/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These slow indoor moments offer a wonderful chance to simply unwind and recharge.",
+              "ja": "こうしたゆったりとしたおうち時間は、ただリラックスしてエネルギーを充電する素晴らしい機会を与えてくれます。",
+              "audio": "data/audio/2026-12-07/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261207-cozy-rainy-day-retreat",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of the Rainy Day Sanctuary",
+          "titleJa": "雨の日のサンクチュアリのつくり方",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Inclement weather transforms the bustling outside world into a distant blur, inviting us to seek refuge within.",
+              "ja": "荒れ模様の天気が慌ただしい外の世界を遠くのぼやけた景色に変え、私たちを室内へと避難するよう誘います。",
+              "audio": "data/audio/2026-12-07/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dimming the overhead lights and relying solely on the gentle glow of lamps instantly sets a tranquil mood.",
+              "ja": "天井の明かりを落とし、ランプの優しい光だけに頼ることで、瞬時に穏やかな雰囲気が作り出されます。",
+              "audio": "data/audio/2026-12-07/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sipping a steaming brew of spiced tea while losing oneself in literature is an unmatched winter luxury.",
+              "ja": "スパイスの効いた温かいお茶を飲みながら読書に没頭することは、他に比べるもののない冬の贅沢です。",
+              "audio": "data/audio/2026-12-07/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such unhurried afternoons remind us to appreciate the profound quietude found right in our own homes.",
+              "ja": "そのような慌ただしくない午後は、私たちのまさに自宅の中にこそ見出せる、深い静けさを大切にするよう思い出させてくれます。",
+              "audio": "data/audio/2026-12-07/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261207-israel-emergency-government",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Nouveau gouvernement en Israël",
+          "titleJa": "イスラエルにおける新政府の成立",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Gadi Eisenkot annonce la formation d'un gouvernement d'urgence en Israël.",
+              "ja": "ガディ・アイゼンコトはイスラエルにおける緊急政府の結成を発表した。",
+              "audio": "data/audio/2026-12-07/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette nouvelle équipe remplace le gouvernement dirigé par Benyamin Netanyahou.",
+              "ja": "この新しいチームはベンヤミン・ネタニヤフが率いていた政府に代わるものである。",
+              "audio": "data/audio/2026-12-07/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'ancien ministre Nitzan Horowitz qualifie cet événement de moment historique.",
+              "ja": "元大臣のニツァン・ホロヴィッツはこの出来事を歴史的な瞬間であると表現している。",
+              "audio": "data/audio/2026-12-07/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Plusieurs journalistes analysent les conséquences politiques de ce changement majeur.",
+              "ja": "何人かのジャーナリストがこの大きな変化のもたらす政治的影響を分析している。",
+              "audio": "data/audio/2026-12-07/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261207-israel-emergency-government",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Gadi Eisenkot forme un gouvernement d'urgence",
+          "titleJa": "ガディ・アイゼンコトが緊急政府を結成",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'annonce récente de Gadi Eisenkot concernant la création d'un gouvernement d'urgence minoritaire marque un tournant en Israël.",
+              "ja": "少数派の緊急政府発足に関するガディ・アイゼンコトの最近の発表は、イスラエルにおける転換点を示している。",
+              "audio": "data/audio/2026-12-07/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce cabinet inédit vient ainsi remplacer l'administration sortante qui était dirigée par Benyamin Netanyahou.",
+              "ja": "この前例のない内閣は、ベンヤミン・ネタニヤフが率いていた退陣予定の政権に取って代わることになった。",
+              "audio": "data/audio/2026-12-07/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Invité sur notre plateau, l'ancien ministre de la Santé Nitzan Horowitz salue cette décision qu'il juge historique.",
+              "ja": "私たちのスタジオに招かれた元保健大臣ニツァン・ホロヴィッツは、歴史的であるとみなすこの決定を称賛している。",
+              "audio": "data/audio/2026-12-07/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Nos correspondants sur place et les analystes internationaux examinent attentivement les répercussions de cet événement.",
+              "ja": "現地の特派員たちや国際アナリストらは、この出来事の影響を注意深く検証している。",
+              "audio": "data/audio/2026-12-07/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261207-israel-emergency-government",
+          "date": "2026-12-07",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Tournant politique en Israël : l'avènement du gouvernement Eisenkot",
+          "titleJa": "イスラエルの政治的転換：アイゼンコト政権の誕生",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/au-c%C5%93ur-de-l-info-l-invit%C3%A9/20261206-nitzan-horowitz-gadi-eisenkot-a-fait-le-n%C3%A9cessaire-c-est-un-moment-historique-pour-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La constitution d'un gouvernement d'urgence minoritaire, orchestrée par Gadi Eisenkot en substitution à l'exécutif de Benyamin Netanyahou, insuffle une dynamique inédite dans le paysage politique israélien.",
+              "ja": "ベンヤミン・ネタニヤフの執行部に代わりガディ・アイゼンコトによって主導された少数派緊急政府の組織は、イスラエルの政治情勢にこれまでにない動力を吹き込んでいる。",
+              "audio": "data/audio/2026-12-07/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Interrogé sur cette transition majeure, l'ancien ministre et journaliste Nitzan Horowitz n'a pas hésité à qualifier cette évolution institutionnelle de véritable moment historique.",
+              "ja": "この大きな移行について問われた元大臣でジャーナリストのニツァン・ホロヴィッツは、この制度的展開を真に歴史的な瞬間であると躊躇なく表現した。",
+              "audio": "data/audio/2026-12-07/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tandis que nos correspondants dépêchés à Jérusalem et Beyrouth décryptent les enjeux régionaux, les observateurs s'interrogent sur la pérennité de cette nouvelle alliance.",
+              "ja": "エルサレムとベイルートに派遣された特派員たちが地域的課題を解読する一方で、オブザーバーたちはこの新しい同盟の持続可能性に疑問を抱いている。",
+              "audio": "data/audio/2026-12-07/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette recomposition gouvernementale, analysée avec acuité par nos chroniqueurs, pourrait bien redéfinir durablement les équilibres du pouvoir au Proche-Orient.",
+              "ja": "私たちのコメンテーターらによって鋭く分析されたこの政権の再編は、中東における権力の均衡を長く再定義することになるかもしれない。",
+              "audio": "data/audio/2026-12-07/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261207-discovering-city-landscapes",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un nouveau regard sur la ville",
+          "titleJa": "街への新しいまなざし",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, je prends mon vélo pour aller au marché du quartier.",
+              "ja": "今朝、近所のマルシェへ行くために自転車に乗りました。",
+              "audio": "data/audio/2026-12-07/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En roulant doucement, je remarque une petite boulangerie cachée derrière les arbres.",
+              "ja": "ゆっくりと走っていると、木々の後ろに隠れた小さなパン屋さんに気づきました。",
+              "audio": "data/audio/2026-12-07/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La vitrine montre de délicieux croissants chauds qui sentent très bon.",
+              "ja": "ショーケースには、とても良い香りのする美味しそうな温かいクロワッサンが並んでいます。",
+              "audio": "data/audio/2026-12-07/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces petits moments de découverte changent complètement mon trajet habituel.",
+              "ja": "こうした小さな発見の瞬間が、いつもの通勤路をまったく違うものに変えてくれます。",
+              "audio": "data/audio/2026-12-07/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261207-discovering-city-landscapes",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Flânerie matinale à bicyclette",
+          "titleJa": "自転車での朝のそぞろ歩き",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Abandonnant les grands axes bruyants, je privilégie les ruelles paisibles pour me rendre à vélo au travail.",
+              "ja": "騒がしい大通りを避け、自転車で通勤するために静かな路地を選びます。",
+              "audio": "data/audio/2026-12-07/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "À cette heure matinale, le quartier s'éveille doucement au rythme des volets qui s'ouvrent.",
+              "ja": "朝のこの時間、街は雨戸が開く音のテンポに合わせて静かに目を覚まします。",
+              "audio": "data/audio/2026-12-07/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Une façade ancienne habillée de lierre m'a interpellé, me révélant un charmant café de quartier inconnu.",
+              "ja": "蔦に覆われた古いファサードが私の目を引き、今まで知らなかった魅力的な街角のカフェを教えてくれました。",
+              "audio": "data/audio/2026-12-07/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ralentir le pas ou le pédalage permet de redécouvrir la poésie discrète de notre quotidien urbain.",
+              "ja": "歩みやペダルを緩めることで、私たちは都会の日常にひそむ控えめな詩情を再発見することができます。",
+              "audio": "data/audio/2026-12-07/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261207-discovering-city-landscapes",
+          "date": "2026-12-07",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "La poésie retrouvée des chemins de traverse",
+          "titleJa": "脇道に見出した再びの詩情",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En délaissant les itinéraires convenus au profit des sentiers buissonniers, la ville se dévoile sous un jour résolument inédit.",
+              "ja": "お決まりのルートを捨てて脇道を進むとき、街は全く新しい姿を私たちに見せてくれます。",
+              "audio": "data/audio/2026-12-07/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Tandis que la brume hivernale se dissipe lentement, le regard vagabonde sur des détails architecturaux jusqu'alors ignorés.",
+              "ja": "冬の朝霧がゆっくりと晴れていくにつれて、視線はこれまで見過ごしてきた建築のディテールへとさまよい出ます。",
+              "audio": "data/audio/2026-12-07/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'odorat est captivé par les effluves beurrés d'une boulangerie artisanale, ancrée discrètement au détour d'une placette pavée.",
+              "ja": "石畳の小さな広場の曲がり角にひっそりと佇む職人技のパン屋から漂う、バターの芳醇な香りに嗅覚が捉えられます。",
+              "audio": "data/audio/2026-12-07/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Puissions-nous cultiver cet art de la lenteur pour que chaque déplacement devienne une véritable promesse d'émerveillement.",
+              "ja": "移動そのものが純粋な驚きの約束となるよう、私たちがこのスローの芸術を育むことができますように。",
+              "audio": "data/audio/2026-12-07/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
