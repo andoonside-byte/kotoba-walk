@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T06:54:07+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261208-eisenkot-coalition-talks",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "New Talks in Israel",
+          "titleJa": "イスラエルにおける新しい政治的交渉",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Gadi Eisenkot wants to change the prime minister of Israel.",
+              "ja": "ガディ・アイゼンコットはイスラエルの首相を交代させたいと考えています。",
+              "audio": "data/audio/2026-12-08/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He has talked with other leaders for many weeks.",
+              "ja": "彼は何週間もの間、他の指導者たちと話し合いを続けています。",
+              "audio": "data/audio/2026-12-08/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "They want to make a new group to stop Benjamin Netanyahu.",
+              "ja": "彼らはベンジャミン・ネタニヤフを阻止するために新しいグループを作りたいのです。",
+              "audio": "data/audio/2026-12-08/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "A big vote will happen soon to decide the future.",
+              "ja": "未来を決めるための重要な投票がまもなく行われます。",
+              "audio": "data/audio/2026-12-08/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261208-eisenkot-coalition-talks",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Political Talks Aim to Replace Israeli PM",
+          "titleJa": "イスラエル首相の交代を目指す政治交渉",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Gadi Eisenkot is holding crucial discussions to replace Prime Minister Benjamin Netanyahu.",
+              "ja": "ガディ・アイゼンコットはベンジャミン・ネタニヤフ首相を交代させるための重要な協議を行っています。",
+              "audio": "data/audio/2026-12-08/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He has spent several weeks negotiating with former coalition partners behind the scenes.",
+              "ja": "彼は水面下で数週間にわたり、元連立政権のパートナーたちと交渉を重ねてきました。",
+              "audio": "data/audio/2026-12-08/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The opposition leaders hope to build a wider alliance before the upcoming parliamentary vote.",
+              "ja": "野党指導者たちは、間近に迫った議会投票の前に、より幅広い同盟を築きたいと望んでいます。",
+              "audio": "data/audio/2026-12-08/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This political movement could dramatically change the direction of the Israeli government.",
+              "ja": "この政治的動きは、イスラエル政府の方向性を劇的に変える可能性があります。",
+              "audio": "data/audio/2026-12-08/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261208-eisenkot-coalition-talks",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Eisenkot Pursues Broad Alliance to Unseat Netanyahu",
+          "titleJa": "アイゼンコット、ネタニヤフ失脚に向けた広範な連立工作を推進",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Gadi Eisenkot has been orchestrating intensive negotiations to forge a new coalition capable of unseating Prime Minister Benjamin Netanyahu.",
+              "ja": "ガディ・アイゼンコットは、ベンジャミン・ネタニヤフ首相を失脚させることが可能な新しい連立政権を築くため、集中的な交渉を主導してきました。",
+              "audio": "data/audio/2026-12-08/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Having engaged with key political figures over the past several weeks, he aims to consolidate fractured opposition forces.",
+              "ja": "過去数週間にわたり主要な政治家たちと接触し、彼は分裂した野党勢力を統合することを目指しています。",
+              "audio": "data/audio/2026-12-08/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "As the crucial legislative vote approaches, the viability of this alternative government relies heavily on securing widespread parliamentary support.",
+              "ja": "極めて重要な採決が迫る中、この代わりとなる政権が存続できるかは、広範な議会の支持を確保できるかどうかに大きくかかっています。",
+              "audio": "data/audio/2026-12-08/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Should these strategic discussions succeed, they threaten to fundamentally alter the established political landscape of the nation.",
+              "ja": "これらの戦略的協議が成功すれば、同国の確立された政治情勢を根底から覆す恐れがあります。",
+              "audio": "data/audio/2026-12-08/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261208-handwritten-daily-journal",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "My Notebook",
+          "titleJa": "私のお気に入りのノート",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I like to write in my small paper notebook every single morning.",
+              "ja": "私は毎朝、小さな紙のノートに書き込むのが好きです。",
+              "audio": "data/audio/2026-12-08/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I write down my simple thoughts and plans for the busy day.",
+              "ja": "そこには、他愛のない考えや忙しい一日の予定を書き留めます。",
+              "audio": "data/audio/2026-12-08/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Holding a real pen feels very good and relaxing to my hands.",
+              "ja": "本物のペンを持つことは、とても心地よくて手がリラックスします。",
+              "audio": "data/audio/2026-12-08/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet moments help me start a wonderful morning peacefully.",
+              "ja": "こうした静かな時間が、素晴らしい朝を穏やかに始める助けになります。",
+              "audio": "data/audio/2026-12-08/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261208-handwritten-daily-journal",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "The Joy of Writing by Hand",
+          "titleJa": "手で書き留める喜び",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Sitting by the window with a warm mug, I open my favorite leather notebook.",
+              "ja": "温かいマグカップを持って窓辺に座り、お気に入りの革張りのノートを開きます。",
+              "audio": "data/audio/2026-12-08/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Putting pen to paper allows me to capture fleeting thoughts that often slip away.",
+              "ja": "紙にペンを走らせることで、普段は消え去ってしまうような儚い思いを捉えることができます。",
+              "audio": "data/audio/2026-12-08/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I scribble down little observations about the frosty morning light and cozy indoor sounds.",
+              "ja": "霜が降りた朝の光や室内の心地よい物音など、ちょっとした気づきを走り書きします。",
+              "audio": "data/audio/2026-12-08/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This mindful writing habit brings a sense of calm clarity before the rush begins.",
+              "ja": "このマインドフルな書く習慣が、慌ただしい日常が始まる前に穏やかな透明感をもたらしてくれます。",
+              "audio": "data/audio/2026-12-08/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261208-handwritten-daily-journal",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Reflections on Paper",
+          "titleJa": "紙の上の内省",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Amidst our hyper-connected digital lives, taking up a fountain pen offers a grounding tactile anchor.",
+              "ja": "情報過多なデジタル生活の只中にあって、万年筆を手に取ることは地に足のついた確かな触覚的よりどころとなります。",
+              "audio": "data/audio/2026-12-08/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Scrawling stray thoughts across blank pages transforms fleeting moments into tangible memories.",
+              "ja": "白紙のページに思いつくままの考えを書き殴ることで、一瞬の出来事が形のある思い出へと変わっていきます。",
+              "audio": "data/audio/2026-12-08/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "There is an undeniable intimacy in watching ink absorb slowly into textured cotton paper.",
+              "ja": "インクが風合いのあるコットン紙にゆっくりと染み込んでいくのを見るのには、何とも言えない親密さがあります。",
+              "audio": "data/audio/2026-12-08/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This deliberate morning ritual fosters deep self-reflection, anchoring us gently in the present moment.",
+              "ja": "こうした意図的な朝のルーティンが深い内省を育み、私たちを優しく現在という瞬間に繋ぎ止めてくれるのです。",
+              "audio": "data/audio/2026-12-08/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261208-israel-eisenkot-government",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Gadi Eisenkot prépare un gouvernement",
+          "titleJa": "ガディ・アイゼンコトが政府の結成を準備",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261207-isra%C3%ABl-gadi-eisenkot-proche-du-but",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En Israël, un ancien général nommé Gadi Eisenkot veut former un nouveau gouvernement.",
+              "ja": "イスラエルでは、ガディ・アイゼンコトという元将軍が新しい政府を作ろうとしています。",
+              "audio": "data/audio/2026-12-08/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il annonce la création d'une équipe d'urgence avec un nombre réduit de ministres.",
+              "ja": "彼は大臣の数を減らした緊急チームの創設を発表しました。",
+              "audio": "data/audio/2026-12-08/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Il continue de parler avec d'autres partis pour rendre sa coalition plus solide.",
+              "ja": "彼は連立政権をより強固にするため、他の政党と協議を続けています。",
+              "audio": "data/audio/2026-12-08/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S'il réussit, il deviendra le quinzième Premier ministre du pays après Benyamin Netanyahu.",
+              "ja": "もし成功すれば、彼はベンヤミン・ネタニヤフの後を継いで、この国の第15代首相になります。",
+              "audio": "data/audio/2026-12-08/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261208-israel-eisenkot-government",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Vers un changement de pouvoir en Israël ?",
+          "titleJa": "イスラエルで政権交代へ向かうのか？",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261207-isra%C3%ABl-gadi-eisenkot-proche-du-but",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La fin de l'ère de Benyamin Netanyahu semble s'approcher alors qu'un changement politique se profile en Israël.",
+              "ja": "イスラエルで政治的転換が表面化する中、ベンヤミン・ネタニヤフ時代の終焉が近づいているように思われます。",
+              "audio": "data/audio/2026-12-08/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'ancien chef militaire Gadi Eisenkot a déclaré qu'il allait constituer un gouvernement d'urgence minoritaire.",
+              "ja": "元軍司令官のガディ・アイゼンコトは、少数派による緊急政府を組織すると表明しました。",
+              "audio": "data/audio/2026-12-08/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Il mène actuellement des discussions intenses afin d'élargir sa coalition sur des bases stables.",
+              "ja": "彼は現在、安定した基盤の上に連立を拡大するため、精力的な協議を行っています。",
+              "audio": "data/audio/2026-12-08/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S'il obtient le vote de confiance de la Knesset, il succédera directement à l'actuel dirigeant.",
+              "ja": "もし議会（クネセト）の信任投票を得られれば、彼は現指導者の後を直接引き継ぐことになります。",
+              "audio": "data/audio/2026-12-08/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261208-israel-eisenkot-government",
+          "date": "2026-12-08",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Gadi Eisenkot en route vers la succession",
+          "titleJa": "後継への道を歩むガディ・アイゼンコト",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/le-d%C3%A9bat/20261207-isra%C3%ABl-gadi-eisenkot-proche-du-but",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alors que se dessine l'éventuelle conclusion de l'ère Netanyahu, la scène politique israélienne retient son souffle.",
+              "ja": "ネタニヤフ時代の終焉が現実味を帯びていく中、イスラエル政治の舞台は固唾を飲んで見守っています。",
+              "audio": "data/audio/2026-12-08/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'ex-général Gadi Eisenkot a officialisé son intention de mettre en place un exécutif d'urgence restreint.",
+              "ja": "元将軍のガディ・アイゼンコトは、限定的な緊急執行部を立ち上げる意向を公式に明らかにしました。",
+              "audio": "data/audio/2026-12-08/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tout en poursuivant des négociations ardues pour élargir sa majorité, il ambitionne de bâtir une coalition pérenne.",
+              "ja": "過半数を拡大するための困難な交渉を続けながら、彼は持続的な連立政権の構築を目指しています。",
+              "audio": "data/audio/2026-12-08/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Si le Parlement lui accorde son investiture, il s'apprête à endosser le costume de quinzième Premier ministre de l'État hébreu.",
+              "ja": "もし議会が彼に信任を与えれば、彼はイスラエル国の第15代首相の座に就く準備を整えることになります。",
+              "audio": "data/audio/2026-12-08/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261208-digital-detox-morning",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un moment sans écran",
+          "titleJa": "スクリーンから離れる時間",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, j'ai décidé de laisser mon téléphone dans une autre pièce.",
+              "ja": "今朝、私はスマートフォンを別の部屋に置いておくことに決めた。",
+              "audio": "data/audio/2026-12-08/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le silence de la maison est agréable au réveil.",
+              "ja": "目覚めのときの家の静けさが心地よい。",
+              "audio": "data/audio/2026-12-08/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je regarde par la fenêtre la lumière douce du soleil d'hiver.",
+              "ja": "窓の外を見ると、冬の日の柔らかな光が差し込んでいる。",
+              "audio": "data/audio/2026-12-08/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite pause loin des écrans me fait un grand bien.",
+              "ja": "画面から離れたこの小さなひと休みは、私にとても良い効果をもたらしてくれる。",
+              "audio": "data/audio/2026-12-08/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261208-digital-detox-morning",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Laisser le téléphone de côté",
+          "titleJa": "スマホを脇に置いて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Poser son smartphone sur le meuble de l'entrée et l'oublier jusqu'à midi change immédiatement la perspective de la journée.",
+              "ja": "玄関の家具の上にスマートフォンを置き、お昼まで忘れることで、一日の見通しがたちどころに変わる。",
+              "audio": "data/audio/2026-12-08/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sans le flux continu des notifications, l'esprit retrouve une clarté précieuse pour savourer le premier café.",
+              "ja": "途切れることのない通知の波がないと、心は貴重な明晰さを取り戻し、最初の一杯のコーヒーをじっくり味わうことができる。",
+              "audio": "data/audio/2026-12-08/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les bruits de la rue résonnent différemment et chaque détail du salon gagne en relief.",
+              "ja": "街のざわめきがいつもとは違って響き、リビングルームのあらゆるディテールが生き生きとしてくる。",
+              "audio": "data/audio/2026-12-08/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce retour volontaire au monde réel nourrit une quiétude que l'on oublie trop souvent.",
+              "ja": "この自発的な現実世界への回帰が、私たちがあまりにも忘れがちな穏やかさを育んでくれる。",
+              "audio": "data/audio/2026-12-08/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261208-digital-detox-morning",
+          "date": "2026-12-08",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art de la déconnexion matinale",
+          "titleJa": "朝のデジタルデトックスという芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En reléguant l'appareil numérique au second plan dès l'aube, on s'offre le luxe rare de s'appartenir pleinement.",
+              "ja": "夜明けとともにデジタル機器を隅に追いやることで、私たちは自分自身を完全に所有するという贅沢を味わうことができる。",
+              "audio": "data/audio/2026-12-08/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Affranchie de toute urgence virtuelle, la conscience s'imprègne de la beauté fugace des instants calmes.",
+              "ja": "あらゆる仮想的な急ぎの用事から解放され、意識は穏やかな瞬間のつかの間の美しさに浸っていく。",
+              "audio": "data/audio/2026-12-08/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le simple fait de prêter attention au murmure de la cafetière et à la lueur givrée du dehors insuffle une poésie inattendue au quotidien.",
+              "ja": "コーヒーメーカーのささやきや外の凍てついた光に注意を払うという単純な事実が、日常に思いがけない詩情を吹き込んでくれる。",
+              "audio": "data/audio/2026-12-08/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cultiver ce silence choisi s'avère être la plus belle des résistances face au tumulte incessant de notre époque.",
+              "ja": "この自ら選んだ静けさを育むことこそが、現代の絶え間ない喧騒に対する最も美しい抵抗となるのだ。",
+              "audio": "data/audio/2026-12-08/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
