@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T07:13:40+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261211-netanyahu-ousted-israel",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "New Leader in Israel",
+          "titleJa": "イスラエルの新しい指導者",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Israel has a new prime minister today.",
+              "ja": "イスラエルに今日、新しい首相が誕生しました。",
+              "audio": "data/audio/2026-12-11/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Gadi Eisenkot won the big confidence vote.",
+              "ja": "ガディ・アイゼンコット氏が重要な信任投票で勝利しました。",
+              "audio": "data/audio/2026-12-11/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "He used to be the head of the military.",
+              "ja": "彼はかつて軍のトップを務めていました。",
+              "audio": "data/audio/2026-12-11/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "He wants to change the country in a good way.",
+              "ja": "彼は国を良い方向へ変えたいと望んでいます。",
+              "audio": "data/audio/2026-12-11/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261211-netanyahu-ousted-israel",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Israel Gets a New Prime Minister",
+          "titleJa": "イスラエルで新しい首相が誕生",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Israel has chosen a brand new prime minister following a major political shift.",
+              "ja": "イスラエルは大きな政治的転換を経て、全く新しい首相を選出しました。",
+              "audio": "data/audio/2026-12-11/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Gadi Eisenkot secured victory after winning a crucial confidence vote in parliament.",
+              "ja": "ガディ・アイゼンコット氏は議会での重要な信任投票を制して勝利を確実にしました。",
+              "audio": "data/audio/2026-12-11/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The former military chief successfully replaced the country's longest-serving leader.",
+              "ja": "元軍司令官である彼は、同国で最も長く政権を担った指導者の後任となりました。",
+              "audio": "data/audio/2026-12-11/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "He promised to completely change the course of the nation moving forward.",
+              "ja": "彼は今後の国の進路を完全に変えると約束しました。",
+              "audio": "data/audio/2026-12-11/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261211-netanyahu-ousted-israel",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Eisenkot Secures Historic Power Shift in Israel",
+          "titleJa": "アイゼンコット氏がイスラエルで歴史的な政権交代を実現",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A dramatic political transition unfolded in Israel as Benjamin Netanyahu was ousted from power.",
+              "ja": "ベンジャミン・ネタニヤフ氏が失脚したことで、イスラエルで劇的な政治的移行が展開されました。",
+              "audio": "data/audio/2026-12-11/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Gadi Eisenkot triumphed by winning a decisive confidence vote, concluding an era for the nation's longest-serving leader.",
+              "ja": "ガディ・アイゼンコット氏が決定的な信任投票で勝利を収め、同国最長の指導者の時代に幕を下ろしました。",
+              "audio": "data/audio/2026-12-11/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Drawing on his extensive background as the former military chief, Eisenkot immediately vowed to overhaul national policies.",
+              "ja": "元軍司令官としての豊富な背景を生かし、アイゼンコット氏は直ちに国家政策の抜本的改革を誓約しました。",
+              "audio": "data/audio/2026-12-11/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "His leadership promises to fundamentally alter the strategic direction and political landscape of the country.",
+              "ja": "彼のリーダーシップは、同国の戦略的方針と政治的風景を根本的に変えることを約束しています。",
+              "audio": "data/audio/2026-12-11/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261211-kitchen-music-rhythm",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Music in the Kitchen",
+          "titleJa": "キッチンでの音楽",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Morning housework is much better with your favorite music.",
+              "ja": "お気に入りの音楽があれば、朝の家事はとても楽しくなります。",
+              "audio": "data/audio/2026-12-11/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "You can play a nice radio station while washing dishes.",
+              "ja": "皿洗いをしながら、素敵なラジオ番組を流すことができます。",
+              "audio": "data/audio/2026-12-11/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A cheerful song makes you sweep the floor very fast.",
+              "ja": "元気な歌を聴けば、とても素早く床を掃くことができます。",
+              "audio": "data/audio/2026-12-11/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Simple chores become a happy concert in your small home.",
+              "ja": "簡単な雑事が、小さな家の中の楽しいコンサートになります。",
+              "audio": "data/audio/2026-12-11/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261211-kitchen-music-rhythm",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "A Morning Soundtrack for Chores",
+          "titleJa": "家事のための朝のサウンドトラック",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Turning on a favorite podcast or radio show transforms a routine morning.",
+              "ja": "お気に入りのポッドキャストやラジオ番組をつけると、いつもの朝が変わります。",
+              "audio": "data/audio/2026-12-11/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The rhythm of a gentle tune makes wiping the kitchen counter feel effortless.",
+              "ja": "優しいメロディーのリズムに乗ると、キッチンカウンターを拭く作業も軽やかに感じられます。",
+              "audio": "data/audio/2026-12-11/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Warm voices from the speakers keep you company while you tidy the living room.",
+              "ja": "スピーカーから流れる温かい声が、リビングを片付ける時間に寄り添ってくれます。",
+              "audio": "data/audio/2026-12-11/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ordinary tasks turn into a peaceful ritual when paired with good audio.",
+              "ja": "心地よい音声と組み合わせることで、日常の作業が穏やかなルーティンへと変わります。",
+              "audio": "data/audio/2026-12-11/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261211-kitchen-music-rhythm",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Finding Harmony in Daily Routines",
+          "titleJa": "日々のルーティンに見出す調和",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Infusing your morning chores with a curated radio broadcast redefines mundane obligations.",
+              "ja": "朝の家事に厳選されたラジオ放送を取り入れることで、退屈な義務感が新鮮な体験に生まれ変わります。",
+              "audio": "data/audio/2026-12-11/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "As the melodic tunes drift through the apartment, sweeping and scrubbing acquire an unexpected grace.",
+              "ja": "メロディアスな曲がアパートメントに流れるにつれて、掃き掃除や磨き掃除にも思いがけない優雅さが宿ります。",
+              "audio": "data/audio/2026-12-11/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Engaging audio storytelling turns solitary preparation into an immersive and comforting experience.",
+              "ja": "引き込まれるような音声ストーリーは、孤独な準備の時間を没入感のある心地よい時間へと変えてくれます。",
+              "audio": "data/audio/2026-12-11/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "By blending acoustic warmth with simple housework, you cultivate a genuinely delightful start to the day.",
+              "ja": "心地よいサウンドとシンプルな家事を融合させることで、心から楽しい一日の始まりを作り出すことができます。",
+              "audio": "data/audio/2026-12-11/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261211-gadi-eisenkot-israel-pm",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un nouveau Premier ministre en Israël",
+          "titleJa": "イスラエルの新しい首相",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Gadi Eisenkot est devenu le nouveau Premier ministre d'Israël.",
+              "ja": "ガディ・アイゼンコット氏がイスラエルの新しい首相に就任した。",
+              "audio": "data/audio/2026-12-11/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il veut changer la politique du pays après le long pouvoir de Benjamin Netanyahu.",
+              "ja": "彼はベンジャミン・ネタニヤフ氏の長期政権の後に国の政治を変えたいと考えている。",
+              "audio": "data/audio/2026-12-11/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'ancien général a montré beaucoup de calme pendant la campagne électorale.",
+              "ja": "元将軍である彼は、選挙戦の間非常に落ち着いた態度を示した。",
+              "audio": "data/audio/2026-12-11/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il promet de rassembler les citoyens et d'améliorer l'image de la nation.",
+              "ja": "彼は市民を団結させ、国のイメージを改善すると約束している。",
+              "audio": "data/audio/2026-12-11/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261211-gadi-eisenkot-israel-pm",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Gadi Eisenkot prend la tête du gouvernement israélien",
+          "titleJa": "ガディ・アイゼンコット氏がイスラエル政府のトップに就任",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'ancien général Gadi Eisenkot a été désigné Premier ministre avec l'ambition de tourner la page.",
+              "ja": "元将軍のガディ・アイゼンコット氏が、新たなページをめくるという野心を持って首相に指名された。",
+              "audio": "data/audio/2026-12-11/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Son objectif principal est de surmonter les profondes divisions laissées par Benjamin Netanyahu.",
+              "ja": "彼の主な目的は、ベンジャミン・ネタニヤフ氏が残した深い亀裂を乗り越えることである。",
+              "audio": "data/audio/2026-12-11/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Durant une campagne difficile, ce nouveau venu en politique a fait preuve d'une solide détermination.",
+              "ja": "困難な選挙戦の間、政治の世界におけるこの新参者は強い決意を示した。",
+              "audio": "data/audio/2026-12-11/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette transition politique pourrait bien redorer l'image internationale du pays.",
+              "ja": "この政治的移行により、同国の国際的なイメージが回復する可能性がある。",
+              "audio": "data/audio/2026-12-11/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261211-gadi-eisenkot-israel-pm",
+          "date": "2026-12-11",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Les défis de Gadi Eisenkot à la tête d'Israël",
+          "titleJa": "イスラエルの舵取りを担うガディ・アイゼンコット氏の課題",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261210-isra%C3%ABl-les-nerfs-d-acier-de-gadi-eisenkot-pour-d%C3%A9tr%C3%B4ner-benjamin-netanyahu",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Désigné à la tête du gouvernement, l'ancien général Gadi Eisenkot ambitionne de solder l'ère Netanyahu.",
+              "ja": "政府のトップに指名された元将軍ガディ・アイゼンコット氏は、ネタニヤフ時代に終止符を打つことを目指している。",
+              "audio": "data/audio/2026-12-11/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Portant la promesse de cicatriser les fractures nationales, il entend redéfinir la trajectoire politique du pays.",
+              "ja": "国家の亀裂を修復するという約束を掲げ、彼は国の政治的軌道を再定義する構えだ。",
+              "audio": "data/audio/2026-12-11/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ayant fait preuve d'une remarquable sang-froid face aux turbulences électorales, le néophyte en politique a su imposer son autorité.",
+              "ja": "選挙の混乱に直面しても驚異的な冷静さを示したことで、この政治の新人手腕を発揮し権威を知らしめた。",
+              "audio": "data/audio/2026-12-11/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Reste à savoir si cette fermeté suffira à restaurer la crédibilité diplomatique d'une nation profondément fracturée.",
+              "ja": "この揺るぎない姿勢が、深く分断された国家の外交的信頼を回復させるのに十分であるかどうかは、今後の展開次第である。",
+              "audio": "data/audio/2026-12-11/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261211-winter-park-walk",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une promenade d'hiver au parc",
+          "titleJa": "冬の公園を歩く",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, j'aime marcher lentement dans le parc près de chez moi.",
+              "ja": "朝、私は自宅の近くにある公園をゆっくりと歩くのが好きです。",
+              "audio": "data/audio/2026-12-11/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les arbres n'ont plus de feuilles et le sol est tout blanc de givre.",
+              "ja": "木々に葉はなく、地面は霜ですっかり真っ白になっています。",
+              "audio": "data/audio/2026-12-11/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je bois un chocolat chaud en regardant les oiseaux calmes.",
+              "ja": "静かな鳥たちを眺めながら、温かいホットチョコレートを飲みます。",
+              "audio": "data/audio/2026-12-11/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite pause matinale me donne beaucoup d'énergie pour la journée.",
+              "ja": "このちょっとした朝のひと休みが、一日のためのたくさんのエネルギーをくれます。",
+              "audio": "data/audio/2026-12-11/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261211-winter-park-walk",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Les charmes d'une promenade matinale",
+          "titleJa": "朝の散歩の魅力",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Quand le froid de décembre s'installe, une promenade matinale dans le quartier devient un vrai plaisir.",
+              "ja": "12月の寒さが深まると、近所を朝散歩することが本当の喜びになります。",
+              "audio": "data/audio/2026-12-11/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les rues sont encore paisibles et les façades anciennes se réveillent sous une douce lumière pâle.",
+              "ja": "通りはまだ穏やかで、古いファサードが柔らかい淡い光の中で目を覚ましていきます。",
+              "audio": "data/audio/2026-12-11/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je croise parfois un voisin qui sort acheter son pain chaud à la boulangerie du coin.",
+              "ja": "角のパン屋へ焼き立てのパンを買いに行く近所の人と、時々すれ違います。",
+              "audio": "data/audio/2026-12-11/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces instants suspendus permettent de commencer la journée avec un esprit serein et inspiré.",
+              "ja": "こうした束の間のひとときは、穏やかで満たされた心持ちで一日を始めることを可能にしてくれます。",
+              "audio": "data/audio/2026-12-11/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261211-winter-park-walk",
+          "date": "2026-12-11",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Poésie hivernale des rues silencieuses",
+          "titleJa": "静かな街並みの冬の詩情",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Flâner au cœur de la ville endormie offre une parenthèse enchantée loin de l'agitation quotidienne.",
+              "ja": "眠っている街の中心をぶらぶらと歩くことは、日々の喧騒から離れた魔法のようなひとときを与えてくれます。",
+              "audio": "data/audio/2026-12-11/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'air vif de décembre aiguise les sens, tandis que la brume matinale enveloppe les parcs d'un voile mystérieux.",
+              "ja": "12月の冴えわたった空気が五感を研ぎ澄まし、朝霧が公園を神秘的なベールで包み込みます。",
+              "audio": "data/audio/2026-12-11/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque pas résonnant sur les pavés gelés rappelle la beauté simple d'un instant partagé avec soi-même.",
+              "ja": "凍った石畳に響く一歩一歩が、自分自身と分かち合う瞬間のシンプルな美しさを思い出させてくれます。",
+              "audio": "data/audio/2026-12-11/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S'attarder ainsi face à la nature givrée demeure le plus précieux des rituels pour apprivoiser la saison froide.",
+              "ja": "霜がついた自然を前にこうして佇むことが、寒い季節を受け入れるための最も尊い日課であり続けます。",
+              "audio": "data/audio/2026-12-11/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
