@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T07:00:05+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261212-ukraine-bus-strike",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Bus Attack in Ukraine",
+          "titleJa": "ウクライナでのバス攻撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A big Russian attack hit a bus in Ukraine today.",
+              "ja": "今日、ウクライナでロシアの大規模な攻撃がバスを直撃しました。",
+              "audio": "data/audio/2026-12-12/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Many people died because of this terrible strike.",
+              "ja": "この恐ろしい攻撃により、多くの人々が亡くなりました。",
+              "audio": "data/audio/2026-12-12/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The leader of Ukraine called the attack very bad.",
+              "ja": "ウクライナの指導者はこの攻撃を非常に悪いものと非難しました。",
+              "audio": "data/audio/2026-12-12/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "People in the city are very sad and scared now.",
+              "ja": "市内の人たちは今、深い悲しみと恐怖に包まれています。",
+              "audio": "data/audio/2026-12-12/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261212-ukraine-bus-strike",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Deadly Bus Strike Kills Many in Ukraine",
+          "titleJa": "ウクライナでのバスへの致命的な攻撃で多数が死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "At least twenty-five people were killed when Russian strikes hit buses in a Ukrainian city.",
+              "ja": "ウクライナの都市でバスがロシアの攻撃を受け、少なくとも25人が死亡しました。",
+              "audio": "data/audio/2026-12-12/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This tragedy happened shortly after three senior military officials died in a car explosion in Kyiv.",
+              "ja": "この悲劇は、キーウでの車の爆発事故で軍の高官3人が死亡した直後に起きました。",
+              "audio": "data/audio/2026-12-12/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "President Zelensky strongly condemned the attack and called the strike completely insane.",
+              "ja": "ゼレンスキー大統領はこの攻撃を強く非難し、まったく常軌を逸していると述べました。",
+              "audio": "data/audio/2026-12-12/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Across the entire country, total deaths from recent attacks have now reached twenty-nine.",
+              "ja": "国全体で、一連の攻撃による死者の数はこれまでに29人に達しています。",
+              "audio": "data/audio/2026-12-12/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261212-ukraine-bus-strike",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Zelensky Condemns Devastating Strikes Across Ukraine",
+          "titleJa": "ウクライナ全土での甚大な攻撃をゼレンスキー大統領が非難",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "President Volodymyr Zelensky has fiercely denounced an insane Russian assault that struck passenger buses and claimed numerous lives.",
+              "ja": "ヴォロディミル・ゼレンスキー大統領は、乗客の乗ったバスを直撃し多くの命を奪った常軌を逸したロシアの攻撃を激しく非難しました。",
+              "audio": "data/audio/2026-12-12/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The devastating incident unfolded just hours after a mysterious car bombing in Kyiv resulted in the deaths of three high-ranking military figures.",
+              "ja": "この惨劇は、キーウで起きた謎の自動車爆発により軍高官3人が死亡したわずか数時間後に発生しました。",
+              "audio": "data/audio/2026-12-12/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "With the latest casualties mounting in multiple regions, the confirmed death toll from these coordinated bombardments has risen to twenty-nine.",
+              "ja": "各地で最新の犠牲者が増え続ける中、こうした一斉砲撃による確認された死者数は29人に上っています。",
+              "audio": "data/audio/2026-12-12/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "International observers continue to express profound concern as the humanitarian situation deteriorates amid relentless military campaigns.",
+              "ja": "容赦ない軍事作戦の中で人道状況が悪化し続ける中、国際的な監視団体は深い懸念を表明し続けています。",
+              "audio": "data/audio/2026-12-12/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261212-winter-soup-and-warmth",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Warm Bowl of Soup",
+          "titleJa": "あたたかいスープのボウル",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter days are cold, and I want something warm to eat.",
+              "ja": "冬の日は寒く、何かあたたかいものが食べたくなります。",
+              "audio": "data/audio/2026-12-12/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I make a simple vegetable soup in my kitchen.",
+              "ja": "私は台所でシンプルな野菜スープを作ります。",
+              "audio": "data/audio/2026-12-12/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The hot soup makes my hands and body feel good.",
+              "ja": "熱いスープを飲むと、手も体も心地よくなります。",
+              "audio": "data/audio/2026-12-12/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "A warm meal brings quiet happiness on a chilly morning.",
+              "ja": "肌寒い朝には、あたたかい食事が静かな幸せをもたらしてくれます。",
+              "audio": "data/audio/2026-12-12/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261212-winter-soup-and-warmth",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Embracing Winter Comforts",
+          "titleJa": "冬の心地よさを楽しむ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "When the morning frost covers the windows, cozy habits become essential for the soul.",
+              "ja": "朝の霜が窓を覆うとき、心地よい習慣が心にとって不可欠になります。",
+              "audio": "data/audio/2026-12-12/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to simmer a pot of slow-cooked lentil soup filled with aromatic herbs.",
+              "ja": "私は香り高いハーブを入れたレンズ豆のスープをコトコト煮込むのが好きです。",
+              "audio": "data/audio/2026-12-12/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Holding a heavy ceramic mug filled with broth warms my fingers instantly.",
+              "ja": "スープの入った重い陶器のマグカップを両手で包むと、指先がすぐに温まります。",
+              "audio": "data/audio/2026-12-12/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple morning ritual prepares me gently for the busy day ahead.",
+              "ja": "このシンプルな朝のルーティンが、これからの忙しい一日に向けて優しく整えてくれます。",
+              "audio": "data/audio/2026-12-12/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261212-winter-soup-and-warmth",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Healing Rhythm of Winter Broths",
+          "titleJa": "冬のスープがもたらす癒やしのリズム",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As winter tightens its grip on the neighborhood, our bodies naturally crave nourishing sustenance.",
+              "ja": "冬が近所をすっぽりと包み込むにつれて、私たちの体は自然と栄養のある食べ物を求めます。",
+              "audio": "data/audio/2026-12-12/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Simmering a rich, vegetable-laden broth transforms the chilly kitchen into a sanctuary of warmth.",
+              "ja": "野菜たっぷりの濃厚なスープを煮込むことで、肌寒い台所が温もりの聖域へと変わります。",
+              "audio": "data/audio/2026-12-12/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sipping the steaming liquid while watching the sunrise anchors me firmly in the present moment.",
+              "ja": "日の出を眺めながら湯気の立つスープをすすると、現在の瞬間にしっかりと心が落ち着きます。",
+              "audio": "data/audio/2026-12-12/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such mindful culinary traditions offer a comforting counterbalance to the frantic pace of modern life.",
+              "ja": "こうしたマインドフルな食の伝統は、現代生活の慌ただしさに対する心地よいバランスを与えてくれます。",
+              "audio": "data/audio/2026-12-12/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261212-zelensky-holiday-ceasefire",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Zelensky soutient le cessez-le-feu",
+          "titleJa": "ゼレンスキー大統領が停戦案を支持",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le président ukrainien Volodymyr Zelensky a déclaré vendredi qu'il soutenait le projet de trêve.",
+              "ja": "ウクライナのウォロディミル・ゼレンスキー大統領は金曜日、休戦案を支持すると表明した。",
+              "audio": "data/audio/2026-12-12/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette proposition de cessez-le-feu pour les fêtes a été formulée par le président américain Donald Trump.",
+              "ja": "この祝祭期間中の停戦提案は、アメリカのドナルド・トランプ大統領によって出されたものだ。",
+              "audio": "data/audio/2026-12-12/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Auparavant, le dirigeant américain avait discuté au téléphone avec son homologue russe Vladimir Poutine.",
+              "ja": "その先立ち、アメリカの指導者はロシアのウラジーミル・プーチン大統領と電話で会談を行っていた。",
+              "audio": "data/audio/2026-12-12/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le président russe a accepté le principe d'une trêve de trois jours pour le Nouvel An.",
+              "ja": "ロシアの大統領は、新年における3日間の休戦の原則に同意した。",
+              "audio": "data/audio/2026-12-12/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261212-zelensky-holiday-ceasefire",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "L'Ukraine accueille favorablement la trêve des fêtes",
+          "titleJa": "ウクライナ、祝祭期間中の休戦を歓迎",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vendredi, le président ukrainien Volodymyr Zelensky a publiquement exprimé son soutien à la proposition de cessez-le-feu.",
+              "ja": "金曜日、ウクライナのウォロディミル・ゼレンスキー大統領は、停戦提案に対する支持を公に表明した。",
+              "audio": "data/audio/2026-12-12/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette initiative, avancée par Donald Trump, est perçue comme une opportunité importante pour arrêter les combats pendant les fêtes.",
+              "ja": "ドナルド・トランプ氏によって提起されたこの主導権は、祝祭期間中の戦闘を停止するための重要な好機と見なされている。",
+              "audio": "data/audio/2026-12-12/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Peu de temps avant, le président américain s'était entretenu avec Vladimir Poutine pour négocier cette pause humanitaire.",
+              "ja": "その少し前、アメリカ大統領はこの人道的一時停止について交渉するため、ウラジーミル・プーチン氏と会談していた。",
+              "audio": "data/audio/2026-12-12/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "De son côté, le chef de l'État russe a validé l'idée d'une trêve de trois jours en Ukraine à l'occasion du Nouvel An.",
+              "ja": "一方、ロシアの国家元首は、新年を機にウクライナにおける3日間の休戦というアイデアを承認した。",
+              "audio": "data/audio/2026-12-12/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261212-zelensky-holiday-ceasefire",
+          "date": "2026-12-12",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Zelensky endosse la proposition de trêve de fin d'année",
+          "titleJa": "ゼレンスキー氏、年末の休戦提案を受け入れる",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261211-chance-pour-arreter-la-guerre-zelensky-soutient-projet-cessez-le-feu-de-trump-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "S'exprimant ce vendredi, le président ukrainien Volodymyr Zelensky a officiellement entériné le projet de cessez-le-feu pour les fêtes.",
+              "ja": "今週金曜日に発言したウクライナのウォロディミル・ゼレンスキー大統領は、祝祭期間中の停戦計画を正式に承認した。",
+              "audio": "data/audio/2026-12-12/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "formulée par Donald Trump, cette initiative diplomatique représente selon lui une occasion inespérée de suspendre les hostilités.",
+              "ja": "ドナルド・トランプ氏によって提示されたこの外交的発議は、彼によれば敵対行為を一時停止するまたとない好機であるという。",
+              "audio": "data/audio/2026-12-12/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Auparavant, un échange téléphonique crucial avait eu lieu entre le locataire de la Maison-Blanche et son homologue russe Vladimir Poutine.",
+              "ja": "先立ち、ホワイトハウスの主とロシアのウラジーミル・プーチン大統領の間で、極めて重要な電話会談が行われていた。",
+              "audio": "data/audio/2026-12-12/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "En réponse, le Kremlin a consenti au principe d'une trêve triennale de trois jours en Ukraine, devant s'appliquer lors du Nouvel An.",
+              "ja": "それに応じる形で、クレムリンは新年期間中に適用される予定の、ウクライナでの3日間の休戦原則に同意した。",
+              "audio": "data/audio/2026-12-12/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261212-evening-relaxation-ritual",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une soiree paisible",
+          "titleJa": "穏やかな夜のひととき",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le soir venu, j'aime preparer une infusion chaude pour me detendre.",
+              "ja": "夜になると、リラックスするために温かいハーブティーを入れるのが好きです。",
+              "audio": "data/audio/2026-12-12/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "J'eteins les grands ecrans et je laisse la douce lumiere des lampes.",
+              "ja": "大きな画面を消して、ランプの優しい灯りだけを残します。",
+              "audio": "data/audio/2026-12-12/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je lis quelques pages d'un roman pres de ma fenetre entrouverte.",
+              "ja": "少し開けた窓のそばで、小説のページを数ページめくります。",
+              "audio": "data/audio/2026-12-12/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette routine simple aide mon esprit a trouver le sommeil.",
+              "ja": "このシンプルなルーティンが、私の心が眠りへと向かう手助けをしてくれます。",
+              "audio": "data/audio/2026-12-12/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261212-evening-relaxation-ritual",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le rituel du soir pour un sommeil serein",
+          "titleJa": "穏やかな眠りのための夜のルーティン",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Pour apprivoiser la nuit et preparer mon corps au repos, j'instaure un rituel de deconnexion.",
+              "ja": "夜を穏やかに迎え、体を休息へと導くために、私はデジタルデトックスの習慣を取り入れています。",
+              "audio": "data/audio/2026-12-12/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dans mon salon parisien, je privilegie les lumieres tamisees et l'atmosphere feutree.",
+              "ja": "パリの我が家のリビングでは、間接照明の柔らかな光と落ち着いた雰囲気を大切にしています。",
+              "audio": "data/audio/2026-12-12/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Une tasse de verveine fume lentement sur la table pendant que je tourne les pages d'un livre.",
+              "ja": "本のページをめくる間、テーブルの上ではヴェルヴェンヌのハーブティーからゆっくりと湯気が立ち上ります。",
+              "audio": "data/audio/2026-12-12/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce moment suspendu permet d'effacer les tensions de la journee et d'accueillir le silence.",
+              "ja": "この静寂のひとときは、一日の緊張を洗い流し、静けさを受け入れる余裕をもたらしてくれます。",
+              "audio": "data/audio/2026-12-12/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261212-evening-relaxation-ritual",
+          "date": "2026-12-12",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art de la transition vers le repos",
+          "titleJa": "休息へ向かう優雅なトランジションの芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Loin de l'agitation diurne, instaurer une transition douce s'avere indispensable pour gouter a un sommeil reparateur.",
+              "ja": "日中の喧騒から離れ、心身を優しく切り替えるトランジションを設けることが、質の高い睡眠を得るためには不可欠です。",
+              "audio": "data/audio/2026-12-12/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En effacant peu a peu les stimulations visuelles, l'interieur se transforme en un cocon propice a l'introspection.",
+              "ja": "視覚的な刺激を少しずつ取り除くことで、室内の空間は内省に適した心地よい繭のような空間へと変わります。",
+              "audio": "data/audio/2026-12-12/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Savourer une infusion de tilleul tout en feuilletant un recueil de poesie insuffle une harmonie durable a l'esprit.",
+              "ja": "詩集をめくりながら菩提樹のハーブティーを味わうことは、精神に永続的な調和をもたらしてくれます。",
+              "audio": "data/audio/2026-12-12/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ainsi, enveloppe dans cette quietude retrouvee, le corps s'abandonne naturellement aux bras demphee de la nuit.",
+              "ja": "こうして取り戻した静穏に包まれながら、体は自然と夜の深い眠りへと身を委ねていくのです。",
+              "audio": "data/audio/2026-12-12/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
