@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T07:02:28+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261213-serbia-factory-blast",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Explosion at Factory in Serbia",
+          "titleJa": "セルビアの工場で爆発事故が発生",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A terrible blast hit an explosives factory in Serbia today.",
+              "ja": "本日、セルビアの火薬工場で恐ろしい爆発事故が起きました。",
+              "audio": "data/audio/2026-12-13/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Many people died and more than seventeen hundred were hurt.",
+              "ja": "多くの人が亡くなり、1700人以上が負傷しました。",
+              "audio": "data/audio/2026-12-13/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Seismologists recorded over ten big detonations in fifteen minutes.",
+              "ja": "地震学者たちは15分間で10回以上の大きな爆発を観測しました。",
+              "audio": "data/audio/2026-12-13/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Local authorities are now investigating the cause of the disaster.",
+              "ja": "地元当局は現在、この災害の原因を調査しています。",
+              "audio": "data/audio/2026-12-13/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261213-serbia-factory-blast",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Massive Explosions Rock Serbian Factory",
+          "titleJa": "セルビアの工場を襲った大爆発",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A powerful explosion at a Serbian explosives plant has left eleven people dead.",
+              "ja": "セルビアの火薬工場で起きた強力な爆発により、11人が命を落としました。",
+              "audio": "data/audio/2026-12-13/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "In addition to the fatalities, more than seventeen hundred individuals sustained various injuries.",
+              "ja": "死者に加え、1700人以上の人々がさまざまな怪我を負いました。",
+              "audio": "data/audio/2026-12-13/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The national seismological agency reported a series of more than ten blasts within a short timeframe.",
+              "ja": "国立地震観測機関は、短時間の間に10回を超える一連の爆発を報告しました。",
+              "audio": "data/audio/2026-12-13/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Emergency teams continue to search the area while investigators try to determine what went wrong.",
+              "ja": "何が起きたのか原因の特定が急がれる中、緊急救助隊が現場の捜索を続けています。",
+              "audio": "data/audio/2026-12-13/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261213-serbia-factory-blast",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Tragic Explosions Devastate Serbian Plant",
+          "titleJa": "セルビアの火薬工場を襲った悲劇的な連続爆発",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A catastrophic series of explosions tore through a Serbian explosives manufacturing facility, claiming eleven lives.",
+              "ja": "セルビアの火薬製造施設で悲惨な連続爆発が発生し、11人の尊い命が失われました。",
+              "audio": "data/audio/2026-12-13/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Beyond the devastating death toll, upwards of seventeen hundred people suffered injuries amid the chaos.",
+              "ja": "甚大な死者数に加え、混乱の中で1700人を超える人々が負傷しました。",
+              "audio": "data/audio/2026-12-13/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "According to the national seismological survey, instruments detected over ten distinct detonations packed into a mere fifteen-minute window.",
+              "ja": "国立地震調査によると、わずか15分間に10回以上の明確な爆発が計測機器に捉えられました。",
+              "audio": "data/audio/2026-12-13/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Authorities have launched a comprehensive inquiry to uncover the underlying cause of this unprecedented industrial disaster.",
+              "ja": "当局は、この前例のない産業災害の根本的な原因を解明するため、本格的な調査を開始しました。",
+              "audio": "data/audio/2026-12-13/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261213-casual-home-dinner-party",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Cozy Dinner with Friends",
+          "titleJa": "友人と囲むあたたかな夕食",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter nights are great for inviting good friends over for dinner.",
+              "ja": "冬の夜は、仲の良い友人を夕食に招くのにぴったりの季節です。",
+              "audio": "data/audio/2026-12-13/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "We do not need fancy food because simple meals taste the best.",
+              "ja": "気取った料理は必要ありません。シンプルな食事が一番美味しいからです。",
+              "audio": "data/audio/2026-12-13/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I always bake a warm pot of stew and slice some crusty bread.",
+              "ja": "私はいつもあたたかいシチューを煮込み、香ばしいパンをスライスします。",
+              "audio": "data/audio/2026-12-13/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sharing delicious food and happy stories makes everyone feel at home.",
+              "ja": "美味しい食事と楽しい話を分かち合うと、誰もが我が家のようにくつろげます。",
+              "audio": "data/audio/2026-12-13/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261213-casual-home-dinner-party",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Gathering Around the Table",
+          "titleJa": "食卓を囲んで過ごすひととき",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "There is something magical about gathering around a crowded kitchen table on a chilly evening.",
+              "ja": "肌寒い夕暮れ時に、人で賑わうキッチンのテーブルを囲むのには、どこか魔法のような魅力があります。",
+              "audio": "data/audio/2026-12-13/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Instead of formal dining, a casual potluck lets everyone bring their favorite comfort food.",
+              "ja": "形式張ったディナーではなく、気軽な持ち寄りパーティーなら、各自のお気に入りの家庭の味が集まります。",
+              "audio": "data/audio/2026-12-13/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Warm lighting and soft acoustic music create a relaxed atmosphere that encourages long conversations.",
+              "ja": "あたたかな照明と静かなアコースティック音楽が、ゆっくりとした会話を生み出すリラックスした空間を作ります。",
+              "audio": "data/audio/2026-12-13/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These simple gatherings remind us that true hospitality is all about connection and shared laughter.",
+              "ja": "こうしたシンプルな集まりは、本当のもてなしとは心からのつながりと共に笑うことなのだと思い出させてくれます。",
+              "audio": "data/audio/2026-12-13/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261213-casual-home-dinner-party",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Effortless Hosting",
+          "titleJa": "気負わないおもてなしの真髄",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Embracing the charm of low-key dinner parties transforms a routine weekend into an occasion for genuine warmth.",
+              "ja": "肩肘を張らないディナーパーティの魅力を受け入れることで、いつもの週末が心温まる特別な機会へと変わります。",
+              "audio": "data/audio/2026-12-13/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By abandoning the pressure of perfectionism, hosts can actually enjoy the company sitting across the table.",
+              "ja": "完璧主義のプレッシャーを手放すことで、ホスト自身もテーブルの向こうにいる仲間との時間を心から楽しむことができます。",
+              "audio": "data/audio/2026-12-13/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A bubbling pot of seasonal stew paired with rustic bread invites guests to linger long after the plates are cleared.",
+              "ja": "旬の素材を使ったシチューと素朴なパンがあれば、皿が片付けられた後もゲストはいつまでも居心地よく過ごせます。",
+              "audio": "data/audio/2026-12-13/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, the most memorable evenings are built not on elaborate menus, but on unhurried dialogue and shared joy.",
+              "ja": "結局のところ、最も記憶に残る夕べとは、凝ったメニューではなく、ゆったりとした対話と分かち合う喜びの上に築かれるのです。",
+              "audio": "data/audio/2026-12-13/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261213-houthi-strikes-yemen-saudi",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Nouvelles attaques des Houthis",
+          "titleJa": "フーシ派による新たな攻撃",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Les rebelles houthis du Yémen ont annoncé de nouvelles frappes en Arabie saoudite.",
+              "ja": "イエメンのフーシ派反体制派は、サウジアラビアへの新たな攻撃を発表しました。",
+              "audio": "data/audio/2026-12-13/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette action arrive après une attaque très violente dans la ville d'Aden.",
+              "ja": "この行動は、アデン市での非常に激しい攻撃のあとに起こりました。",
+              "audio": "data/audio/2026-12-13/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Quatre personnes sont mortes dans le quartier général des garde-côtes.",
+              "ja": "沿岸警備隊の本部で4人が死亡しました。",
+              "audio": "data/audio/2026-12-13/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les Houthis disent que c'est une réponse à la saisie d'armes.",
+              "ja": "フーシ派は、これは武器の押収に対する報復であると述べています。",
+              "audio": "data/audio/2026-12-13/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261213-houthi-strikes-yemen-saudi",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Escalade au Yémen et frappes en Arabie saoudite",
+          "titleJa": "イエメンでの緊張激化とサウジアラビアへの攻撃",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Les rebelles houthis du Yémen ont revendiqué samedi plusieurs frappes menées en territoire saoudien.",
+              "ja": "イエメンのフーシ派反体制派は土曜日、サウジアラビア領内で行われた複数の攻撃への関与を主張しました。",
+              "audio": "data/audio/2026-12-13/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Un peu plus tôt, une attaque menée à Aden a causé la mort de quatre personnes.",
+              "ja": "その少し前、アデンで行われた攻撃により4人が死亡しました。",
+              "audio": "data/audio/2026-12-13/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette offensive ciblait le quartier général des garde-côtes dans le sud du pays.",
+              "ja": "この攻撃は同国南部の沿岸警備隊本部を標的にしていました。",
+              "audio": "data/audio/2026-12-13/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les insurgés affirment agir en représailles à l'interception d'une cargaison d'armes.",
+              "ja": "反徒たちは、武器の積荷が押収されたことへの報復として行動していると主張しています。",
+              "audio": "data/audio/2026-12-13/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261213-houthi-strikes-yemen-saudi",
+          "date": "2026-12-13",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Nouvelle escalade régionale après des frappes houthies",
+          "titleJa": "フーシ派の攻撃を受けた新たな地域的緊張の高まり",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261212-nouvelles-frappes-des-houthis-en-arabie-saoudite-apr%C3%A8s-une-attaque-meurtri%C3%A8re-%C3%A0-aden-au-y%C3%A9men",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Les rebelles houthis du Yémen ont officialisé samedi une série de frappes dirigées contre l'Arabie saoudite.",
+              "ja": "イエメンのフーシ派反体制派は土曜日、サウジアラビアを標的とした一連の攻撃を正式に発表しました。",
+              "audio": "data/audio/2026-12-13/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ces développements surviennent dans le sillage d'un assaut meurtrier perpétré contre le quartier général des garde-côtes à Aden.",
+              "ja": "これらの動きは、アデンの沿岸警備隊本部に対して行われた死者を出す襲撃事件の直後に発生しました。",
+              "audio": "data/audio/2026-12-13/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Bilan de cette incursion dans le sud du pays, quatre personnes ont tragiquement perdu la vie.",
+              "ja": "同国南部におけるこの侵攻の結果、4人の尊い命が失われました。",
+              "audio": "data/audio/2026-12-13/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Selon les insurgés, cette riposte armée fait suite à l'interception d'un chargement destiné à leurs alliés iraniens.",
+              "ja": "反徒たちによれば、この武装報復は、イランの同盟者向けだった積荷が傍受されたことへの対応措置であるとのことです。",
+              "audio": "data/audio/2026-12-13/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261213-cozy-bookstore-reading-time",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un livre et un café",
+          "titleJa": "本とコーヒー",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "J aime passer mes samedis matin dans ma petite librairie de quartier.",
+              "ja": "私は土曜日の午前中を近所の小さな本屋で過ごすのが好きです。",
+              "audio": "data/audio/2026-12-13/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L odeur du vieux papier et du café chaud me met toujours de bonne humeur.",
+              "ja": "古い紙と温かいコーヒーの香りが、いつも私を心地よい気分にさせてくれます。",
+              "audio": "data/audio/2026-12-13/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je prends le temps de feuilleter de nouveaux romans sur les tables en bois.",
+              "ja": "木のテーブルに置かれた新しい小説を、時間をかけてパラパラとめくります。",
+              "audio": "data/audio/2026-12-13/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "C est un moment de calme avant de commencer la semaine.",
+              "ja": "それは新しい週を始める前の、穏やかなひとときです。",
+              "audio": "data/audio/2026-12-13/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261213-cozy-bookstore-reading-time",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Refuge littéraire d hiver",
+          "titleJa": "冬の文学の隠れ家",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Quand le vent d hiver souffle sur Paris, je trouve refuge dans une librairie chaleureuse.",
+              "ja": "冬の風がパリに吹き付けるとき、私は温かみのある本屋に避難場所を見つけます。",
+              "audio": "data/audio/2026-12-13/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Assis près d une grande fenêtre, je regarde la pluie tomber doucement en feuilletant un recueil de poésies.",
+              "ja": "大きな窓の近くに座り、詩集をめくりながら雨が静かに降るのを眺めます。",
+              "audio": "data/audio/2026-12-13/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le libraire connaît mes goûts et me conseille toujours des découvertes merveilleuses.",
+              "ja": "本屋の店主は私の好みをよく知っていて、いつも素晴らしい出会いを勧めてくれます。",
+              "audio": "data/audio/2026-12-13/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces instants suspendus hors du temps nourrissent mon esprit et réchauffent mon cœur.",
+              "ja": "時間から切り離されたこの浮遊する瞬間が、私の心を潤し温めてくれます。",
+              "audio": "data/audio/2026-12-13/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261213-cozy-bookstore-reading-time",
+          "date": "2026-12-13",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L art de la flânerie littéraire",
+          "titleJa": "文学のそぞろ歩きという芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "S abandonner au labyrinthe des rayonnages poussiéreux constitue l un des plus grands bonheurs de la vie parisienne.",
+              "ja": "埃をかぶった本棚の迷宮に身を委ねることは、パリの生活における最高の幸せの一つを形作っています。",
+              "audio": "data/audio/2026-12-13/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Loin de l effervescence urbaine, ces sanctuaires du savoir offrent un silence que seuls troublent les murmures des pages tournées.",
+              "ja": "都会の喧騒から離れ、これら知の聖域は、ページをめくるかすかな音だけがかき乱す静寂をもたらしてくれます。",
+              "audio": "data/audio/2026-12-13/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En s attardant sur des éditions anciennes, on redécouvre le goût précieux d une lecture patiente et contemplative.",
+              "ja": "古い版の本に長くとどまることで、私たちは忍耐強く内省的な読書の尊い味わいを再発見するのです。",
+              "audio": "data/audio/2026-12-13/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Puissions-nous toujours préserver ces havres de paix où le temps semble suspendre son vol pour mieux nous écouter.",
+              "ja": "私たちが自分自身に耳を傾けるためにより良く時間を止めてくれるような、こうした平和の隠れ家をいつまでも守り続けられますように。",
+              "audio": "data/audio/2026-12-13/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
