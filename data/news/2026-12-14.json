@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T06:58:07+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261214-serbia-factory-explosion",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Explosion in Serbia Kills 14 People",
+          "titleJa": "セルビアの爆発で14人が死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A big explosion happened in a town in Serbia.",
+              "ja": "セルビアの町で大きな爆発事故が起きました。",
+              "audio": "data/audio/2026-12-14/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sadly, fourteen people died because of this terrible accident.",
+              "ja": "悲しいことに、この悲惨な事故により14人が亡くなりました。",
+              "audio": "data/audio/2026-12-14/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "More than one thousand people had to leave their homes.",
+              "ja": "1,000人以上の人々が自宅を離れざるを得なくなりました。",
+              "audio": "data/audio/2026-12-14/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Police are still checking what caused the loud blast.",
+              "ja": "警察は、その大きな爆発の原因を今も調査しています。",
+              "audio": "data/audio/2026-12-14/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261214-serbia-factory-explosion",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Serbia Blast Death Toll Rises to Fourteen",
+          "titleJa": "セルビアの爆発事故、死者が14人に増加",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The tragic death toll from a factory explosion in Serbia has risen to fourteen.",
+              "ja": "セルビアの工場爆発による悲劇的な死者は14人に増加しました。",
+              "audio": "data/audio/2026-12-14/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Thousands of local residents remain displaced as their homes were severely damaged.",
+              "ja": "自宅が激しい被害を受けたため、何千人もの地元住民が今も避難生活を送っています。",
+              "audio": "data/audio/2026-12-14/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Over seventeen hundred people suffered injuries during the powerful blast.",
+              "ja": "強力な爆発により、1,700人を超える人々が負傷しました。",
+              "audio": "data/audio/2026-12-14/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Local authorities have urged the public to avoid spreading rumors while investigations continue.",
+              "ja": "地元当局は、調査が続く間は噂を広めないよう一般の人々に呼びかけています。",
+              "audio": "data/audio/2026-12-14/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261214-serbia-factory-explosion",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Tragic Aftermath of Serbia Explosion Leaves Communities Displaced",
+          "titleJa": "セルビアの爆発事故の悲惨な余波、続く住民の避難生活",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The death toll following a devastating industrial explosion in Serbia has climbed to fourteen, compounding a national tragedy.",
+              "ja": "セルビアでの壊滅的な工場爆発に伴う死者数は14人に達し、国の悲劇に拍車をかけています。",
+              "audio": "data/audio/2026-12-14/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Thousands of displaced citizens are struggling to find permanent shelter after their neighborhoods were rendered uninhabitable.",
+              "ja": "居住区が住める状態ではなくなったため、何千人もの被災市民が仮住まいの確保に苦労しています。",
+              "audio": "data/audio/2026-12-14/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Although the catastrophic blast injured upwards of seventeen hundred individuals, the underlying trigger remains entirely undetermined.",
+              "ja": "大惨事となった爆発で1,700人以上の個人が負傷したものの、根本的な引き金はいまだに全く特定されていません。",
+              "audio": "data/audio/2026-12-14/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Government officials have sternly advised against premature speculation, emphasizing that thorough forensic examinations are currently underway.",
+              "ja": "政府当局者は、現在徹底的な科学捜査が進められていることを強調し、早計な憶測に対して強く警告を発しています。",
+              "audio": "data/audio/2026-12-14/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261214-discovering-neighborhood-views",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A New View on My Bike",
+          "titleJa": "自転車で見つけた新しい景色",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I ride my bike to work every morning instead of taking the bus.",
+              "ja": "私はバスに乗る代わりに、毎朝自転車で仕事に通っています。",
+              "audio": "data/audio/2026-12-14/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This slow route helps me notice many lovely small details.",
+              "ja": "このゆっくりした道のりのおかげで、たくさんの素敵な小さなディテールに気づくことができます。",
+              "audio": "data/audio/2026-12-14/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I saw a bright yellow cat sleeping behind a wooden fence today.",
+              "ja": "今日は木製の柵の後ろで眠っている鮮やかな黄色の猫を見かけました。",
+              "audio": "data/audio/2026-12-14/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Every quiet corner of this neighborhood brings a smile to my face.",
+              "ja": "この近所の静かな曲がり角のすべてが、私の顔に笑顔をもたらしてくれます。",
+              "audio": "data/audio/2026-12-14/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261214-discovering-neighborhood-views",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Hidden Corners on Foot",
+          "titleJa": "歩いて見つける隠れた一角",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping off the usual subway train and walking home reveals a completely different city.",
+              "ja": "いつもの地下鉄の電車を降りて歩いて帰ると、まったく違った街の表情が見えてきます。",
+              "audio": "data/audio/2026-12-14/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Taking slower side streets allows me to appreciate the charming winter gardens tucked behind brick walls.",
+              "ja": "少しゆっくりとした脇道を歩くことで、レンガの壁の奥にある魅力的な冬の庭を味わうことができます。",
+              "audio": "data/audio/2026-12-14/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A tiny bakery I never noticed before was filling the chilly morning air with the scent of fresh cinnamon.",
+              "ja": "これまで気づかなかった小さなパン屋さんが、冷たい朝の空気に焼きたてのシナモンの香りを満たしていました。",
+              "audio": "data/audio/2026-12-14/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet discoveries remind me how much beauty exists right outside my front door.",
+              "ja": "こうした静かな発見は、すぐ家の外にどれほど多くの美しさが存在しているかを思い出させてくれます。",
+              "audio": "data/audio/2026-12-14/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261214-discovering-neighborhood-views",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Rediscovering the City at Slower Speeds",
+          "titleJa": "よりゆっくりとした速度で街を再発見する",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Abandoning my usual commuter route for a meandering bicycle ride transforms my perception of the urban landscape.",
+              "ja": "いつもの通勤ルートをやめて遠回りしながら自転車に乗ると、都市の風景に対する私の認識ががらりと変わります。",
+              "audio": "data/audio/2026-12-14/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Gliding past historic brownstones at a gentle pace exposes architectural details that rush by unnoticed from a car window.",
+              "ja": "穏やかなスピードで歴史あるブラウンストーンの家々の前を滑るように通り過ぎると、車窓からは見過ごされてしまう建築のディテールが目に飛び込んできます。",
+              "audio": "data/audio/2026-12-14/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I paused briefly beside a frost-covered park bench to watch sunlight filtering through bare branches onto the damp pavement.",
+              "ja": "霜におおわれた公園のベンチの脇に少し立ち止まり、裸の枝を抜けて湿った舗道に注ぐ陽の光を眺めました。",
+              "audio": "data/audio/2026-12-14/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such unhurried moments of observation anchor me in the present moment, turning a mundane errand into a restorative journey.",
+              "ja": "そうした慌ただしくない観察のひとときは私を現在にしっかりと繋ぎ止め、ありふれた用事を心身が癒やされる旅へと変えてくれます。",
+              "audio": "data/audio/2026-12-14/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261214-david-lisnard-lyon-meeting",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un grand meeting politique à Lyon",
+          "titleJa": "リヨンでの大規模な政治集会",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "David Lisnard a réuni quinze mille personnes à Lyon pour son premier grand meeting.",
+              "ja": "ダヴィッド・リスナールは初の大規模集会のためにリヨンに1万5000人を集めました。",
+              "audio": "data/audio/2026-12-14/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le maire de Cannes a présenté son projet libéral avec beaucoup d'énergie.",
+              "ja": "カンヌ市長は情熱を持って自身の自由主義的なプロジェクトを発表しました。",
+              "audio": "data/audio/2026-12-14/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "De nombreux partisans déçus par les partis traditionnels ont retrouvé l'espoir.",
+              "ja": "既存政党に失望していた多くの支持者たちが希望を取り戻しました。",
+              "audio": "data/audio/2026-12-14/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette belle mobilisation montre la force de son nouveau mouvement politique.",
+              "ja": "この素晴らしい動員力は、彼の新しい政治運動の力強さを示しています。",
+              "audio": "data/audio/2026-12-14/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261214-david-lisnard-lyon-meeting",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le pari politique de David Lisnard à Lyon",
+          "titleJa": "リヨンにおけるダヴィッド・リスナールの政治的賭け",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dimanche dernier, le candidat David Lisnard a rassemblé environ quinze mille sympathisants à Lyon.",
+              "ja": "先週の日曜日、候補者のダヴィッド・リスナールはおよそ1万5000人の支持者をリヨンに結集させました。",
+              "audio": "data/audio/2026-12-14/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En défendant un programme résolument libéral, le maire de Cannes espère séduire les électeurs déçus.",
+              "ja": "断固たる自由主義のプログラムを擁護することで、カンヌ市長は失望した有権者の心を掴みたいと望んでいます。",
+              "audio": "data/audio/2026-12-14/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette première démonstration de force marque une étape importante pour son mouvement politique.",
+              "ja": "この初めての実力行使は、彼の政治運動にとって重要な節目となります。",
+              "audio": "data/audio/2026-12-14/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Beaucoup de participants saluent cette initiative qui ins insuffle un vent nouveau en politique.",
+              "ja": "多くの参加者たちが、政治に新風を吹き込むこの取り組みを高く評価しています。",
+              "audio": "data/audio/2026-12-14/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261214-david-lisnard-lyon-meeting",
+          "date": "2026-12-14",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'offensive politique de David Lisnard séduit à Lyon",
+          "titleJa": "リヨンで支持を広げるダヴィッド・リスナールの政治的攻勢",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Porté par une affluence remarquable, David Lisnard a orchestré dimanche à Lyon sa première démonstration de force électorale.",
+              "ja": "盛況に後押しされ、ダヴィッド・リスナールは日曜日、リヨンで初となる選挙での示威行動を巧みに演出しました。",
+              "audio": "data/audio/2026-12-14/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En prônant un libéralisme assumé, le maire de Cannes entend fédérer les électeurs en quête d'un nouvel horizon politique.",
+              "ja": "明確な自由主義を掲げることで、カンヌ市長は新たな政治的地平を求める有権者たちを結集させようとしています。",
+              "audio": "data/audio/2026-12-14/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Réunissant près de quinze mille personnes, cet événement insuffle un espoir inédit parmi les déçus des formations traditionnelles.",
+              "ja": "1万5000人近くを集めたこのイベントは、既存政党に失望した人々の間にこれまでにない希望を吹き込んでいます。",
+              "audio": "data/audio/2026-12-14/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Restant attentif aux attentes citoyennes, il transforme habilement ce rassemblement en un tremplin décisif pour sa campagne.",
+              "ja": "市民の期待に耳を傾けつつ、彼はこの集会を自身の選挙戦に向けた決定的な足がかりへと巧妙に変えてみせました。",
+              "audio": "data/audio/2026-12-14/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261214-local-market-stroll",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Le charme du marché de quartier",
+          "titleJa": "近所のマルシェの魅力",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce samedi matin, je me promène dans le marché de mon quartier.",
+              "ja": "今週の土曜の朝、私は近所のマルシェを散歩しています。",
+              "audio": "data/audio/2026-12-14/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les petits producteurs locaux proposent des légumes frais et de saison.",
+              "ja": "地元の小規模生産者たちが、新鮮な旬の野菜を並べています。",
+              "audio": "data/audio/2026-12-14/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je m'arrête devant l'étal de mon boulanger préféré pour acheter du pain.",
+              "ja": "パンを買うために、お気に入りのパン屋さんの店先に足を止めます。",
+              "audio": "data/audio/2026-12-14/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces moments simples apportent une grande joie dans ma vie quotidienne.",
+              "ja": "こうした何気ないひとときは、日々の暮らしに大きな喜びをもたらしてくれます。",
+              "audio": "data/audio/2026-12-14/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261214-local-market-stroll",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Flânerie gourmande au marché dominical",
+          "titleJa": "日曜マルシェでの美味しいそぞろ歩き",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le parfum du pain chaud et des fromages affinés flotte doucement dans l'air frais de décembre.",
+              "ja": "焼きたてのパンと熟成されたチーズの香りが、12月の冷たい空気に心地よく漂っています。",
+              "audio": "data/audio/2026-12-14/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En longeant les étals colorés, on redécouvre le plaisir d'échanger quelques mots avec les commerçants.",
+              "ja": "色鮮やかな店先を通り過ぎながら、店番の人々と交わす何げない会話の楽しさを改めて実感します。",
+              "audio": "data/audio/2026-12-14/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque produit raconte l'histoire d'un terroir et le savoir-faire passionné d'un artisan.",
+              "ja": "どの品物も、土地の物語や職人たちの情熱的な技を物語っています。",
+              "audio": "data/audio/2026-12-14/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite promenade hebdomadaire insuffle une douce chaleur au cœur de la saison hivernale.",
+              "ja": "このささやかな毎週の散歩が、冬の真ん中に優しい温もりを吹き込んでくれます。",
+              "audio": "data/audio/2026-12-14/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261214-local-market-stroll",
+          "date": "2026-12-14",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Éloge des flâneries matinales au marché",
+          "titleJa": "朝のマルシェ散策への賛歌",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'heure où la ville s'éveille à peine, le marché de quartier insuffle une énergie vibrante et chaleureuse à la grisaille hivernale.",
+              "ja": "街がようやく目覚める頃、近所のマルシェは、冬の憂鬱な灰色に満ちた空気に活気と温もりを吹き込みます。",
+              "audio": "data/audio/2026-12-14/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Entre étalages chatoyants et effluves alléchantes, la déambulation devient une véritable quête de textures authentiques et de saveurs oubliées.",
+              "ja": "きらびやかな陳列棚と食欲そそる芳香の間を歩くことは、本物の素材や忘れられた味わいを求める探求そのものとなります。",
+              "audio": "data/audio/2026-12-14/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ayant salué les marchands fidèles au poste, on se laisse imprégner par cette convivialité ancrée dans les traditions de nos terroirs.",
+              "ja": "変わらぬ場所で迎えてくれる店主たちに挨拶を交わしながら、私たちはこの地に根付いた温かな親密さに身を委ねます。",
+              "audio": "data/audio/2026-12-14/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel dominical, bien loin de la hâte moderne, nous rappelle combien les bonheurs les plus précieux résident dans ces instants suspendus.",
+              "ja": "現代の慌ただしさから遠く離れたこの日曜の習慣は、最も尊い幸せがこうした穏やかな一時にこそ宿っていることを思い出させてくれます。",
+              "audio": "data/audio/2026-12-14/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
