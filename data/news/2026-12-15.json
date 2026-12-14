@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T06:57:07+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261215-putin-g20-ukraine-war",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Putin Speaks at the G20",
+          "titleJa": "プーチン大統領がG20で発言",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russian leader Putin spoke at a big G20 meeting by video.",
+              "ja": "ロシアのプーチン大統領が、大規模なG20の会議にビデオ通話で参加して話しました。",
+              "audio": "data/audio/2026-12-15/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "He told the other world leaders that the war is not an invasion.",
+              "ja": "彼は他の世界の指導者たちに対し、戦争は侵略ではないと述べました。",
+              "audio": "data/audio/2026-12-15/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "He also complained about the strong Western sanctions on his country.",
+              "ja": "彼はまた、西側諸国による自国への厳しい制裁についても不満を漏らしました。",
+              "audio": "data/audio/2026-12-15/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Many people hope the leaders can find a way to stop the fighting soon.",
+              "ja": "多くの人々は、指導者たちが早めに戦闘を止める方法を見つけられることを願っています。",
+              "audio": "data/audio/2026-12-15/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261215-putin-g20-ukraine-war",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Putin Addresses G20 Leaders on Ukraine",
+          "titleJa": "プーチン大統領がG20でウクライナ問題に言及",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "President Putin addressed the gathering of global leaders through a video link.",
+              "ja": "プーチン大統領は、ビデオ通話を通じて世界の指導者たちの集まりに語りかけました。",
+              "audio": "data/audio/2026-12-15/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "During his speech, he claimed that the conflict in Ukraine is not an invasion.",
+              "ja": "スピーチの中で、彼はウクライナでの紛争は侵略ではないと主張しました。",
+              "audio": "data/audio/2026-12-15/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "He also strongly criticized the economic sanctions imposed by Western nations.",
+              "ja": "また、彼は西側諸国によって課された経済制裁についても強く批判しました。",
+              "audio": "data/audio/2026-12-15/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Meanwhile, political figures urged him to put an end to the ongoing violence immediately.",
+              "ja": "一方、政治家たちは彼に対し、現在続いている暴力を直ちに終わらせるよう強く求めました。",
+              "audio": "data/audio/2026-12-15/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261215-putin-g20-ukraine-war",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Putin Defends Stance at G20 Summit Amid Global Pressure",
+          "titleJa": "世界的な圧力の中、G20サミットで立場を正当化するプーチン大統領",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Addressing the G20 summit via video link, President Putin maintained that the military action in Ukraine constitutes no invasion.",
+              "ja": "ビデオ通話を通じてG20サミットで演説したプーチン大統領は、ウクライナにおける軍事行動は侵略にあたらないと主張し続けました。",
+              "audio": "data/audio/2026-12-15/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Furthermore, he launched a harsh critique against the sweeping economic sanctions that Western powers have directed at Russia.",
+              "ja": "さらに彼は、西側諸国がロシアに向けて発動した広範囲にわたる経済制裁に対して、激しい批判を展開しました。",
+              "audio": "data/audio/2026-12-15/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "In response to his remarks, international critics promptly demanded that Moscow halt the bloodshed without further delay.",
+              "ja": "彼の発言に対し、国際的な批判者たちはモスクワに対し、これ以上遅れることなく流血の惨事を止めるよう速やかに要求しました。",
+              "audio": "data/audio/2026-12-15/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The virtual address highlighted the deep divisions persisting among world powers regarding the protracted conflict.",
+              "ja": "このオンライン演説は、長期化する紛争をめぐって主要国の間に依然として存在する深い溝を浮き彫りにしました。",
+              "audio": "data/audio/2026-12-15/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261215-digital-detox-morning",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Quiet Morning",
+          "titleJa": "静かな朝の時間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "My phone sits on the desk in another room.",
+              "ja": "私のスマホは別の部屋の机の上に置いてあります。",
+              "audio": "data/audio/2026-12-15/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I drink warm tea and look out the window.",
+              "ja": "温かいお茶を飲みながら、窓の外を眺めます。",
+              "audio": "data/audio/2026-12-15/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The early morning air feels fresh and quiet.",
+              "ja": "早朝の空気は新鮮で静かに感じられます。",
+              "audio": "data/audio/2026-12-15/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "I do not need any screens right now.",
+              "ja": "今はこの画面を見る必要なんてありません。",
+              "audio": "data/audio/2026-12-15/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261215-digital-detox-morning",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Stepping Away From Screens",
+          "titleJa": "画面から少し離れて",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Leaving my phone behind for a while changes the whole morning.",
+              "ja": "しばらく携帯電話を置いておくだけで、朝の雰囲気がすっかり変わります。",
+              "audio": "data/audio/2026-12-15/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I listen to the gentle sound of rain tapping on the glass.",
+              "ja": "ガラスを優しくたたく雨の音に耳を傾けます。",
+              "audio": "data/audio/2026-12-15/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Without notifications buzzing, my mind feels surprisingly calm and clear.",
+              "ja": "通知の音が鳴り響かないので、心穏やかにすっきりと過ごせます。",
+              "audio": "data/audio/2026-12-15/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Simple moments like this help me start the day with peace.",
+              "ja": "こうした何気ないひとときが、穏やかな気持ちで一日を始める助けとなります。",
+              "audio": "data/audio/2026-12-15/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261215-digital-detox-morning",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Embracing the Unplugged Morning",
+          "titleJa": "デジタルを手放す朝の迎え方",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Intentionally leaving my smartphone out of reach transforms the opening hours of the day.",
+              "ja": "意識してスマートフォンを手の届かないところに置くことで、一日の始まりの時間が一変します。",
+              "audio": "data/audio/2026-12-15/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I savor the subtle aroma of freshly brewed coffee without the distraction of morning news feeds.",
+              "ja": "朝のニュースを気にすることなく、淹れたてのコーヒーの繊細な香りを楽しんでいます。",
+              "audio": "data/audio/2026-12-15/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Reclaiming these quiet moments allows my thoughts to wander freely without digital interruption.",
+              "ja": "こうした静かな時間を取り戻すことで、デジタルに邪魔されることなく思考を自由に巡らせることができます。",
+              "audio": "data/audio/2026-12-15/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Stepping into the day unplugged offers a rare and grounding sense of personal freedom.",
+              "ja": "あえてデジタル機器を持たずに一日を踏み出すことで、自分らしさを取り戻すような貴重な解放感が生まれます。",
+              "audio": "data/audio/2026-12-15/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261215-brazil-chief-raoni-passing",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Le grand chef Raoni est mort",
+          "titleJa": "偉大な先住民族のリーダー、ラオニ氏が死去",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "RFI",
+          "sourceUrl": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le chef indigene Raoni Metuktire est decede le 14 decembre 2026 a l'age de quatre-vingt-quatorze ans.",
+              "ja": "先住民族のリーダーであるラオニ・メトゥクティレ氏が、2026年12月14日に94歳で亡くなりました。",
+              "audio": "data/audio/2026-12-15/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il etait connu dans le monde entier pour son combat pour proteger la foret amazonienne.",
+              "ja": "彼はアマゾンの森林を守るための戦いで、世界中で知られていました。",
+              "audio": "data/audio/2026-12-15/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Son petit-fils a annonce cette triste nouvelle a la presse pour informer le public.",
+              "ja": "彼の孫が、世間に知らせるためにこの悲しいニュースを報道機関に発表しました。",
+              "audio": "data/audio/2026-12-15/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "La voix de ce sage protecteur de la nature restera gravee dans nos cœurs.",
+              "ja": "自然の保護者であるこの賢者の声は、私たちの心に深く刻まれ続けるでしょう。",
+              "audio": "data/audio/2026-12-15/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261215-brazil-chief-raoni-passing",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Disparition de Raoni, figure de l'Amazonie",
+          "titleJa": "アマゾンの象徴、ラオニ氏の逝去",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "RFI",
+          "sourceUrl": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Raoni Metuktire, le celebre cacique bresilien et defenseur de l'Amazonie, s'est eteint a l'age de quatre-vingt-quatorze ans.",
+              "ja": "ブラジルの著名なカシックでありアマゾンの擁護者であるラオニ・メトゥクティレ氏が、94歳で息を引き取りました。",
+              "audio": "data/audio/2026-12-15/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Depuis ses terres du Xingu, il n'a cesse de denoncer la deforestation et la modernite destructrice.",
+              "ja": "シングーの地から、彼は森林破壊や破壊的な近代化を訴え続けました。",
+              "audio": "data/audio/2026-12-15/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Son petit-fils a confirme sa mort, marquant la fin d'un combat emblematique mene pendant des decennies.",
+              "ja": "彼の孫がその死を確認し、数十年に及んだ象徴的な闘争の終焉を告げました。",
+              "audio": "data/audio/2026-12-15/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Bien que le grand sage ait disparu, son message universel pour la sauvegarde de la planete continue de resonner.",
+              "ja": "偉大な賢者は姿を消しましたが、地球を守るための彼の普遍的なメッセージは響き渡り続けています。",
+              "audio": "data/audio/2026-12-15/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261215-brazil-chief-raoni-passing",
+          "date": "2026-12-15",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'Amazonie pleure son ambassadeur universel Raoni",
+          "titleJa": "普遍的大使ラオニを失い、悲しみに包まれるアマゾン",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "RFI",
+          "sourceUrl": "https://www.rfi.fr/fr/am%C3%A9riques/20261214-br%C3%A9sil-d%C3%A9c%C3%A8s-du-chef-indig%C3%A8ne-raoni-d%C3%A9fenseur-embl%C3%A9matique-de-l-amazonie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Icone incontestee de la resistance autochtone, le grand chef Raoni Metuktire a rejoint ses ancetres a l'age avance de quatre-vingt-quatorze ans.",
+              "ja": "先住民族の抵抗における異論なき象徴、偉大なラオニ・メトゥクティレ氏は、94歳という高齢で先祖のもとへ旅立ちました。",
+              "audio": "data/audio/2026-12-15/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Porteur infatigable de la voix des sans-voix, il n'aura epargne aucun effort pour alerter les puissants de ce monde sur le peril amazonien.",
+              "ja": "声なき者たちの声を絶え間なく代弁し、彼はアマゾンの危機について世界の権力者たちに警告を発する努力を惜しみませんでした。",
+              "audio": "data/audio/2026-12-15/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Son depart laisse un vide abyssal au sein des communautes indigenes qui voyaient en lui le rempart supreme face aux depredations industrielles.",
+              "ja": "彼の旅立ちは、産業による略奪に対する最後の防壁として彼を仰いでいた先住民族コミュニティのなかに、計り知れない空虚感をもたらしました。",
+              "audio": "data/audio/2026-12-15/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Tandis que la foret tropicale perd son gardien le plus devoue, son heritage moral perdurera comme un phare pour les generations futures.",
+              "ja": "熱帯雨林が最も献身的な守り手を失う一方で、彼の道徳的遺産は将来の世代にとっての灯台として永続し続けるでしょう。",
+              "audio": "data/audio/2026-12-15/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261215-winter-botanical-home",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un coin de verdure en hiver",
+          "titleJa": "冬の緑のコーナー",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'hiver arrive doucement et j'ai envie d'apporter un peu de nature dans mon salon.",
+              "ja": "冬が静かに近づいてきて、リビングにちょっとした自然を取り入れたいと思いました。",
+              "audio": "data/audio/2026-12-15/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce matin, j'ai acheté une petite plante verte et quelques branches d'eucalyptus au marché.",
+              "ja": "今朝、マルシェで小さな観葉植物とユーカリの枝をいくつか買ってきました。",
+              "audio": "data/audio/2026-12-15/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ces touches végétales réchauffent immédiatement l'atmosphère de la pièce.",
+              "ja": "こうした植物のアクセントが、部屋の雰囲気をすぐに温かくしてくれます。",
+              "audio": "data/audio/2026-12-15/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Prendre soin de ces feuilles me procure un grand moment de calme au quotidien.",
+              "ja": "これらの葉っぱのお世話をすることは、日々の暮らしの中で大きな安らぎのひとときをもたらしてくれます。",
+              "audio": "data/audio/2026-12-15/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261215-winter-botanical-home",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La poésie des plantes en hiver",
+          "titleJa": "冬の植物が織りなす詩情",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alors que les frimas de décembre s'installent durablement, il est bon de cultiver un intérieur verdoyant.",
+              "ja": "12月の凍てつく寒さがすっかり定着する頃、緑豊かなインテリアを育てるのは心地よいものです。",
+              "audio": "data/audio/2026-12-15/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En flânant près du canal Saint-Martin, j'ai choisi un ficus délicat pour égarder mon coin lecture.",
+              "ja": "サン・マルタン運河のほとりをそぞろ歩きながら、読書コーナーを彩る繊細なフィカスを選びました。",
+              "audio": "data/audio/2026-12-15/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Leurs feuilles persistantes apportent une présence vivante qui adoucit la grisaille matinale.",
+              "ja": "それらの常緑の葉は、朝のどんとした灰色を和らげてくれる生き生きとした存在感をもたらします。",
+              "audio": "data/audio/2026-12-15/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Arroser ces compagnons silencieux est devenu mon rituel favori pour commencer la journée en douceur.",
+              "ja": "この物言わぬ相棒たちに水をやることは、一日を穏やかに始めるための私のお気に入りのルーティンになりました。",
+              "audio": "data/audio/2026-12-15/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261215-winter-botanical-home",
+          "date": "2026-12-15",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Un sanctuaire végétal au cœur de l'hiver",
+          "titleJa": "真冬の心に寄り添う植物のサンクチュアリ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Tandis que la ville s'enveloppe dans la torpeur hivernale, recréer un îlot de chlorophylle chez soi insuffle une vitalité inestimable.",
+              "ja": "街が冬のまどろみに包まれる中、自宅に葉緑素の島を再構築することは、かけがえのない生命力を吹き込んでくれます。",
+              "audio": "data/audio/2026-12-15/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ayant arpenté les étals fleuris du boulevard, j'ai jeté mon dévolu sur des fougères robustes et quelques branches de mimosa en boutons.",
+              "ja": "大通りの花市を隈なく歩き、私は頑健なシダ植物と蕾をつけたミモザの枝に心を決めました。",
+              "audio": "data/audio/2026-12-15/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette connivence intime avec le monde végétal insuffle à l'appartement une quiétude que rien ne saurait altérer.",
+              "ja": "植物界とのこうした密やかな通じ合いは、何者にも損なわれない平穏をアパートメントに注ぎ込んでくれます。",
+              "audio": "data/audio/2026-12-15/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S'adonner à l'entretien de ces feuillages s'apparente à une méditation quotidienne, propice à l'apaisement de l'esprit.",
+              "ja": "これら葉の手入れに勤しむことは、精神を鎮めるのにふさわしい毎日の瞑想のようでもあります。",
+              "audio": "data/audio/2026-12-15/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
