@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T06:33:08+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261217-un-peacekeepers-killed-syria",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Four UN Peacekeepers Killed",
+          "titleJa": "国連の平和維持要員4人が死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Four UN peacekeepers died in southern Syria.",
+              "ja": "シリア南部で国連の平和維持要員4人が亡くなりました。",
+              "audio": "data/audio/2026-12-17/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "An Israeli military attack hit their base.",
+              "ja": "イスラエル軍の攻撃が彼らの拠点を直撃しました。",
+              "audio": "data/audio/2026-12-17/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The military said it was a big mistake.",
+              "ja": "軍はそれが大きな過ちであったと述べました。",
+              "audio": "data/audio/2026-12-17/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Many people are very sad about this news.",
+              "ja": "多くの人々がこのニュースを非常に悲しんでいます。",
+              "audio": "data/audio/2026-12-17/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261217-un-peacekeepers-killed-syria",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "UN Peacekeepers Killed by Artillery",
+          "titleJa": "砲撃により国連平和維持要員が死亡",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Four Nepalese peacekeepers lost their lives in southern Syria recently.",
+              "ja": "最近、シリア南部でネパール人の平和維持要員4人が命を落としました。",
+              "audio": "data/audio/2026-12-17/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Israeli artillery fire accidentally struck a United Nations position.",
+              "ja": "イスラエル軍の砲撃が誤って国連の陣地に命中しました。",
+              "audio": "data/audio/2026-12-17/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The military explained that the incident happened by mistake during operations.",
+              "ja": "軍は、作戦中に誤ってその事件が起きたと説明しました。",
+              "audio": "data/audio/2026-12-17/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Global leaders expressed deep sorrow over the tragic deaths.",
+              "ja": "世界の指導者たちは、この悲劇的な死に対して深い悲しみを表明しました。",
+              "audio": "data/audio/2026-12-17/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261217-un-peacekeepers-killed-syria",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Tragic Loss of UN Personnel in Golan Heights",
+          "titleJa": "ゴラン高原における国連職員の悲劇的な犠牲",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Four Nepalese peacekeepers serving with the United Nations were tragically killed in southern Syria.",
+              "ja": "国連に勤務していたネパール人の平和維持要員4人がシリア南部で悲劇的な死を遂げました。",
+              "audio": "data/audio/2026-12-17/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The fatal incident occurred when Israeli artillery fire inadvertently struck a UN post in the Golan Heights.",
+              "ja": "この致命的な事件は、イスラエル軍の砲撃がゴラン高原にある国連の拠点に誤って着弾した際に発生しました。",
+              "audio": "data/audio/2026-12-17/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Although the military claimed the strike was unintentional, international organizations are demanding a thorough investigation.",
+              "ja": "軍側は攻撃が意図的なものではないと主張しているものの、国際機関は徹底的な調査を求めています。",
+              "audio": "data/audio/2026-12-17/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This heartbreaking event highlights the extreme dangers faced by peacekeeping forces operating in volatile conflict zones.",
+              "ja": "この胸を締め付ける出来事は、不安定な紛争地帯で活動する平和維持部隊が直面している極度の危険性を浮き彫りにしています。",
+              "audio": "data/audio/2026-12-17/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261217-winter-citrus-table",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Citrus Morning",
+          "titleJa": "柑橘香る朝",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Bright oranges and lemons fill the kitchen with a fresh scent.",
+              "ja": "鮮やかなオレンジとレモンが、キッチンを爽やかな香りで満たします。",
+              "audio": "data/audio/2026-12-17/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Winter mornings feel a little warmer when you slice a juicy fruit.",
+              "ja": "みずみずしい果物を切ると、冬の朝が少し温かく感じられます。",
+              "audio": "data/audio/2026-12-17/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I like to add a slice of lemon to my hot morning tea.",
+              "ja": "私は温かい朝の紅茶にレモンの輪切りを入れるのが好きです。",
+              "audio": "data/audio/2026-12-17/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Simple flavors make the beginning of the day so comforting.",
+              "ja": "シンプルな味わいが、一日の始まりをとても心地よいものにしてくれます。",
+              "audio": "data/audio/2026-12-17/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261217-winter-citrus-table",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Bringing Winter Citrus to the Table",
+          "titleJa": "冬の食卓に彩りを添える柑橘",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vibrant bowls of seasonal citrus fruits bring a cheerful splash of color to our winter kitchen.",
+              "ja": "旬の柑橘類が盛られた色鮮やかなボウルが、冬のキッチンに明るい彩りを添えてくれます。",
+              "audio": "data/audio/2026-12-17/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Slicing open a fresh grapefruit releases a bright aroma that instantly wakes up the senses.",
+              "ja": "新鮮なグレープフルーツを切り分けると、感覚を心地よく目覚めさせる爽やかな香りが広がります。",
+              "audio": "data/audio/2026-12-17/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I love adding a splash of fresh orange juice to the breakfast table for a gentle morning boost.",
+              "ja": "朝の食卓にしぼりたてのオレンジジュースを添えて、穏やかな活力を得るのがお気に入りです。",
+              "audio": "data/audio/2026-12-17/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These simple seasonal ingredients turn an ordinary morning meal into something truly special.",
+              "ja": "こうした身近な旬の食材が、いつもの朝食を本当に特別なひとときに変えてくれます。",
+              "audio": "data/audio/2026-12-17/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261217-winter-citrus-table",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Comfort of Seasonal Citrus",
+          "titleJa": "季節の柑橘がもたらす豊かな食卓",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As the December chill settles outside, baskets overflowing with ruby red grapefruits and sweet mandarins anchor our kitchen counter.",
+              "ja": "外の寒さが深まる12月、ルビー色のグレープフルーツや甘いみかんで溢れたバスケットが、キッチンカウンターに温もりをもたらします。",
+              "audio": "data/audio/2026-12-17/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Carving into these sun-drenched fruits releases an invigorating fragrance that effortlessly banishes the lingering shadows of dawn.",
+              "ja": "太陽の恵みを受けた果物にナイフを入れると、夜明けの名残を軽やかに吹き払う爽快な香りが立ち上ります。",
+              "audio": "data/audio/2026-12-17/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Incorporating these vibrant flavors into our morning routine provides a quiet, grounding ritual before the busy day begins.",
+              "ja": "こうした鮮やかな味わいを朝の習慣に取り入れることで、忙しい一日が始まる前に心が落ち着く穏やかな時間を過ごせます。",
+              "audio": "data/audio/2026-12-17/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "There is a profound, understated joy in celebrating the earth's seasonal bounty through a simple, unhurried breakfast.",
+              "ja": "気取らないシンプルな朝食を通じて大地の恵みを味わうことに、深く奥ゆかしい喜びを感じます。",
+              "audio": "data/audio/2026-12-17/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261217-senegal-youth-olympics-salaries",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Des travailleurs des JOJ protestent au Sénégal",
+          "titleJa": "セネガルでユース五輪の労働者たちが抗議",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Au Sénégal, des centaines de salariés des Jeux olympiques de la jeunesse réclament leurs salaires.",
+              "ja": "セネガルでは、ユースオリンピックの数百人の従業員たちが給与を求めて声を上げています。",
+              "audio": "data/audio/2026-12-17/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ces employés attendent toujours le paiement de leur travail du mois de novembre.",
+              "ja": "これらの従業員たちは、11月分の給与の支払いを今も待ち続けています。",
+              "audio": "data/audio/2026-12-17/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ils demandent aussi l'argent pour leurs congés et la fin de leur contrat.",
+              "ja": "彼らはまた、休暇手当や契約終了に伴う給付金も求めています。",
+              "audio": "data/audio/2026-12-17/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le comité d'organisation promet de régler ce problème le plus vite possible.",
+              "ja": "組織委員会は、この問題をできるだけ早く解決すると約束しています。",
+              "audio": "data/audio/2026-12-17/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261217-senegal-youth-olympics-salaries",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Colère des salariés des Jeux olympiques de la jeunesse au Sénégal",
+          "titleJa": "セネガルでユース五輪の従業員たちが不満を表明",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un mois après la fin des Jeux olympiques de la jeunesse au Sénégal, plusieurs employés manifestent pour exiger leurs dus.",
+              "ja": "セネガルでのユースオリンピック閉幕から1か月が経ち、複数の従業員が未払い金の支給を求めてデモを行っています。",
+              "audio": "data/audio/2026-12-17/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le comité d'organisation n'a pas encore versé les salaires de novembre ni les indemnités de fin de contrat.",
+              "ja": "組織委員会はまだ11月の給与や契約終了時の手当を支給していません。",
+              "audio": "data/audio/2026-12-17/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les manifestants réclament également le paiement de leurs congés qui n'ont pas été pris pendant l'événement.",
+              "ja": "デモ参加者たちは、大会期間中に取得できなかった休暇の買い取りも要求しています。",
+              "audio": "data/audio/2026-12-17/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Face à cette situation, les responsables ont assuré que ces revendications seraient traitées dans les plus brefs délais.",
+              "ja": "この状況を受け、責任者らはこれらの要求には速やかに対処すると確約しました。",
+              "audio": "data/audio/2026-12-17/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261217-senegal-youth-olympics-salaries",
+          "date": "2026-12-17",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Revendications salariales des agents des JOJ sénégalais",
+          "titleJa": "セネガルユース五輪スタッフによる給与未払いに関する要求運動",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261216-au-s%C3%A9n%C3%A9gal-des-travailleurs-des-joj-protestent-pour-d%C3%A9noncer-des-salaires-impay%C3%A9s",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Quelques semaines après la clôture des Jeux olympiques de la jeunesse, des centaines de collaborateurs sénégalais haussent le ton pour exiger le versement de leurs émoluments.",
+              "ja": "ユースオリンピックの閉幕から数週間が経ち、数百人のセネガル人スタッフたちが、給与の支払いを求めて声を大にしています。",
+              "audio": "data/audio/2026-12-17/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ces travailleurs affiliés au comité d'organisation déplorent de ne pas avoir perçu leur salaire de novembre ainsi que leurs primes de fin de mission.",
+              "ja": "組織委員会に所属するこれらの労働者たちは、11月分の給与や業務終了手当がいまだに支給されていないことを嘆いています。",
+              "audio": "data/audio/2026-12-17/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le mouvement de contestation met en lumière des retards persistants concernant la compensation des congés non pris par le personnel.",
+              "ja": "この抗議運動は、スタッフが消化できなかった休暇の補償に関する根深い遅延を浮き彫りにしています。",
+              "audio": "data/audio/2026-12-17/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Tandis que la tension monte, la direction s'est engagée à examiner l'ensemble de ces doléances avec la diligence requise.",
+              "ja": "緊張が高まる中、経営陣は必要な迅速さをもってこれらの一連の苦情に対応すると約束しました。",
+              "audio": "data/audio/2026-12-17/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261217-handwritten-notebook-habit",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Les petits mots du carnet",
+          "titleJa": "手帳の小さなメモ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Chaque matin, j'écris mes pensées dans un petit carnet.",
+              "ja": "毎朝、私は小さなノートに自分の考えを書き留めます。",
+              "audio": "data/audio/2026-12-17/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le papier garde la trace de mes idées et de mes rêves.",
+              "ja": "紙の上には、私のアイデアや夢の足跡が残ります。",
+              "audio": "data/audio/2026-12-17/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "J'aime poser mon stylo sur la page blanche avec calme.",
+              "ja": "白いページの上に落ち着いてペンを滑らせるのが好きです。",
+              "audio": "data/audio/2026-12-17/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce simple geste donne de la douceur à ma journée.",
+              "ja": "この単純な仕草が、一日に優しさを与えてくれます。",
+              "audio": "data/audio/2026-12-17/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261217-handwritten-notebook-habit",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Confidences sur le papier",
+          "titleJa": "紙の上のつぶやき",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dans le silence de l'aube, j'ouvre mon carnet pour y consigner mes observations quotidiennes.",
+              "ja": "夜明けの静寂の中、日々の気づきを記録するために私はノートを開きます。",
+              "audio": "data/audio/2026-12-17/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le contact de l'encre sur le papier crée un lien intime que les écrans ne peuvent remplacer.",
+              "ja": "紙の上のインクの感触は、画面には代えられない親密な絆を生み出します。",
+              "audio": "data/audio/2026-12-17/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Capturer une lumière d'hiver ou un détail fugace aide à ralentir le rythme du temps.",
+              "ja": "冬の光や移ろう細部をとらえることは、時の流れをゆっくりにする助けとなります。",
+              "audio": "data/audio/2026-12-17/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette habitude discrète devient un précieux repère au milieu du tumulte de la ville.",
+              "ja": "この控えめな習慣は、都会の喧騒の中でかけがえのない目印となります。",
+              "audio": "data/audio/2026-12-17/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261217-handwritten-notebook-habit",
+          "date": "2026-12-17",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art suspendu du carnet de notes",
+          "titleJa": "手帳が紡ぐ、宙吊りにされた芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Saisissant la plume avant que l'agitation urbaine ne reprenne ses droits, je confie au papier mes fulgurances matinales.",
+              "ja": "都会の喧騒が再び始まる前にペンを握り、私は朝のひらめきを紙に委ねます。",
+              "audio": "data/audio/2026-12-17/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "L'écriture manuscrite, en ralentissant le flux de la pensée, offre un espace de recueillement salutaire face à l'immédiateté numérique.",
+              "ja": "手書きという行為は思考の流れを緩やかにし、デジタル社会の即時性に向き合うための健やかな内省の空間をもたらします。",
+              "audio": "data/audio/2026-12-17/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Qu'il s'agisse d'esquisser une phrase entendue ou de fixer la nuance d'un ciel gris, chaque note constitue une ancre pour l'esprit.",
+              "ja": "耳にしたフレーズのスケッチであれ、灰色の空のニュアンスの定着であれ、すべてのメモが精神の錨となります。",
+              "audio": "data/audio/2026-12-17/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel intime façonne une cartographie intérieure où se révèlent les trésors cachés de l'existence ordinaire.",
+              "ja": "この密やかな儀式は、日々の暮らしの隠された宝物が姿を現す内なる地図を描き出します。",
+              "audio": "data/audio/2026-12-17/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
