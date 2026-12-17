@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T06:32:41+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261218-sara-duterte-ousted",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Sara Duterte is removed from office",
+          "titleJa": "サラ・ドゥテルテ氏が副大統領を解任されました",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Sara Duterte is the vice-president of the Philippines.",
+              "ja": "サラ・ドゥテルテ氏はフィリピンの副大統領です。",
+              "audio": "data/audio/2026-12-18/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The Senate found her guilty of having unexplained money.",
+              "ja": "上院は彼女に対し、説明のつかない資産があるとして有罪を言い渡しました。",
+              "audio": "data/audio/2026-12-18/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "She was removed from her high position.",
+              "ja": "彼女はその高い役職から解任されました。",
+              "audio": "data/audio/2026-12-18/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Now she cannot work in politics anymore.",
+              "ja": "これで彼女は二度と政治活動ができなくなりました。",
+              "audio": "data/audio/2026-12-18/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261218-sara-duterte-ousted",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Philippines Vice-President Sara Duterte Ousted",
+          "titleJa": "フィリピンのサラ・ドゥテルテ副大統領が失職",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The Philippine Senate has convicted Vice-President Sara Duterte during her impeachment trial.",
+              "ja": "フィリピン上院は弾劾裁判において、サラ・ドゥテルテ副大統領に有罪判決を下しました。",
+              "audio": "data/audio/2026-12-18/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Lawmakers found the forty-eight-year-old leader guilty of holding unexplained wealth.",
+              "ja": "議員らは、この48歳の指導者が説明のつかない資産を保有していたことで有罪だと判断しました。",
+              "audio": "data/audio/2026-12-18/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "As a result of this historic ruling, she has been officially removed from office.",
+              "ja": "この歴史的な判決の結果、彼女は正式に職を解かれました。",
+              "audio": "data/audio/2026-12-18/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Furthermore, the court banned her from holding any future political positions.",
+              "ja": "さらに、裁判所は彼女が将来いかなる政治的地位に就くことも禁止しました。",
+              "audio": "data/audio/2026-12-18/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261218-sara-duterte-ousted",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Sara Duterte Convicted and Banned from Politics",
+          "titleJa": "サラ・ドゥテルテ氏に有罪判決、政治活動が永久禁止に",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "In a dramatic political development, the Philippine Senate impeachment court convicted Vice-President Sara Duterte.",
+              "ja": "劇的な政治的展開の中で、フィリピン上院の弾劾裁判所はサラ・ドゥテルテ副大統領に有罪判決を下しました。",
+              "audio": "data/audio/2026-12-18/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The forty-eight-year-old official faced severe scrutiny over substantial assets that lacked transparent justification.",
+              "ja": "48歳の本人は、明確な正当性の裏付けがない巨額の資産をめぐり、厳しい追及を受けていました。",
+              "audio": "data/audio/2026-12-18/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Consequently, the tribunal stripped her of the vice-presidency and barred her from seeking public office permanently.",
+              "ja": "その結果、法廷は彼女から副大統領の座を剥奪し、公職への立候補を永久に禁止しました。",
+              "audio": "data/audio/2026-12-18/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This unprecedented ruling effectively concludes a turbulent chapter for the nation's leadership.",
+              "ja": "この前例のない判決により、国の指導部における激動の章が事実上の幕を閉じました。",
+              "audio": "data/audio/2026-12-18/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261218-winter-park-stroll",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Walk in the Winter Park",
+          "titleJa": "冬の公園の散歩",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I like to take a quiet morning walk in the local park.",
+              "ja": "地元の公園を静かに朝の散歩をするのが好きです。",
+              "audio": "data/audio/2026-12-18/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The trees have no leaves and the air is very cold.",
+              "ja": "木々に葉はなく、空気はとても冷たいです。",
+              "audio": "data/audio/2026-12-18/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I wear a warm scarf and hold a hot cup of tea.",
+              "ja": "暖かいマフラーを巻き、温かいお茶の入ったカップを手に持ちます。",
+              "audio": "data/audio/2026-12-18/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This peaceful walk makes me feel happy and ready for the day.",
+              "ja": "この穏やかな散歩のおかげで、気分が明るくなり、一日の準備が整います。",
+              "audio": "data/audio/2026-12-18/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261218-winter-park-stroll",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Calm in the Neighborhood Park",
+          "titleJa": "近所の公園で見つける静けさ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping outside for a morning stroll through the neighborhood park is my favorite winter routine.",
+              "ja": "近所の公園を巡る朝の散歩に繰り出すことは、私のお気に入りの冬のルーティンです。",
+              "audio": "data/audio/2026-12-18/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Crisp morning air fills my lungs while frosted grass crunches softly beneath my boots.",
+              "ja": "引き締まった朝の空気が胸を満たし、霜がついた芝生がブーツの下で心地よく音を立てます。",
+              "audio": "data/audio/2026-12-18/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Friendly neighbors greet each other from a distance with warm smiles and steaming travel mugs.",
+              "ja": "親しみやすい近所の人々が、温かい笑顔と湯気の立つマグカップを手に、遠くから挨拶を交わします。",
+              "audio": "data/audio/2026-12-18/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet moments outdoors offer a gentle pause before the busy day begins.",
+              "ja": "屋外でのこうした静かなひとときは、忙しい一日が始まる前に穏やかな休息を与えてくれます。",
+              "audio": "data/audio/2026-12-18/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261218-winter-park-stroll",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Embracing the Quiet Rhythm of Winter Strolls",
+          "titleJa": "冬の散歩がもたらす静かなリズムを味わう",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "There is a distinct, restorative charm to wandering through a neighborhood park during the stillness of a winter morning.",
+              "ja": "冬の朝の静けさの中、近所の公園をあてもなく歩くことには、格別で心身を癒やしてくれる魅力があります。",
+              "audio": "data/audio/2026-12-18/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Bare branches trace intricate patterns against the pale sky, framing a landscape stripped of its autumn colors.",
+              "ja": "葉を落とした枝々が淡い空に複雑な模様を描き出し、秋の色合いを脱ぎ捨てた風景を縁取っています。",
+              "audio": "data/audio/2026-12-18/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Wrapped in a thick woolen coat, I savor the rhythmic crunch of frost underfoot and the bracing chill on my face.",
+              "ja": "厚手のウールのコートに身を包み、足元で霜が砕ける規則正しい音と、顔を撫でる引き締まった寒さを味わいます。",
+              "audio": "data/audio/2026-12-18/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such mindful walks ground my thoughts, offering a tranquil sanctuary amid the hurried pace of daily life.",
+              "ja": "こうした丁寧な散歩は私の思考を地に足の着いたものにし、日々の慌ただしい暮らしの中に穏やかな隠れ家を提供してくれます。",
+              "audio": "data/audio/2026-12-18/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261218-uk-house-of-lords-reform",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La reforme de la Chambre des lords",
+          "titleJa": "イギリス貴族院の改革",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Premier ministre britannique veut changer la Chambre des lords.",
+              "ja": "イギリスの首相は貴族院を変えたいと考えています。",
+              "audio": "data/audio/2026-12-18/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il annonce jeudi son plan pour remplacer cette chambre haute.",
+              "ja": "木曜日、彼はこの上院を置き換える計画を発表しました。",
+              "audio": "data/audio/2026-12-18/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le nouveau Parlement aura un Senat choisi par les electeurs.",
+              "ja": "新しい議会には有権者に選ばれた上院が置かれます。",
+              "audio": "data/audio/2026-12-18/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette decision marque une etape importante dans l'histoire politique.",
+              "ja": "この決定は政治史において重要な節目となります。",
+              "audio": "data/audio/2026-12-18/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261218-uk-house-of-lords-reform",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le projet d'abolition de la Chambre des lords",
+          "titleJa": "貴族院廃止に向けた計画",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le chef du gouvernement britannique a exprime son intention de supprimer la celebre Chambre des lords.",
+              "ja": "イギリスの政府首脳は、有名な貴族院を廃止する意向を表明しました。",
+              "audio": "data/audio/2026-12-18/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il souhaite substituer a cette institution historique un Senat directement elu par les citoyens.",
+              "ja": "彼はこの歴史的な機関を、市民によって直接選出される上院に置き換えたいと考えています。",
+              "audio": "data/audio/2026-12-18/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette annonce constitue l'epilogue de plusieurs decennies de debats constitutionnels au Royaume-Uni.",
+              "ja": "この発表は、イギリスにおける数十年におよぶ憲法論争の結末をなすものです。",
+              "audio": "data/audio/2026-12-18/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "L'objectif est de moderniser le systeme parlementaire pour le rendre plus democratique.",
+              "ja": "その目的は、議会制度をより民主的なものへと近代化することです。",
+              "audio": "data/audio/2026-12-18/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261218-uk-house-of-lords-reform",
+          "date": "2026-12-18",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Vers la fin de la Chambre des lords au Royaume-Uni",
+          "titleJa": "イギリスにおける貴族院の終焉に向けて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/ce-qu-il-faut-savoir-sur-chambre-lords-premier-ministre-britannique-veut-abolir",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Premier ministre britannique a survolte le paysage politique en revelant son ambition d'abolir la venerable Chambre des lords.",
+              "ja": "イギリス首相は、由緒ある貴族院を廃止する野望を明らかにし、政治情勢を大いに沸かせました。",
+              "audio": "data/audio/2026-12-18/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En proposant de substituer a cette assemblee non elue un Senat issu du suffrage universel, il entend parachever des reformes engagees depuis longtemps.",
+              "ja": "選挙で選ばれないこの議会に代えて普遍的参政権に基づく上院を据えることを提案することで、彼は長年進められてきた改革を完遂しようとしています。",
+              "audio": "data/audio/2026-12-18/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette initiative audacieuse vient couronner des decennies de contestation visant a elaguer les privileges hereditaires de l'autorite legislative.",
+              "ja": "この大胆な主導権は、立法権における世襲特権の削減を目指した数十年にわたる異議申し立てに一つの区切りをつけるものです。",
+              "audio": "data/audio/2026-12-18/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S'il parvient a ses fins, c'est toute l'architecture constitutionnelle britannique qui se trouvera profoundement restructuree.",
+              "ja": "もし彼がその目的を達成すれば、イギリスの憲法構造のすべてが根本的に再構築されることになるでしょう。",
+              "audio": "data/audio/2026-12-18/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261218-tidy-desk-stationery",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un bureau bien ordonné",
+          "titleJa": "すっきりと片付いたデスク",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin commence par un bureau bien rangé.",
+              "ja": "朝は綺麗に片付けられた机の上から始まります。",
+              "audio": "data/audio/2026-12-18/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je range mes papiers dans une jolie boîte bleue.",
+              "ja": "お気に入りの青い箱に書類を整理してしまいます。",
+              "audio": "data/audio/2026-12-18/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je choisis un beau carnet pour écrire mes projets.",
+              "ja": "私の計画を書き留めるために、素敵なノートを選びます。",
+              "audio": "data/audio/2026-12-18/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Un stylo élégant rend l'écriture beaucoup plus agréable.",
+              "ja": "洗練された1本のペンが、書く時間をとても心地よいものにしてくれます。",
+              "audio": "data/audio/2026-12-18/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261218-tidy-desk-stationery",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "L'art du rangement et le choix des carnets",
+          "titleJa": "片付けの美学とノート選び",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Purifier son espace de travail chaque matin favorise la clarté de l'esprit.",
+              "ja": "毎朝の作業スペースを浄化することは、思考の明晰さを育んでくれます。",
+              "audio": "data/audio/2026-12-18/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "J'aime trier mes carnets selon leurs couleurs et leurs textures de papier.",
+              "ja": "私は色や紙の質感ごとにノートを分類するのが好きです。",
+              "audio": "data/audio/2026-12-18/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sélectionner un stylo à plume fluide transforme chaque note en un moment de plaisir.",
+              "ja": "滑らかな万年筆を選ぶことで、どんなメモ書きも心地よい瞬間に変わります。",
+              "audio": "data/audio/2026-12-18/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite routine matinale insuffle une belle sérénité dans le reste de la journée.",
+              "ja": "このささやかな朝のルーティンが、一日の残りの時間に美しい静けさを吹き込んでくれます。",
+              "audio": "data/audio/2026-12-18/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261218-tidy-desk-stationery",
+          "date": "2026-12-18",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'éloge de la papeterie et de l'épure quotidienne",
+          "titleJa": "文房具と日々の洗練がもたらす賛歌",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dissiper le désordre environnant dès l'aube constitue un rituel propice à la contemplation.",
+              "ja": "夜明けとともに周囲の混乱を払拭することは、内省に適した儀式となります。",
+              "audio": "data/audio/2026-12-18/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le choix méticuleux d'un carnet aux pages de velours invite irrésistiblement à la confidence.",
+              "ja": "ベルベットのようなページを持つノートを細心に選ぶ行為は、心の内を吐露せずにはいられなくさせます。",
+              "audio": "data/audio/2026-12-18/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En glissant une encre délicate sur le papier, la pensée s'affranchit de toute agitation superflue.",
+              "ja": "上質なインクを紙の上滑らせるとき、思考は不要なざわめきから解放されていきます。",
+              "audio": "data/audio/2026-12-18/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette ascèse quotidienne, centrée sur de beaux objets, insuffle une poésie durable à l'existence.",
+              "ja": "美しい道具に焦点を当てたこの日々のストイシズムは、暮らしに持続する詩情をもたらしてくれます。",
+              "audio": "data/audio/2026-12-18/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
