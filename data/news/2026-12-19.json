@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T06:29:07+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261219-crimea-bridge-strike",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Bridge to Crimea Was Attacked",
+          "titleJa": "クリミアへ架かる橋が攻撃される",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A big bridge connecting Russia to Crimea was attacked recently.",
+              "ja": "ロシアとクリミアをつなぐ大きな橋が先日攻撃を受けました。",
+              "audio": "data/audio/2026-12-19/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Russian officials said that Ukraine hit the bridge with weapons.",
+              "ja": "ロシア当局は、ウクライナが兵器で橋を攻撃したと発表しました。",
+              "audio": "data/audio/2026-12-19/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Train services had to stop for a while after the strike.",
+              "ja": "この攻撃の後、電車の運行が一時的に見合わせとなりました。",
+              "audio": "data/audio/2026-12-19/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "People do not know the full damage to the bridge yet.",
+              "ja": "橋への被害の全容は、まだはっきりとは分かっていません。",
+              "audio": "data/audio/2026-12-19/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261219-crimea-bridge-strike",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Russia Reports Attack on Key Bridge to Crimea",
+          "titleJa": "ロシア、クリミアへ通じる重要拠点の橋への攻撃を報告",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russian officials announced that a vital bridge linking Russia to Crimea was hit by Ukraine.",
+              "ja": "ロシア当局は、ロシア本土とクリミアを結ぶ極めて重要な橋がウクライナの攻撃を受けたと発表しました。",
+              "audio": "data/audio/2026-12-19/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Due to the strike, railway authorities decided to suspend all train services temporarily.",
+              "ja": "攻撃を受けて、鉄道当局は一時的にすべての列車運行を取りやめる措置をとりました。",
+              "audio": "data/audio/2026-12-19/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Officials are now checking the structure to see how much damage was caused.",
+              "ja": "被害の規模がどれほどのものかを把握するため、関係者が構造物の点検を進めています。",
+              "audio": "data/audio/2026-12-19/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This crucial bridge has been targeted multiple times since the conflict began.",
+              "ja": "この要となる橋は、紛争が始まって以来これまでに何度も標的とされてきました。",
+              "audio": "data/audio/2026-12-19/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261219-crimea-bridge-strike",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Strategic Crimean Bridge Struck in Ukrainian Attack, Russia Says",
+          "titleJa": "ロシア本土とクリミアを結ぶ要衝の橋がウクライナの攻撃を受ける、ロシア側が発表",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russia has reported that Ukrainian forces launched a fresh strike against the strategic bridge connecting mainland Russia to Crimea.",
+              "ja": "ロシア本土とクリミア半島を結ぶ戦略的に極めて重要な橋に対し、ウクライナ軍が新たな攻撃を行ったとロシア側が発表しました。",
+              "audio": "data/audio/2026-12-19/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "In response to the incident, Russia's transport ministry temporarily halted all train operations across the vital transport link.",
+              "ja": "事態を受け、ロシア運輸省はこの重要な交通路を行き交うすべての列車運行を一時停止しました。",
+              "audio": "data/audio/2026-12-19/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Although emergency teams were immediately dispatched, the full extent of the structural damage remains unclear for now.",
+              "ja": "直ちに緊急対応チームが派遣されたものの、構造上の被害規模の全容は現時点では依然として不透明なままです。",
+              "audio": "data/audio/2026-12-19/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Serving as a critical supply route and a powerful symbol, the bridge has repeatedly faced disruption throughout the ongoing conflict.",
+              "ja": "重要な補給路であり象徴的な建造物でもあるこの橋は、長引く紛争の中で度々寸断に見舞われてきました。",
+              "audio": "data/audio/2026-12-19/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261219-evening-wind-down-routine",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Cozy Night Routine",
+          "titleJa": "心地よい夜のルーティン",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Night is a great time to slow down after a long day.",
+              "ja": "夜は、長い一日のあとにゆっくりとペースを落とす絶好の時間です。",
+              "audio": "data/audio/2026-12-19/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to turn off bright lights in my living room.",
+              "ja": "私はリビングの明るい照明を消すのが好きです。",
+              "audio": "data/audio/2026-12-19/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Drinking warm herbal tea helps my body to relax completely.",
+              "ja": "温かいハーブティーを飲むと、体がすっかりリラックスします。",
+              "audio": "data/audio/2026-12-19/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Good sleep gives me energy for a happy morning.",
+              "ja": "質の良い睡眠は、楽しい朝を迎えるためのエネルギーをくれます。",
+              "audio": "data/audio/2026-12-19/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261219-evening-wind-down-routine",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Unwinding Before Bedtime",
+          "titleJa": "就寝前のくつろぎの時間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Creating a peaceful evening routine is essential for getting a truly restful night.",
+              "ja": "穏やかな夜のルーティンを作ることは、本当に安らかな夜を送るために欠かせません。",
+              "audio": "data/audio/2026-12-19/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I usually dim the warm lamps and put away my phone an hour before sleep.",
+              "ja": "私は普段、眠る1時間前に温かみのあるランプを暗くし、スマートフォンを片付けます。",
+              "audio": "data/audio/2026-12-19/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sipping a mug of chamomile tea while reading a gentle book feels wonderful.",
+              "ja": "優しい本を読みながらカモミールティーをすするのは、とても素晴らしい心地がします。",
+              "audio": "data/audio/2026-12-19/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This quiet ritual helps me transition smoothly from a busy day to a deep sleep.",
+              "ja": "この静かな儀式のおかげで、忙しい一日から深い眠りへとスムーズに移行できます。",
+              "audio": "data/audio/2026-12-19/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261219-evening-wind-down-routine",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Evening Decompression",
+          "titleJa": "夜のデコンプレッション（緊張緩和）の技術",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Establishing a mindful evening transition is paramount for shedding the accumulated stress of the day.",
+              "ja": "マインドフルな夜の切り替えを確立することは、一日のうちに蓄積したストレスを発散させるために極めて重要です。",
+              "audio": "data/audio/2026-12-19/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By replacing digital screens with ambient lighting and soft acoustic music, the mind begins to naturally unwind.",
+              "ja": "デジタル画面を間接照明や柔らかなアコースティック音楽に替えることで、心は自然とリラックスモードに入っていきます。",
+              "audio": "data/audio/2026-12-19/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Indulging in a warm cup of herbal infusion acts as a comforting anchor, signaling to the body that it is safe to let go.",
+              "ja": "温かいハーブティーを味わうことは心地よいアンカーとなり、もう気を緩めて大丈夫だと体に合図を送ってくれます。",
+              "audio": "data/audio/2026-12-19/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, this deliberate pause fosters the restorative slumber needed to greet tomorrow with renewed clarity.",
+              "ja": "最終的に、この意図的な立ち止まりが、新たな明晰さを持って明日を迎えるために必要な回復力のある眠りを育むのです。",
+              "audio": "data/audio/2026-12-19/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261219-epstein-victims-lawsuit",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Les victimes d'Epstein peuvent poursuivre la justice",
+          "titleJa": "エプスタイン事件の被害者が司法省を提訴可能に",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Congrès américain a adopté une nouvelle loi sur la transparence jeudi.",
+              "ja": "米議会は木曜日、新しい透明性法を可決しました。",
+              "audio": "data/audio/2026-12-19/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette loi aide les victimes de Jeffrey Epstein à chercher justice.",
+              "ja": "この法律は、ジェフリー・エプスタインの被害者が正義を求めるのを助けます。",
+              "audio": "data/audio/2026-12-19/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Elles peuvent attaquer le ministère si le dossier reste caché.",
+              "ja": "調査記録が隠された場合、彼女たちは省を訴えることができます。",
+              "audio": "data/audio/2026-12-19/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Deux plaintes ont déjà été déposées contre le ministre vendredi.",
+              "ja": "金曜日にはすでに、大臣に対して2件の訴えが提起されました。",
+              "audio": "data/audio/2026-12-19/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261219-epstein-victims-lawsuit",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Affaire Epstein : recours possible contre le ministère de la Justice",
+          "titleJa": "エプスタイン事件：司法省に対する法的措置が可能に",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Une loi adoptée jeudi par le Congrès américain offre de nouveaux droits aux victimes de Jeffrey Epstein.",
+              "ja": "米議会によって木曜日に可決された法律は、ジェフリー・エプスタインの被害者たちに新たな権利を与えている。",
+              "audio": "data/audio/2026-12-19/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Désormais, elles ont la possibilité de poursuivre le ministère de la Justice en cas de dissimulation des dossiers.",
+              "ja": "今後、彼女たちは記録が隠蔽された場合に司法省を訴えることが可能となる。",
+              "audio": "data/audio/2026-12-19/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette mesure vise à garantir une transparence totale sur cette sombre affaire.",
+              "ja": "この措置は、この暗い事件に関する完全な透明性を保証することを目的としている。",
+              "audio": "data/audio/2026-12-19/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Vendredi, deux premières plaintes ont été formellement déposées contre le ministère et son dirigeant.",
+              "ja": "金曜日、同省とその最高責任者に対して最初の2件の訴訟が正式に提起された。",
+              "audio": "data/audio/2026-12-19/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261219-epstein-victims-lawsuit",
+          "date": "2026-12-19",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Nouvelles poursuites dans l'affaire Epstein visant le ministère de la Justice",
+          "titleJa": "司法省を標的としたエプスタイン事件における新たな法的訴追",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261218-affaire-epstein-victimes-peuvent-d%C3%A9sormais-poursuivre-minist%C3%A8re-justice-%C3%A9tats-unis",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Promulguée à la suite d'un vote du Congrès, la nouvelle législation sur la transparence confère aux victimes d'Epstein le droit d'actionner en justice le ministère.",
+              "ja": "議会の投票を受けて制定された新しい透明性法は、エプスタインの被害者たちに司法省を提訴する権利を授けている。",
+              "audio": "data/audio/2026-12-19/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce dispositif juridique s'applique particulièrement si l'institution entrave la publication intégrale du dossier d'enquête.",
+              "ja": "この法的仕組みは、機関が調査記録の完全な公表を妨げた場合に特に適用される。",
+              "audio": "data/audio/2026-12-19/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Tirant profit de cette disposition inédite, deux requêtes distinctes ont été enregistrées dès vendredi à l'encontre de l'administration.",
+              "ja": "この前例のない規定を活用し、金曜日にはすでに政権に対する2件の別個の申し立てが登録された。",
+              "audio": "data/audio/2026-12-19/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces actions ciblent non seulement l'institution ministérielle, mais également le ministre de la Justice lui-même.",
+              "ja": "これらの法的手続きは、省庁という組織だけでなく、司法省大臣本人をも標的にしている。",
+              "audio": "data/audio/2026-12-19/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261219-local-life-discovery",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La vie des autres",
+          "titleJa": "人々の暮らし",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Pendant mon voyage à Lyon, j'ai aimé observer la vie quotidienne des habitants.",
+              "ja": "リヨンへの旅行中、私は住民たちの日常を観察するのが好きでした。",
+              "audio": "data/audio/2026-12-19/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dans un petit café du quartier, j'ai commandé un café au lait simple.",
+              "ja": "地区の小さなカフェで、私はシンプルなカフェオレを注文しました。",
+              "audio": "data/audio/2026-12-19/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le boulanger m'a souri en me donnant une baguette encore chaude.",
+              "ja": "パン職人はまだ温かいバゲットを私に手渡しながら微笑みました。",
+              "audio": "data/audio/2026-12-19/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces petits moments m'ont fait sentir vraiment proche de la ville.",
+              "ja": "これの小さな瞬間のおかげで、街が本当に身近に感じられました。",
+              "audio": "data/audio/2026-12-19/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261219-local-life-discovery",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Au cœur du quotidien",
+          "titleJa": "日常の心臓部にて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En flânant dans les rues de Bordeaux, j'ai préféré m'éloigner des grands axes touristiques.",
+              "ja": "ボルドーの街をぶらぶら歩きながら、私は主要な観光地から離れることを好みました。",
+              "audio": "data/audio/2026-12-19/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sur une place tranquille, un vieil homme lisait son journal sur un banc en bois.",
+              "ja": "静かな広場で、老人が木製のベンチで新聞を読んでいました。",
+              "audio": "data/audio/2026-12-19/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le rythme paisible des passants révélait le véritable visage de la cité.",
+              "ja": "行き交う人々の穏やかなテンポが、街の本当の横顔を明かしていました。",
+              "audio": "data/audio/2026-12-19/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces instants volés offrent une connexion intime avec l'âme des lieux.",
+              "ja": "こうした盗まれたような一瞬が、その場所の魂と親密なつながりをもたらしてくれます。",
+              "audio": "data/audio/2026-12-19/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261219-local-life-discovery",
+          "date": "2026-12-19",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'empreinte du quotidien",
+          "titleJa": "日常の足跡",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Voyager ne consiste pas seulement à contempler des monuments, mais à effleurer l'existence d'autrui.",
+              "ja": "旅とは単にモニュメントを眺めることではなく、他者の存在にそっと触れることである。",
+              "audio": "data/audio/2026-12-19/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En m'attardant sur le seuil d'une épicerie de quartier, j'ai saisi la poésie de l'ordinaire.",
+              "ja": "街の食料品の店の敷居に長居しながら、私は日常のなかに潜む詩情を捉えた。",
+              "audio": "data/audio/2026-12-19/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque geste machinal des habitants compose une fresque vivante que les guides ignorent.",
+              "ja": "住民たちの機械的な仕草一つひとつが、ガイドブックが無視する生き生きとしたフレスコ画を織りなす。",
+              "audio": "data/audio/2026-12-19/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "C'est dans cette discrète communion que réside la véritable découverte d'un territoire.",
+              "ja": "まさにこの控えめな共感の中にこそ、土地の真の発見が宿っているのである。",
+              "audio": "data/audio/2026-12-19/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
