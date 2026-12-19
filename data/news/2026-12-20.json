@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T06:25:43+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261220-romania-cargo-ships-attack",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Romania Accuses Russia of Ship Attacks",
+          "titleJa": "ルーマニア、ロシアによる船舶攻撃を非難",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Romania says Russia attacked three cargo ships near its waters.",
+              "ja": "ルーマニアは、ロシアが自国の領海近くで3隻の貨物船を攻撃したと発表しました。",
+              "audio": "data/audio/2026-12-20/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "These ships were carrying food and goods across the sea.",
+              "ja": "これらの船舶は海上を食料や貨物を運んでいました。",
+              "audio": "data/audio/2026-12-20/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Europe is very worried about these new security problems.",
+              "ja": "ヨーロッパでは、こうした新たな安全保障上の問題について懸念が強まっています。",
+              "audio": "data/audio/2026-12-20/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Many countries want to protect Ukraine and stop the attacks.",
+              "ja": "多くの国々がウクライナを支援し、攻撃を阻止したいと考えています。",
+              "audio": "data/audio/2026-12-20/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261220-romania-cargo-ships-attack",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Tensions Rise After Cargo Ships Attacked Near Nato Waters",
+          "titleJa": "NATO加盟国水域近くでの貨物船攻撃を受け、緊張が高まる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Romania has formally accused Russia of targeting three cargo ships inside its territorial waters.",
+              "ja": "ルーマニアは、ロシアが領海内で3隻の貨物船を標的にしたと正式に非難しました。",
+              "audio": "data/audio/2026-12-20/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The incident has caused deep concern among European nations supporting Ukraine in the ongoing war.",
+              "ja": "この事件は、継続中の戦争でウクライナを支持する欧州諸国の間で深い懸念を引き起こしています。",
+              "audio": "data/audio/2026-12-20/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Security officials are carefully monitoring these aggressive actions taken close to the alliance borders.",
+              "ja": "治安当局者らは、同盟国の国境近くで行われたこうした攻撃的な行動を注意深く監視しています。",
+              "audio": "data/audio/2026-12-20/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Leaders across the region are discussing ways to maintain safe navigation and trade routes.",
+              "ja": "この地域の指導者たちは、安全な航行と貿易ルートを維持する方法について協議を行っています。",
+              "audio": "data/audio/2026-12-20/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261220-romania-cargo-ships-attack",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Romania Condemns Russian Aggression Following Black Sea Ship Attacks",
+          "titleJa": "黒海での船舶攻撃を受け、ルーマニアがロシアの侵略行為を非難",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Romania has lodged strong protests against Moscow after three commercial cargo ships were reportedly attacked within its sovereign waters.",
+              "ja": "ルーマニアは、3隻の商用貨物船が同国主権下の水域内で攻撃されたと報じられたことを受け、モスクワに対して強い抗議を申し立てました。",
+              "audio": "data/audio/2026-12-20/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This alarming escalation has amplified widespread anxieties across Europe regarding deliberate provocations against nations backing Ukraine.",
+              "ja": "この憂慮すべき事態の激化により、ウクライナを支援する国々に対する意図的な挑発行為について、ヨーロッパ全体の不安が一層高まっています。",
+              "audio": "data/audio/2026-12-20/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Defense analysts warn that such hostile maneuvers near allied borders pose a significant threat to regional maritime security.",
+              "ja": "防衛アナリストらは、同盟国国境付近でのこのような敵対的機動は地域の海上安全保障に重大な脅威をもたらすと警告しています。",
+              "audio": "data/audio/2026-12-20/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "International diplomats are now urgently coordinating diplomatic responses to deter further maritime infringements and protect critical supply chains.",
+              "ja": "国際的な外交官たちは現在、さらなる海上の権利侵害を抑止し重要なサプライチェーンを保護するため、外交的対応の調整を急いでいます。",
+              "audio": "data/audio/2026-12-20/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261220-winter-reading-nook",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Quiet Corner for Reading",
+          "titleJa": "読書のための静かなコーナー",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter days are great for reading books at home.",
+              "ja": "冬の日は家で本を読むのにぴったりです。",
+              "audio": "data/audio/2026-12-20/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I sit by the window with a warm blanket.",
+              "ja": "温かいブランケットをかけて窓辺に座ります。",
+              "audio": "data/audio/2026-12-20/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "My cat sleeps softly on my lap all afternoon.",
+              "ja": "私の猫が午後中ずっとひざの上で穏やかに眠っています。",
+              "audio": "data/audio/2026-12-20/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Every page takes me to a wonderful new world.",
+              "ja": "ページをめくるたびに、素晴らしい新しい世界へと連れていかれます。",
+              "audio": "data/audio/2026-12-20/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261220-winter-reading-nook",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Peace in a Good Book",
+          "titleJa": "良書の中で見つける安らぎ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "When the cold wind blows outside, my favorite corner indoors becomes my sanctuary.",
+              "ja": "外で冷たい風が吹くとき、家の中のお気に入りの一角が私にとっての安息の地になります。",
+              "audio": "data/audio/2026-12-20/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Wrapped in a soft wool blanket, I hold a steaming mug of spiced tea.",
+              "ja": "柔らかいウールのブランケットに包まれながら、湯気の立つスパイスティーのマグカップを手に持ちます。",
+              "audio": "data/audio/2026-12-20/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Turning the pages of a beloved novel makes the afternoon hours slip away unnoticed.",
+              "ja": "お気に入りの小説のページをめくっていると、午後の時間が気づかないうちに過ぎ去っていきます。",
+              "audio": "data/audio/2026-12-20/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet moments offer a gentle pause from the rushing world outside.",
+              "ja": "こうした静かな時間は、外の慌ただしい世界から優しく離れるひとときを与えてくれます。",
+              "audio": "data/audio/2026-12-20/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261220-winter-reading-nook",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Winter Reading",
+          "titleJa": "冬の読書という贅沢",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As the December frost traces delicate patterns on the glass, my personal reading nook transforms into a haven of warmth.",
+              "ja": "12月の霜が窓ガラスに繊細な模様を描くころ、私だけの読書スペースは温もりの隠れ家へと姿を変えます。",
+              "audio": "data/audio/2026-12-20/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "With a heavy volume resting on my lap and the amber glow of a reading lamp, the outside chill entirely fades from mind.",
+              "ja": "ひざの上に重厚な本を置き、読書灯の琥珀色の光に包まれていると、外の寒さはすっかり忘れてしまいます。",
+              "audio": "data/audio/2026-12-20/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Immersed in deeply crafted prose, I find that literature possesses a unique capacity to anchor us during the darkest months.",
+              "ja": "緻密に紡がれた散文に没頭するうちに、文学には最も日の短い季節の中でも私たちをしっかりと支えてくれる特別な力があることに気づかされます。",
+              "audio": "data/audio/2026-12-20/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such tranquil interludes remind us that slowing down to absorb a compelling story is one of life's simplest yet greatest luxuries.",
+              "ja": "そのような穏やかな合間こそが、歩みを緩めて心惹かれる物語に浸ることが人生において最もシンプルでありながら最大の贅沢の一つなのだと思い出させてくれます。",
+              "audio": "data/audio/2026-12-20/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261220-g20-ginette-kolinka-israel",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "L'actualité internationale et nationale",
+          "titleJa": "国内外の主なニュース",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vladimir Poutine a parlé de la guerre au G20 avec le soutien de Donald Trump.",
+              "ja": "ウラジーミル・プーチンはドナルド・トランプの支持を得て、G20で戦争について語った。",
+              "audio": "data/audio/2026-12-20/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En même temps, Volodymyr Zelensky a rencontré les dirigeants européens à Bruxelles.",
+              "ja": "同時に、ウォロディミル・ゼレンスキーはブリュッセルで欧州の指導者たちと会談した。",
+              "audio": "data/audio/2026-12-20/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En France, la famille de Ginette Kolinka a refusé la présence du Rassemblement National.",
+              "ja": "フランスでは、ジネット・コランカの家族が国民連合の参列を拒否した。",
+              "audio": "data/audio/2026-12-20/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "En Israël, le gouvernement a créé une commission d'enquête sur les attaques.",
+              "ja": "イスラエルでは、政府が攻撃に関する調査委員会を設置した。",
+              "audio": "data/audio/2026-12-20/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261220-g20-ginette-kolinka-israel",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "G20, hommage à Ginette Kolinka et politique en Israël",
+          "titleJa": "G20、ジネット・コランカ追悼、そしてイスラエルの政治情勢",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le président russe Vladimir Poutine a profité du sommet du G20 pour justifier son offensive militaire.",
+              "ja": "ロシアのプーチン大統領はG20サミットを利用して自身の軍事侵攻を正当化した。",
+              "audio": "data/audio/2026-12-20/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Pendant ce temps, le président ukrainien a rejoint Bruxelles pour s'entretenir avec ses partenaires européens.",
+              "ja": "一方、ウクライナ大統領は欧州のパートナーたちと協議するためブリュッセルに赴いた。",
+              "audio": "data/audio/2026-12-20/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En France, la participation du Rassemblement National à l'hommage rendu à Ginette Kolinka a provoqué une vive polémique.",
+              "ja": "フランスでは、ジネット・コランカの追悼式典への国民連合の参加が激しい論争を引き起こした。",
+              "audio": "data/audio/2026-12-20/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Par ailleurs, le nouveau gouvernement israélien commence à honorer ses promesses malgré la persistance du conflit à Gaza.",
+              "ja": "さらに、ガザ紛争が続く中、イスラエルの新政権は約束の履行を始めている。",
+              "audio": "data/audio/2026-12-20/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261220-g20-ginette-kolinka-israel",
+          "date": "2026-12-20",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Tensions géopolitiques et controverses mémorielles",
+          "titleJa": "地政学的緊張と記憶をめぐる論争",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9missions/une-semaine-dans-le-monde/20261219-poutine-d%C3%A9fend-sa-guerre-au-g20-hommage-%C3%A0-ginette-kolinka-premiers-pas-d-eisenkot-en-isra%C3%ABl",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Bénéficiant d'une tribune inattendue au G20 grâce à Donald Trump, Vladimir Poutine a vigoureusement défendu sa stratégie ukrainienne.",
+              "ja": "ドナルド・トランプのおかげでG20という予想外の演壇を得たウラジーミル・プーチンは、ウクライナにおける自国の戦略を強く擁護した。",
+              "audio": "data/audio/2026-12-20/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Porté absent de cette grand-messe, Volodymyr Zelensky a préféré coaliser les soutiens européens à Bruxelles.",
+              "ja": "この大舞台に招待されなかったウォロディミル・ゼレンスキーは、ブリュッセルで欧州の支持を結集することを選んだ。",
+              "audio": "data/audio/2026-12-20/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En France, l'intrusion remarquée du Rassemblement National lors de l'hommage à Ginette Kolinka a suscité l'indignation de la famille endeuillée.",
+              "ja": "フランスでは、ジネット・コランカの追悼式典における国民連合の強引な参列が、遺族の憤りを買った。",
+              "audio": "data/audio/2026-12-20/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Simultanément, en Israël, l'administration d'Eisenkot initie de timides réformes institutionnelles tout en maintenant le statu quo militaire à Gaza.",
+              "ja": "同時にイスラエルでは、アイゼンコット政権がガザでの軍事的な現状維持を保ちつつ、慎重な制度改革に着手している。",
+              "audio": "data/audio/2026-12-20/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261220-music-and-housework",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Chansons et tâches d'hiver",
+          "titleJa": "歌と冬の家事",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le samedi matin, j'aime allumer la radio dans la cuisine.",
+              "ja": "土曜日の朝、私は台所でラジオをつけるのが好きです。",
+              "audio": "data/audio/2026-12-20/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Une douce musique classique accompagne la préparation du café.",
+              "ja": "心地よいクラシック音楽が、コーヒーの準備に寄り添います。",
+              "audio": "data/audio/2026-12-20/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En écoutant les notes, je range les tasses avec le sourire.",
+              "ja": "音楽に耳を傾けながら、私は微笑みながらカップを片付けます。",
+              "audio": "data/audio/2026-12-20/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite habitude transforme les corvées en un moment de joie.",
+              "ja": "この小さな習慣が、家事を喜びの時間に変えてくれます。",
+              "audio": "data/audio/2026-12-20/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261220-music-and-housework",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La mélodie des gestes quotidiens",
+          "titleJa": "日常の身振りが奏でるメロディ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Laisser résonner une émission culturelle à la radio réchauffe l'atmosphère de l'appartement.",
+              "ja": "ラジオで文化番組を響かせることで、アパートの雰囲気が温かくなります。",
+              "audio": "data/audio/2026-12-20/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Tandis que le pain grille, le rythme des morceaux choisis guide mes pas d'une pièce à l'autre.",
+              "ja": "パンが焼ける間、選ばれた曲のテンポが、部屋から部屋へと私の足取りを導いてくれます。",
+              "audio": "data/audio/2026-12-20/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Balayer ou faire la vaisselle devient soudain une danse légère au cœur de la matinée.",
+              "ja": "掃き掃除や皿洗いが、突然、朝のひとときの中の軽やかなダンスに変わります。",
+              "audio": "data/audio/2026-12-20/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "La mélodie apprivoise le temps et insuffle de la poésie dans les gestes les plus simples.",
+              "ja": "メロディが時間を手懐け、最もシンプルな身振りの中に詩情を吹き込んでくれます。",
+              "audio": "data/audio/2026-12-20/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261220-music-and-housework",
+          "date": "2026-12-20",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Symphonie domestique au coin du feu",
+          "titleJa": "暖炉のそばでの家庭の交響曲",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dès l'aube hivernale, la voix chaleureuse d'un animateur radiophonique dissipe la torpeur matinale.",
+              "ja": "冬の夜明けとともに、ラジオパーソナリティの温かな声が朝の気だるさを払い去ってくれます。",
+              "audio": "data/audio/2026-12-20/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Porté par les accords d'un violoncelle, l'ordre se rétablit lentement dans la cuisine baignée de lumière grise.",
+              "ja": "チェロの調べに押されて、灰色の光に満たされた台所では、ゆっくりと秩序が取り戻されていきます。",
+              "audio": "data/audio/2026-12-20/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Loin d'être une simple corvée, chaque geste ménager s'harmonise avec le flux musical pour apaiser l'esprit.",
+              "ja": "単なる家事どころか、一つひとつの家事の動作が音楽の流れと調和し、心を穏やかにしてくれます。",
+              "audio": "data/audio/2026-12-20/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ainsi s'instaute un rituel précieux où l'art de vivre se cultive au rythme d'une douce partition.",
+              "ja": "こうして、穏やかな譜面のテンポに合わせて丁寧な暮らしが育まれる、かけがえのない儀式が定着するのです。",
+              "audio": "data/audio/2026-12-20/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
