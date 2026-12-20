@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T06:42:20+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261221-hezbollah-beirut-protest",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Mass Protest in Beirut",
+          "titleJa": "ベイルートでの大規模な抗議活動",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Many people gathered in central Beirut today.",
+              "ja": "今日、多くの人々がベイルート中心部に集まりました。",
+              "audio": "data/audio/2026-12-21/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "They are supporters of the Hezbollah group.",
+              "ja": "彼らはヒズボラの支持者たちです。",
+              "audio": "data/audio/2026-12-21/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The large protest happened during a serious political crisis.",
+              "ja": "この大規模な抗議は深刻な政治的危機の最中に起きました。",
+              "audio": "data/audio/2026-12-21/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Tensions are very high in the country now.",
+              "ja": "現在、国内の緊張感は非常に高まっています。",
+              "audio": "data/audio/2026-12-21/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261221-hezbollah-beirut-protest",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Hezbollah Supporters Hold Mass Protest",
+          "titleJa": "ヒズボラ支持者が大規模な抗議デモを開催",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Tens of thousands of Hezbollah supporters staged a massive rally in central Beirut.",
+              "ja": "数万人のヒズボラ支持者がベイルート中心部で大規模な集会を開きました。",
+              "audio": "data/audio/2026-12-21/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The demonstration took place amid the most severe confrontation with the state in years.",
+              "ja": "このデモは、ここ数年で最も深刻な国家との対立の最中に行われました。",
+              "audio": "data/audio/2026-12-21/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Organizers called for unity while criticizing current government policies.",
+              "ja": "主催者側は現在の政府の政策を批判しつつ、団結を呼びかけました。",
+              "audio": "data/audio/2026-12-21/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Security forces closely monitored the area to prevent any potential unrest.",
+              "ja": "治安部隊は不測の事態を防ぐため、その地域を厳重に監視していました。",
+              "audio": "data/audio/2026-12-21/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261221-hezbollah-beirut-protest",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Mass Demonstrations Unfold in Central Beirut",
+          "titleJa": "ベイルート中心部で大規模なデモが発生",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A multitude of Hezbollah supporters converged on central Beirut to stage a high-profile mass demonstration.",
+              "ja": "大勢のヒズボラ支持者がベイルート中心部に集結し、注目を集める大規模なデモを行いました。",
+              "audio": "data/audio/2026-12-21/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This significant mobilization unfolds against the backdrop of an unprecedented standoff with the Lebanese authorities.",
+              "ja": "今回の大規模な動員は、レバノン当局との前例のない対立を背景に展開されています。",
+              "audio": "data/audio/2026-12-21/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Observers note that the event highlights deep-seated political divisions within the nation.",
+              "ja": "今回の出来事は国内の根深い政治的分裂を浮き彫りにしていると、オブザーバーは指摘しています。",
+              "audio": "data/audio/2026-12-21/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Authorities remain on high alert as the region navigates through its most volatile period in nearly two decades.",
+              "ja": "この地域が過去20年近くで最も不安定な時期を乗り越えようとする中、当局は引き続き警戒を強めています。",
+              "audio": "data/audio/2026-12-21/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261221-local-bakery-morning",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Warm Morning at the Bakery",
+          "titleJa": "パン屋さんでの温かな朝",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Saturday morning begins with a cold walk to the local bakery.",
+              "ja": "土曜日の朝は、地元のパン屋さんへの冷たいお散歩から始まります。",
+              "audio": "data/audio/2026-12-21/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The small shop smells like warm butter and fresh bread.",
+              "ja": "小さなお店の中は、温かいバターと焼きたてのパンの香りでいっぱいです。",
+              "audio": "data/audio/2026-12-21/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I buy a sweet roll and a hot cup of tea.",
+              "ja": "私は甘いパンと温かい紅茶を買いました。",
+              "audio": "data/audio/2026-12-21/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple routine makes my winter weekend truly special.",
+              "ja": "このシンプルな日課が、冬の週末を本当に特別なものにしてくれます。",
+              "audio": "data/audio/2026-12-21/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261221-local-bakery-morning",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Strolling Through the Neighborhood Bakery",
+          "titleJa": "近所のパン屋をめぐる朝の散歩",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "On crisp winter mornings, taking a leisurely walk to our neighborhood bakery is a cherished habit.",
+              "ja": "肌寒い冬の朝、近所のパン屋さんへゆっくり歩いて行くのがお気に入りの習慣です。",
+              "audio": "data/audio/2026-12-21/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Stepping inside instantly shields you from the frost and welcomes you with cozy aromas.",
+              "ja": "お店に一歩入ると、外の寒さから守られ、居心地の良い香りに迎えられます。",
+              "audio": "data/audio/2026-12-21/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The friendly baker greets regular customers while pulling golden pastries from the oven.",
+              "ja": "気さくなパン職人が、オーブンから黄金色のペストリーを取り出しながら常連客に挨拶をします。",
+              "audio": "data/audio/2026-12-21/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sipping warm spiced tea on the way home turns an ordinary Saturday into a peaceful moment.",
+              "ja": "帰り道に温かいスパイスティーをすすると、なんてことのない土曜日が穏やかなひとときに変わります。",
+              "audio": "data/audio/2026-12-21/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261221-local-bakery-morning",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Comfort of the Corner Bakery",
+          "titleJa": "街角のパン屋がもたらす穏やかな時間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Braving the brisk winter air for a morning stroll inevitably leads me to the familiar lights of our corner bakery.",
+              "ja": "キリッとした冬の空気に立ち向かい朝の散歩へ出かけると、自然と見慣れた街角のパン屋さんの灯りに導かれます。",
+              "audio": "data/audio/2026-12-21/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Upon opening the heavy wooden door, you are enveloped by the rich fragrance of caramelized sugar and toasted yeast.",
+              "ja": "重い木製のドアを開けると、キャラメリゼされた砂糖と香ばしいイーストの豊かな香りに包み込まれます。",
+              "audio": "data/audio/2026-12-21/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Swapping pleasantries with the artisans behind the counter anchors the community in a comforting sense of tradition.",
+              "ja": "カウンターの職人たちと言葉を交わすことで、地域社会が心地よい伝統の絆で結ばれているのを感じます。",
+              "audio": "data/audio/2026-12-21/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Carrying a paper bag of warm sourdough through the quiet streets offers a gentle reminder to savor life's simplest pleasures.",
+              "ja": "温かいサワードウを入れた紙袋を抱えて静かな通りを歩くことは、暮らしの中のささやかな楽しみを味わうことの大切さをそっと思い出させてくれます。",
+              "audio": "data/audio/2026-12-21/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261221-france-womens-handball-euro-title",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La France championne d'Europe de handball",
+          "titleJa": "フランス女子ハンドボールチームがヨーロッパ王者へ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'équipe de France féminine de handball a gagné le titre européen dimanche.",
+              "ja": "フランス女子ハンドボールチームが日曜日、ヨーロッパタイトルを獲得しました。",
+              "audio": "data/audio/2026-12-21/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les Françaises ont battu l'Allemagne en finale en Pologne.",
+              "ja": "フランス代表はポーランドでの決勝でドイツを破りました。",
+              "audio": "data/audio/2026-12-21/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "C'est leur deuxième victoire dans cette compétition après huit ans d'attente.",
+              "ja": "これは8年ぶりの大会制覇であり、彼女たちにとって2度目の優勝となります。",
+              "audio": "data/audio/2026-12-21/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les joueuses ont célébré ce magnifique succès avec beaucoup de joie.",
+              "ja": "選手たちはこの素晴らしい勝利を大きな喜びとともに祝いました。",
+              "audio": "data/audio/2026-12-21/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261221-france-womens-handball-euro-title",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le sacre européen des handballeuses françaises",
+          "titleJa": "フランス人女子ハンドボール選手たちのヨーロッパ制覇",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dimanche en Pologne, l'équipe de France féminine a décroché son deuxième titre européen de handball.",
+              "ja": "日曜日、フランス女子代表チームはポーランドで2度目となるヨーロッパハンドボールタイトルを獲得しました。",
+              "audio": "data/audio/2026-12-21/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les Bleues se sont imposées nettement en finale face à une solide équipe allemande.",
+              "ja": "レ・ブルー（フランス代表の愛称）は決勝戦で強敵のドイツチームを相手に快勝しました。",
+              "audio": "data/audio/2026-12-21/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Huit ans après leur premier sacre, elles confirment ainsi leur statut de grandes favorites.",
+              "ja": "初の栄冠から8年を経て、彼女たちは大本命としての地位を再び証明してみせました。",
+              "audio": "data/audio/2026-12-21/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette brillante victoire récompense les efforts constants de l'ensemble du groupe.",
+              "ja": "この輝かしい勝利は、チーム全体の日頃のたゆまぬ努力が報われたものです。",
+              "audio": "data/audio/2026-12-21/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261221-france-womens-handball-euro-title",
+          "date": "2026-12-21",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Triomphe continental pour l'équipe de France féminine de handball",
+          "titleJa": "フランス女子ハンドボール代表、欧州制覇の栄誉に輝く",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261220-handball-l-%C3%A9quipe-de-france-f%C3%A9minine-championne-d-europe-pour-la-2e-fois-de-son-histoire-bat-allemagne-bleues-euro-f%C3%A9minin",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En s'imposant magistralement en terre polonaise ce dimanche, la sélection tricolore a gravé une nouvelle page de son histoire en s'adjugeant l'Euro 2026.",
+              "ja": "今 রবিবার、ポーランドの地で圧倒的な勝利を収めたフランス代表チームは、2026年欧州選手権を手中に収め、歴史に新たな1ページを刻んだ。",
+              "audio": "data/audio/2026-12-21/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dominateurs de bout en bout, les Bleues ont surclassé la formation allemande lors d'une finale menée de main de maître.",
+              "ja": "最初から最後まで試合を支配したレ・ブルーは、見事な采配のもと展開された決勝戦でドイツ代表を圧倒した。",
+              "audio": "data/audio/2026-12-21/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Huit années après leur premier sacre continental, ce nouveau triomphe vient consacrer la remarquable régularité du handball féminin français.",
+              "ja": "初のアジア・欧州制覇から8年、この新たな勝利はフランス女子ハンドボール界の驚異的な安定感を改めて世に知らしめるものとなった。",
+              "audio": "data/audio/2026-12-21/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Portées par une cohésion exemplaire, les joueuses ont fait vibrer des millions de supporters comblés par cette consécration.",
+              "ja": "模範的な団結力に支えられ、選手たちはこの栄冠に歓喜する数百万のサポーターたちの心を大いに揺さぶった。",
+              "audio": "data/audio/2026-12-21/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261221-winter-soup-ritual",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une soupe chaude pour l hiver",
+          "titleJa": "冬の温かいスープ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le froid arrive doucement dans les rues de Paris et le vent souffle fort.",
+              "ja": "パリの街に静かに寒さが訪れ、風が強く吹いています。",
+              "audio": "data/audio/2026-12-21/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce matin, je prépare une soupe simple avec des légumes frais du marché.",
+              "ja": "今朝、私は市場の新鮮な野菜を使ってシンプルなスープを作ります。",
+              "audio": "data/audio/2026-12-21/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L odeur des carottes et des poireaux remplit toute la cuisine.",
+              "ja": "ニンジンとポアロネギの香りがキッチンいっぱいに広がります。",
+              "audio": "data/audio/2026-12-21/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Boire ce bol chaud me donne beaucoup d énergie pour bien commencer la journée.",
+              "ja": "この温かい一杯を飲むと、一日を元気に始めるエネルギーが湧いてきます。",
+              "audio": "data/audio/2026-12-21/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261221-winter-soup-ritual",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le réconfort d un bouillon parfumé",
+          "titleJa": "香り高いブイヨンがもたらす心地よさ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alors que les matins de décembre se parent de givre, la recherche d un réconfort devient essentielle.",
+              "ja": "12月の朝が霜化粧に包まれるにつれ、心地よさを求める気持ちが大切になってきます。",
+              "audio": "data/audio/2026-12-21/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prends le temps de faire mijoter des légumes racines doucement dans une grande cocotte.",
+              "ja": "私は大きなココット鍋で根菜をゆっくりと煮込む時間を大切にしています。",
+              "audio": "data/audio/2026-12-21/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Une pincée de thym et un filet d huile d olive transforment ce plat en un moment de pur bonheur.",
+              "ja": "タイムひと摘みとオリーブ油を一回しすれば、この料理は至福のひとときに変わります。",
+              "audio": "data/audio/2026-12-21/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel matinal réchauffe non seulement les mains, mais apaise aussi l esprit face au tumulte quotidien.",
+              "ja": "この朝のルーティンは手を温めるだけでなく、日々の慌ただしさから心を穏やかにしてくれます。",
+              "audio": "data/audio/2026-12-21/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261221-winter-soup-ritual",
+          "date": "2026-12-21",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L alchimie des soupes d antan",
+          "titleJa": "昔ながらのスープが持つ錬金術のような魅力",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Face à la morsure de l hiver qui s installe, le corps réclame instinctivement des saveurs authentiques et réconfortantes.",
+              "ja": "本格的な冬の寒さに直面し、身体は本能的に本物で心安らぐ味わいを求めています。",
+              "audio": "data/audio/2026-12-21/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En épluchant ces légumes de saison, on renoue avec une tradition culinaire ancestrale qui traverse les générations.",
+              "ja": "これらの旬の野菜の皮をむくことで、世代を超えて受け継がれてきた古くからの料理の伝統と再び結ばれます。",
+              "audio": "data/audio/2026-12-21/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L alchimie du bouillon qui frémit lentement libère des effluves capiteux, transformant la cuisine en un sanctuaire chaleureux.",
+              "ja": "ゆっくりと沸き立つブイヨンの錬金術が芳醇な香りを解き放ち、キッチンを温かな隠れ家へと変貌させます。",
+              "audio": "data/audio/2026-12-21/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "S attabler devant cette tasse fumante constitue une parenthèse enchantée, propice à la contemplation avant l effervescence urbaine.",
+              "ja": "湯気の立つカップの前に陣取ることは、街の喧騒を前にした、物思いにふけるのにふさわしい魔法のようなひとときとなります。",
+              "audio": "data/audio/2026-12-21/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
