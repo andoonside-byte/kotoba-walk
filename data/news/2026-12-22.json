@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T06:34:40+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261222-ukrainian-city-strikes",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Life Changes in a Frontline City",
+          "titleJa": "最前線の都市での暮らしの変化",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Zaporizhzhia is a big city in Ukraine.",
+              "ja": "ザポリージャはウクライナの大きな都市です。",
+              "audio": "data/audio/2026-12-22/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "It is very close to the front line.",
+              "ja": "そこは前線にとても近いです。",
+              "audio": "data/audio/2026-12-22/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The city has many dangerous attacks now.",
+              "ja": "現在、その街では多くの危険な攻撃が起きています。",
+              "audio": "data/audio/2026-12-22/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "People live hard lives every single day.",
+              "ja": "人々は毎日つらい生活を送っています。",
+              "audio": "data/audio/2026-12-22/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261222-ukrainian-city-strikes",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Daily Life Upended in Zaporizhzhia",
+          "titleJa": "一変したザポリージャでの日常",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Zaporizhzhia sits closer to the front line than any other major Ukrainian city.",
+              "ja": "ザポリージャは、ウクライナの他のどの主要都市よりも前線近くに位置しています。",
+              "audio": "data/audio/2026-12-22/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Residents have recently faced a sharp increase in deadly Russian strikes.",
+              "ja": "住民たちは最近、ロシアによる激しい致命的な攻撃の急増に直面しています。",
+              "audio": "data/audio/2026-12-22/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "These constant bombings disrupt schools, businesses, and everyday routines.",
+              "ja": "こうした絶え間ない爆撃が、学校やビジネス、そして日々の生活を混乱させています。",
+              "audio": "data/audio/2026-12-22/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Families try to stay safe while dealing with deep fear and uncertainty.",
+              "ja": "家族は深い恐怖と先行き不透明さに対処しながら、安全を保とうとしています。",
+              "audio": "data/audio/2026-12-22/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261222-ukrainian-city-strikes",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Tormented City Faces Relentless Strikes",
+          "titleJa": "苦悩する街で相次ぐ容赦ない攻撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Positioned alarmingly close to active combat zones, Zaporizhzhia endures unrelenting pressure from ongoing military engagements.",
+              "ja": "戦闘地域に驚くほど近い場所に位置するザポリージャは、続く軍事衝突からの容赦ないプレッシャーに耐え続けています。",
+              "audio": "data/audio/2026-12-22/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The populace has witnessed a dramatic escalation in fatal airstrikes that fundamentally shatter their normal existence.",
+              "ja": "住民たちは、これまでの当たり前の生活を根本から打ち砕く致命的な空爆の劇的なエスカレーションを目の当たりにしてきました。",
+              "audio": "data/audio/2026-12-22/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Basic infrastructure suffers extensive damage, plunging families into severe hardship and constant anxiety.",
+              "ja": "インフラの基本部分が甚大な被害を受け、家庭は深刻な困難と絶え間ない不安の中に突き落とされています。",
+              "audio": "data/audio/2026-12-22/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Despite these harrowing circumstances, citizens display remarkable resilience in adapting to their profoundly altered reality.",
+              "ja": "こうした痛ましい状況にもかかわらず、市民たちは一変した現実に適応しようと驚異的な回復力を見せています。",
+              "audio": "data/audio/2026-12-22/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261222-winter-indoor-plants",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Bringing Green Inside",
+          "titleJa": "お部屋に緑を取り入れて",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter makes our living rooms feel a little cold and quiet.",
+              "ja": "冬になると、リビングルームは少し寒く静かな雰囲気に包まれます。",
+              "audio": "data/audio/2026-12-22/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to place small green plants near my sunny window.",
+              "ja": "私は日当たりの良い窓辺に小さな観葉植物を置くのが好きです。",
+              "audio": "data/audio/2026-12-22/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Fresh leaves and soft soil bring gentle life to the room.",
+              "ja": "みずみずしい葉と柔らかな土が、部屋に穏やかな生命をもたらしてくれます。",
+              "audio": "data/audio/2026-12-22/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Taking care of them every morning is a quiet joy for me.",
+              "ja": "毎朝お世話をすることが、私にとって静かな喜びの時間です。",
+              "audio": "data/audio/2026-12-22/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261222-winter-indoor-plants",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "A Touch of Nature Indoors",
+          "titleJa": "室内に感じる自然のぬくもり",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "During the short winter days, I love adding vibrant houseplants to my living space.",
+              "ja": "短い冬の日中、私はリビングルームに生き生きとした観葉植物を飾るのがお気に入りです。",
+              "audio": "data/audio/2026-12-22/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "A simple pot of fresh herbs or a small fern instantly warms up a wooden desk.",
+              "ja": "ハーブの小さな鉢植えや控えめなシダが、木製のデスクを瞬く間に温かい雰囲気にしてくれます。",
+              "audio": "data/audio/2026-12-22/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Checking their leaves for new growth becomes a peaceful part of my morning routine.",
+              "ja": "新しい芽が出ていないか葉を確かめることが、穏やかな朝の習慣になっています。",
+              "audio": "data/audio/2026-12-22/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet green companions remind me that spring is patiently waiting underneath the snow.",
+              "ja": "こうした物言わぬ緑の仲間たちは、雪の下で春が静かに待ち構えていることを思い出させてくれます。",
+              "audio": "data/audio/2026-12-22/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261222-winter-indoor-plants",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Cultivating Winter Sanctuary with Foliage",
+          "titleJa": "観葉植物で育む、冬の安らぎの空間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As winter frost settles outside, curating an indoor botanical sanctuary offers a much-needed connection to the living world.",
+              "ja": "外に冬の霜が降りる頃、室内に植物の聖域を設けることは、自然界との大切なつながりをもたらしてくれます。",
+              "audio": "data/audio/2026-12-22/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Arranging trailing ivies and sturdy succulents on my windowsill transforms grey mornings into moments of quiet reflection.",
+              "ja": "窓辺に垂れ下がるアイダーや頼もしい多肉植物を並べると、灰色の朝が静かな内省の時間へと変わっていきます。",
+              "audio": "data/audio/2026-12-22/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The mindful ritual of watering each plant allows me to slow down and appreciate the subtle rhythms of nature.",
+              "ja": "それぞれの植物に水をやるというマインドフルな習慣は、日々の歩みを緩め、自然の微細なリズムを感じ取るゆとりを与えてくれます。",
+              "audio": "data/audio/2026-12-22/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, these resilient touches of green infuse the home with enduring warmth throughout the coldest months.",
+              "ja": "突き詰めると、こうした力強い緑のアクセントが、最も寒い季節の家全体に変わらぬ温もりを満たしてくれるのです。",
+              "audio": "data/audio/2026-12-22/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261222-un-interim-leadership-pollard",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Catherine Pollard dirige l'ONU par interim",
+          "titleJa": "キャサリン・ポラードが暫定で国連を率いる",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Conseil de securite de l'ONU a choisi Catherine Pollard.",
+              "ja": "国連安全保障理事会はキャサリン・ポラードを選びました。",
+              "audio": "data/audio/2026-12-22/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Elle va devenir la dirigeante par interim des Nations unies.",
+              "ja": "彼女は国連の暫定トップに就任する予定です。",
+              "audio": "data/audio/2026-12-22/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'Assemblee generale doit encore confirmer cette decision importante.",
+              "ja": "総会がこの重要な決定をさらに承認する必要があります。",
+              "audio": "data/audio/2026-12-22/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle remplacera Antonio Guterres du premier janvier au vingt-huit fevrier 2026.",
+              "ja": "彼女は2026年1月1日から2月28日までアントニオ・グテーレスの後任を務めます。",
+              "audio": "data/audio/2026-12-22/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261222-un-interim-leadership-pollard",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le Conseil de securite designe Catherine Pollard pour diriger l'ONU",
+          "titleJa": "安保理、国連のトップにキャサリン・ポラードを指名",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lundi, la haute responsable Catherine Pollard a ete nommee par le Conseil de securite.",
+              "ja": "月曜日、高官であるキャサリン・ポラードが安全保障理事会によって指名されました。",
+              "audio": "data/audio/2026-12-22/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Elle doit assurer la direction par interim des Nations unies pour une courte periode.",
+              "ja": "彼女は短期間、国連の暫定的な指揮を執ることになっています。",
+              "audio": "data/audio/2026-12-22/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Des que l'Assemblee generale aura valide ce choix, elle prendra ses fonctions.",
+              "ja": "総会がこの選択を承認し次第、彼女は職務に就くことになります。",
+              "audio": "data/audio/2026-12-22/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle succedera ainsi au secretaire general sortant Antonio Guterres au debut de l'annee prochaine.",
+              "ja": "こうして彼女は、来年初めに退任するアントニオ・グテーレス事務総長の後を継ぎます。",
+              "audio": "data/audio/2026-12-22/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261222-un-interim-leadership-pollard",
+          "date": "2026-12-22",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Catherine Pollard appelee a assurer la transition a la tete de l'ONU",
+          "titleJa": "国連のトップとして移行期間を担うキャサリン・ポラード",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261221-conseil-s%C3%A9curit%C3%A9-onu-d%C3%A9signe-catherine-pollard-pour-presidence-par-interim-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Designee par le Conseil de securite, la diplomate Catherine Pollard s'apprete a prendre les renes de l'organisation.",
+              "ja": "安全保障理事会によって指名された外交官のキャサリン・ポラードは、組織の舵取りを引き受ける準備を進めています。",
+              "audio": "data/audio/2026-12-22/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette nomination strategique vise a garantir la continuity institutionnelle des Nations unies en ce debut d'annee.",
+              "ja": "この戦略的な指名は、年初における国連の制度的継続性を確実にすることを目的としています。",
+              "audio": "data/audio/2026-12-22/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Sous reserve de l'approbation formelle de l'Assemblee generale, elle exercera ses fonctions interimaires entre janvier et fevrier.",
+              "ja": "総会の正式な承認を条件として、彼女は1月から2月にかけて暫定的な職務を遂行します。",
+              "audio": "data/audio/2026-12-22/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle succedera provisoirement au secretaire general sortant Antonio Guterres en attendant la suite des procedures.",
+              "ja": "彼女は今後の手続きを待つ間、退任するアントニオ・グテーレス事務総長の後を暫定的に引き継ぎます。",
+              "audio": "data/audio/2026-12-22/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261222-cozy-home-dinner",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un dîner simple entre amis",
+          "titleJa": "友人たちとの気取らない夕食",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce soir, nous préparons un repas chaleureux avec nos meilleurs amis.",
+              "ja": "今夜、私たちは親しい友人たちと温かい食事の準備をします。",
+              "audio": "data/audio/2026-12-22/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Chacun apporte un petit plat fait maison pour partager les saveurs.",
+              "ja": "味わいを分かち合うために、各自が手作りの小さなお皿を持ち寄ります。",
+              "audio": "data/audio/2026-12-22/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La table de la cuisine est décorée avec de simples bougies parfumées.",
+              "ja": "台所のテーブルは、シンプルなアロマキャンドルで飾られています。",
+              "audio": "data/audio/2026-12-22/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Nous passons des heures à discuter et à rire autour du plat principal.",
+              "ja": "私たちはメインディッシュを囲みながら、何時間もおしゃべりをして笑い合います。",
+              "audio": "data/audio/2026-12-22/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261222-cozy-home-dinner",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Autour de la grande table d'hiver",
+          "titleJa": "冬の大きな食卓を囲んで",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'approche des fêtes, rien ne vaut une tablée conviviale pour réchauffer l'atmosphère de la maison.",
+              "ja": "祝祭日が近づくにつれ、家の雰囲気を温めてくれる気取らない食卓に勝るものはありません。",
+              "audio": "data/audio/2026-12-22/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "La cuisine embaume le thym et les épices douces tandis que les invités s'installent progressivement.",
+              "ja": "ゲストたちが徐々に席につく中、キッチンにはタイムと優しいスパイスの香りが漂います。",
+              "audio": "data/audio/2026-12-22/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le repas se compose de plats généreux qui invitent naturellement à la confidence et au partage.",
+              "ja": "食事は、自然と打ち明け話や分かち合いへと誘う、心のこもった料理で構成されています。",
+              "audio": "data/audio/2026-12-22/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le temps semble suspendu alors que les rires se mêlent au tintement délicat des verres de vin.",
+              "ja": "ワイングラスの繊細な響き合いに笑い声が溶け合うとき、時間は止まったかのように感じられます。",
+              "audio": "data/audio/2026-12-22/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261222-cozy-home-dinner",
+          "date": "2026-12-22",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art discret de recevoir chez soi",
+          "titleJa": "自宅で人を招くひそやかな芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Recevoir des convives à l'improviste relève d'un art de vivre où l'authentique l'emporte toujours sur le superflu.",
+              "ja": "ふとした機会にゲストを招くことは、本物志向が常に無駄な贅沢に勝る、洗練された暮らしの芸術そのものです。",
+              "audio": "data/audio/2026-12-22/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Autour du bois brut de la table, les langues se délient au rythme d'une conversation fluide et chaleureuse.",
+              "ja": "無垢の木のテーブルを囲み、なめらかで温かみのある会話のリズムに合わせて、人々の言葉の緊張がほぐれていきます。",
+              "audio": "data/audio/2026-12-22/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque mets, préparé sans artifice, célèbre le plaisir simple de la transmission et de la générosité partagée.",
+              "ja": "気負わずに準備された一品一品が、語り継ぎと分かち合う寛大さの純粋な喜びを称えています。",
+              "audio": "data/audio/2026-12-22/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Tandis que la nuit s'étire au dehors, l'éphémère sanctuaire de la salle à manger demeure un havre de paix intemporel.",
+              "ja": "外の夜が更けていく間も、ダイニングルームというつかの間の聖域は、時代を超越した平和の隠れ家であり続けます。",
+              "audio": "data/audio/2026-12-22/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
