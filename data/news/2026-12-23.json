@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T06:29:24+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261223-trump-historic-building-deal",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Trump to Buy Historic Building",
+          "titleJa": "トランプ氏、歴史的建造物の購入を計画",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Donald Trump wants to buy an old building near the White House.",
+              "ja": "ドナルド・トランプ氏はホワイトハウスの近くにある古い建物を買いたいと考えています。",
+              "audio": "data/audio/2026-12-23/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "His library foundation will pay twenty-five million dollars for it.",
+              "ja": "彼の図書館財団がその購入に2,500万ドルを支払う予定です。",
+              "audio": "data/audio/2026-12-23/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Many critics say this cheap price is too low for such a great place.",
+              "ja": "多くの批判者たちは、この安い価格はこのような素晴らしい場所にしては低すぎると述べています。",
+              "audio": "data/audio/2026-12-23/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "However, the administration says they followed all the rules.",
+              "ja": "しかし、政権側はすべての規則に従ったと主張しています。",
+              "audio": "data/audio/2026-12-23/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261223-trump-historic-building-deal",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Trump Confirms Deal for Historic Red Cross Building",
+          "titleJa": "トランプ氏、歴史的な赤十字ビル売買の合意を認める",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "President Trump has confirmed a plan to sell a historic building to his library foundation.",
+              "ja": "トランプ大統領は、歴史的な建物を自身の図書館財団に売却する計画を承認しました。",
+              "audio": "data/audio/2026-12-23/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The property, located near the White House, has a price tag of twenty-five million dollars.",
+              "ja": "ホワイトハウスの近くにあるその物件には、2,500万ドルの値が付けられています。",
+              "audio": "data/audio/2026-12-23/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Critics argue that this amount is only a fraction of the actual value of the building.",
+              "ja": "批判者たちは、この金額は建物の実際の価値のほんの一部にすぎないと主張しています。",
+              "audio": "data/audio/2026-12-23/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "In response, government officials maintain that the entire transaction followed the law.",
+              "ja": "これに対し、政府当局者らは一連の取引が法律に従って行われたと主張しています。",
+              "audio": "data/audio/2026-12-23/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261223-trump-historic-building-deal",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Controversy Surrounds Trump Foundation Building Purchase",
+          "titleJa": "トランプ氏の財団によるビル購入をめぐり物議",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Donald Trump has officially confirmed an agreement to transfer the historic Red Cross headquarters to his presidential library foundation.",
+              "ja": "ドナルド・トランプ氏は、歴史ある赤十字本部を自身の大統領図書館財団へ譲渡する合意を正式に確認しました。",
+              "audio": "data/audio/2026-12-23/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Although the transaction involves a twenty-five million dollar price tag, critics contend that this figure falls drastically short of the property's true market value.",
+              "ja": "取引額は2,500万ドルとなっていますが、批判派はこの金額が物件の本来の市場価値を大きく下回っていると非難しています。",
+              "audio": "data/audio/2026-12-23/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The arrangement has inevitably sparked ethical concerns among various watchdogs regarding potential conflicts of interest.",
+              "ja": "この取り決めは、利益相反の可能性を巡り、さまざまな監視団体の間で必然的に倫理的な懸念を引き起こしています。",
+              "audio": "data/audio/2026-12-23/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Meanwhile, representatives of the administration have firmly defended the deal, insisting that every legal procedure was strictly observed.",
+              "ja": "一方、政権側の代表者らは、すべての法的手続きが厳格に遵守されたと主張してこの取引を強く擁護しています。",
+              "audio": "data/audio/2026-12-23/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261223-cozy-rainy-day",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Cozy Rainy Day",
+          "titleJa": "心地よい雨の日",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The cold rain is falling outside the window today.",
+              "ja": "窓の外では冷たい雨が降っています。",
+              "audio": "data/audio/2026-12-23/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I am wearing a soft sweater and warm wool socks.",
+              "ja": "私は柔らかいセーターと温かいウールの靴下を着ています。",
+              "audio": "data/audio/2026-12-23/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A cup of hot tea makes me feel very peaceful.",
+              "ja": "一杯の温かいお茶が私をとても穏やかな気持ちにさせてくれます。",
+              "audio": "data/audio/2026-12-23/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Reading my favorite book by the fireplace is wonderful.",
+              "ja": "暖炉のそばでお気に入りの本を読むのは素晴らしい時間です。",
+              "audio": "data/audio/2026-12-23/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261223-cozy-rainy-day",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Embracing a Rainy Day Inside",
+          "titleJa": "雨の日のおうち時間を楽しむ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Steady winter rain taps gently against the glass, creating a soothing background melody.",
+              "ja": "冬の冷たい雨がガラスを優しく叩き、心地よい背景のメロディーを作り出しています。",
+              "audio": "data/audio/2026-12-23/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Wrapping myself in a heavy knitted blanket instantly keeps the chilly morning drafts away.",
+              "ja": "重みのあるニットの毛布に包まれていると、肌寒い朝のすきま風がすっと遠ざかります。",
+              "audio": "data/audio/2026-12-23/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The kitchen fills with the rich aroma of freshly brewed chai spiced with cinnamon.",
+              "ja": "キッチンには、シナモンを効かせた淹れたてのチャイの豊かな香りが広がります。",
+              "audio": "data/audio/2026-12-23/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Slowly turning each page without any rush makes this quiet afternoon truly special.",
+              "ja": "急ぐことなくゆっくりとページをめくる時間が、この静かな午後を特別なものにしてくれます。",
+              "audio": "data/audio/2026-12-23/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261223-cozy-rainy-day",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Finding Sanctuary in a Storm",
+          "titleJa": "嵐の中に見出す静かな隠れ家",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As the unrelenting winter storm lashes against the panes, the interior transforms into a sanctuary of warmth.",
+              "ja": "容赦ない冬の嵐が窓ガラスに打ち付ける中、室内は温もりに満ちた安らぎの空間へと生まれ変わります。",
+              "audio": "data/audio/2026-12-23/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sinking deep into the plush armchair, I savor the tactile comfort of wearing my favorite cashmere layers.",
+              "ja": "ふかふとしたアームチェアに深く体を預け、お気に入りのカシミアを身にまとう心地よい肌触りを堪能します。",
+              "audio": "data/audio/2026-12-23/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "A ceramic mug cradled in my palms radiates a steady heat that drives away the lingering chill.",
+              "ja": "両手で包み込んだセラミックのマグカップから伝わる確かな温もりが、名残の冷えを追い払ってくれます。",
+              "audio": "data/audio/2026-12-23/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Unbothered by the dreary weather outside, I lose myself in hours of uninterrupted reflection and reading.",
+              "ja": "外の陰鬱な天気など気にも留めず、誰にも邪魔されない読書と思索のひとときに心溶かしていきます。",
+              "audio": "data/audio/2026-12-23/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261223-cyberattacks-cash-recommendation",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La cybermenace et l'argent liquide",
+          "titleJa": "サイバー脅威と現金",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La Banque centrale européenne conseille de garder un peu d'argent chez soi.",
+              "ja": "欧州中央銀行は、自宅に少し現金を置いておくよう勧めています。",
+              "audio": "data/audio/2026-12-23/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette décision fait suite à plusieurs attaques informatiques récentes.",
+              "ja": "この決定は、最近相次いだ複数のサイバー攻撃を受けたものです。",
+              "audio": "data/audio/2026-12-23/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le secteur financier a été particulièrement touché par ces vagues de piratage.",
+              "ja": "金融セクターがこうしたハッキングの波によって特に大きな打撃を受けました。",
+              "audio": "data/audio/2026-12-23/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Toutes les entreprises ne sont pas encore prêtes à affronter ce danger.",
+              "ja": "すべての企業がこの危険に立ち向かう準備をまだ十分に整えているわけではありません。",
+              "audio": "data/audio/2026-12-23/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261223-cyberattacks-cash-recommendation",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Vers une société tout-numérique et ses vulnérabilités",
+          "titleJa": "完全デジタル社会とその脆弱性",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Face à la recrudescence des cyberattaques, la Banque centrale européenne recommande aux citoyens de conserver des liquidités.",
+              "ja": "サイバー攻撃の急増を受け、欧州中央銀行は市民に対して現金を保持するよう推奨しています。",
+              "audio": "data/audio/2026-12-23/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ces derniers mois, le secteur financier a essuyé de multiples offensives numériques d'envergure.",
+              "ja": "ここ数ヶ月間、金融セクターは大規模なデジタル攻撃を何度も受けてきました。",
+              "audio": "data/audio/2026-12-23/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Bien qu'aucun domaine économique ne soit totalement épargné, le niveau de préparation varie considérablement d'un acteur à l'autre.",
+              "ja": "どの経済分野も決して例外ではありませんが、対応の準備状況は主体ごとに大きく異なります。",
+              "audio": "data/audio/2026-12-23/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette situation met en lumière notre grande fragilité face à une panne généralisée des réseaux.",
+              "ja": "この状況は、ネットワークの全面的な障害に対する私たちの大きな脆さを浮き彫りにしています。",
+              "audio": "data/audio/2026-12-23/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261223-cyberattacks-cash-recommendation",
+          "date": "2026-12-23",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "La vulnérabilité numérique et le retour temporaire au cash",
+          "titleJa": "デジタルの脆弱性と一時的な現金回帰",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Alarmée par la multiplication des cyberattaques ciblant le secteur financier, la Banque centrale européenne exhorte les résidents à détenir une réserve de liquidités.",
+              "ja": "金融セクターを標的としたサイバー攻撃の急増に警鐘を鳴らし、欧州中央銀行は住民に対し現金の備えを持つよう強く促しています。",
+              "audio": "data/audio/2026-12-23/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Si le tout-numérique s'impose progressivement dans nos sociétés, il expose cruellement nos infrastructures à des failles de sécurité majeures.",
+              "ja": "完全デジタル化が社会に浸透するにつれ、それは私たちのインフラを重大なセキュリティの欠陥に残酷にさらすことになります。",
+              "audio": "data/audio/2026-12-23/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Alors qu'aucune branche économique ne semble échapper à cette menace, force est de constater que les degrés de résilience divergent selon les organisations.",
+              "ja": "いかなる経済分野もこの脅威から逃れられないように思われる一方で、組織によって回復力に大きなばらつきがあることは否定できません。",
+              "audio": "data/audio/2026-12-23/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette recommandation inhabituelle souligne l'urgence absolue de repenser notre sécurité globale à l'ère de l'ultra-connexion.",
+              "ja": "この異例の勧告は、超接続の時代において私たちの総合的な安全保障を再考する絶対的な緊急性を浮き彫りにしています。",
+              "audio": "data/audio/2026-12-23/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261223-velout-et-pas",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un nouveau chemin",
+          "titleJa": "新しい小道",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, je prends un autre chemin pour aller à la boulangerie.",
+              "ja": "今朝、私はパン屋さんへ行くのに別の道を通る。",
+              "audio": "data/audio/2026-12-23/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "À pied, je remarque une jolie petite place avec une fontaine cachée.",
+              "ja": "歩いていると、隠れた噴水のある素敵な小さな広場に気づく。",
+              "audio": "data/audio/2026-12-23/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les arbres sans feuilles laissent voir de charmantes vieilles façades.",
+              "ja": "葉のない木々のおかげで、魅力的な古いファサードが見える。",
+              "audio": "data/audio/2026-12-23/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite promenade change complètement mon humeur pour la journée.",
+              "ja": "このちょっとした散歩が、1日の気分をすっかり変えてくれる。",
+              "audio": "data/audio/2026-12-23/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261223-velout-et-pas",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Les secrets de la rue",
+          "titleJa": "街路の秘密",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En contournant le marché de Noël habituel, je découvre une librairie de quartier fort accueillante.",
+              "ja": "いつものクリスマスマーケットを迂回すると、とても居心地の良い街の本屋さんを見つけた。",
+              "audio": "data/audio/2026-12-23/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le rythme de la marche à pied permet de lever les yeux vers les détails architecturaux.",
+              "ja": "徒歩での移動は、建築の細部にまで目を向けさせてくれる。",
+              "audio": "data/audio/2026-12-23/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Un chat endormi sur un rebord de fenêtre semble m'inviter à ralentir mon pas.",
+              "ja": "窓辺で眠る猫が、私に歩みを緩めるよう誘っているようだ。",
+              "audio": "data/audio/2026-12-23/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces petits détours imprévus transforment un trajet banal en une vraie découverte.",
+              "ja": "こうした予定外の寄り道が、ありふれた移動を真の発見に変えてくれる。",
+              "audio": "data/audio/2026-12-23/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261223-velout-et-pas",
+          "date": "2026-12-23",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Poésie urbaine au ralenti",
+          "titleJa": "ゆっくりと味わう都会の詩情",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Délaissant les grands axes saturés, j'arpente de ruelle en venelle un quartier que je croyais connaître.",
+              "ja": "混雑した大通りを離れ、知っているつもりだった街区の小道や路地を歩いていく。",
+              "audio": "data/audio/2026-12-23/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Flâner ainsi à pied restitue à la ville sa texture intime, loin de l'agitation des transports souterrains.",
+              "ja": "このように気ままに歩くことで、地下交通の喧騒から離れ、街本来の親密な質感が戻ってくる。",
+              "audio": "data/audio/2026-12-23/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Au détour d'un vieil immeuble, la lumière hivernale révèle des façades patinées par le temps.",
+              "ja": "古い建物の角を曲がると、冬の光が年月を経て味わいを増したファサードを浮かび上がらせる。",
+              "audio": "data/audio/2026-12-23/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Apprendre à regarder autrement son quotidien confère à chaque déplacement une grâce inattendue.",
+              "ja": "自分の日常を異なる視点で見つめ直すことで、すべての移動に予期せぬ優美さが宿る。",
+              "audio": "data/audio/2026-12-23/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
