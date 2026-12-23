@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T06:31:28+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261224-ukraine-strikes-christmas",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Russian Strikes Hit Ukraine",
+          "titleJa": "ロシア軍の攻撃がウクライナを直撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russian attacks killed at least fourteen people in Ukraine.",
+              "ja": "ロシアの攻撃により、ウクライナで少なくとも14人が死亡しました。",
+              "audio": "data/audio/2026-12-24/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "A mother and her two young daughters died in Zaporizhzhia.",
+              "ja": "ザポリージャでは、母親と幼い娘2人が命を落としました。",
+              "audio": "data/audio/2026-12-24/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Another heavy attack on Kyiv cut power for thousands of homes.",
+              "ja": "キーウへのさらなる激しい攻撃により、数千世帯が停電に見舞われました。",
+              "audio": "data/audio/2026-12-24/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These sad events happened just before a proposed Christmas ceasefire.",
+              "ja": "これらの悲しい出来事は、クリスマス停戦の提案の直前に起きました。",
+              "audio": "data/audio/2026-12-24/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261224-ukraine-strikes-christmas",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Deadly Strikes in Ukraine Before Christmas",
+          "titleJa": "クリスマス直前のウクライナで相次ぐ致命的な攻撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russian missile strikes have killed at least fourteen people across Ukraine as the holiday approaches.",
+              "ja": "祝日を控え、ウクライナ全土でロシアのミサイル攻撃により少なくとも14人が死亡しました。",
+              "audio": "data/audio/2026-12-24/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The tragic victims include a mother and her two daughters who were killed in Zaporizhzhia.",
+              "ja": "悲劇的な犠牲者には、ザポリージャで命を落とした母親と2人の娘が含まれています。",
+              "audio": "data/audio/2026-12-24/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Meanwhile, a sustained barrage of attacks on the capital Kyiv left thousands without electricity.",
+              "ja": "一方、首都キーウへの執拗な一斉攻撃により、数千人が電気の使えない生活を強いられました。",
+              "audio": "data/audio/2026-12-24/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "The escalation comes right as talks about a temporary Christmas ceasefire were being discussed.",
+              "ja": "この情勢の悪化は、クリスマスの一時停戦に向けた協議が行われているまさにその時に起きました。",
+              "audio": "data/audio/2026-12-24/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261224-ukraine-strikes-christmas",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Tragic Casualties Mount in Ukraine Amid Christmas Truce Talks",
+          "titleJa": "クリスマス停戦協議の最中、ウクライナで犠牲者が急増",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A wave of devastating Russian strikes has claimed the lives of at least fourteen individuals in Ukraine.",
+              "ja": "ロシアによる一連の凄惨な攻撃により、ウクライナでは少なくとも14人の尊い命が失われました。",
+              "audio": "data/audio/2026-12-24/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Among the casualties were a mother and her two daughters, tragically killed during a bombardment in Zaporizhzhia.",
+              "ja": "犠牲者の中には母親と2人の娘が含まれており、ザポリージャでの砲撃により悲劇的な死を遂げました。",
+              "audio": "data/audio/2026-12-24/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Simultaneously, relentless attacks targeting Kyiv plunged thousands of residents into darkness by cutting their power supply.",
+              "ja": "同時に、キーウを標的とした容赦ない攻撃が電力供給を断ち、何千もの住民を暗闇に突き落としました。",
+              "audio": "data/audio/2026-12-24/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This brutal escalation unfolds just as international mediators attempt to secure a temporary ceasefire for the holidays.",
+              "ja": "この残酷な事態の激化は、国際的な仲介者たちが祝日のための一時停戦を取り付けようと試みるまさにその矢先に起こりました。",
+              "audio": "data/audio/2026-12-24/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261224-paper-notebook-habits",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "My Favorite Notebook",
+          "titleJa": "お気に入りの手帳",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I love writing in my small paper notebook every single morning.",
+              "ja": "毎朝、お気に入りの小さな紙の手帳に文字を書くのが大好きです。",
+              "audio": "data/audio/2026-12-24/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I write down my simple thoughts and daily plans on the blank pages.",
+              "ja": "真っ白なページに、ささやかな想いや一日の予定を書き留めていきます。",
+              "audio": "data/audio/2026-12-24/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This quiet morning habit helps me feel calm before the busy day begins.",
+              "ja": "この静かな朝の習慣のおかげで、忙しい一日が始まる前に心が落ち着きます。",
+              "audio": "data/audio/2026-12-24/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Looking at my handwriting always brings a gentle smile to my face.",
+              "ja": "自分の手書きの文字を見つめていると、自然と優しい笑顔がこぼれます。",
+              "audio": "data/audio/2026-12-24/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261224-paper-notebook-habits",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "The Joy of Handwriting",
+          "titleJa": "手書きのぬくもりを楽しむ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Holding a favorite pen and writing on crisp paper creates a peaceful moment in my morning.",
+              "ja": "お気に入りのペンを手に取り、パリッとした紙に文字を走らせる時間は、朝の穏やかなひとときを生み出してくれます。",
+              "audio": "data/audio/2026-12-24/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I jot down fleeting ideas, grateful thoughts, and small goals that matter to me.",
+              "ja": "ふと心に浮かんだアイデアや感謝の気持ち、そして大切にしたい小さな目標をノートに書き留めています。",
+              "audio": "data/audio/2026-12-24/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "In our fast digital world, this slow routine gives my mind a much needed break.",
+              "ja": "デジタル化が進む慌ただしい現代において、このスローな習慣は私の心にとても必要な休息を与えてくれます。",
+              "audio": "data/audio/2026-12-24/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Revisiting old pages later reveals how much beauty can be found in ordinary days.",
+              "ja": "あとから古いページを読み返すと、何気ない日常の中にどれほど豊かな美しさがあるかに気づかされます。",
+              "audio": "data/audio/2026-12-24/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261224-paper-notebook-habits",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Reflections on Paper",
+          "titleJa": "紙のノートに綴る思索のひととき",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "There is an irreplaceable tactile pleasure in guiding ink across a fresh page while the house is still asleep.",
+              "ja": "家中がまだ眠っている静寂の中、真新しいページにインクを走らせる触覚的な喜びは何物にも代えがたいものです。",
+              "audio": "data/audio/2026-12-24/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By capturing fleeting observations and quiet epiphanies by hand, I anchor my thoughts against the rush of daily life.",
+              "ja": "ふと通り過ぎる観察眼やささやかな気づきを手書きで捉えることで、日々の忙しさの中でも自分の軸をしっかりと保つことができます。",
+              "audio": "data/audio/2026-12-24/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This intentional daily pause transforms mundane observations into enduring memories worth keeping.",
+              "ja": "こうした意図的な毎日の小休止が、ありふれた情景を大切に残しておきたい確かな思い出へと変えてくれます。",
+              "audio": "data/audio/2026-12-24/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, these ink-stained pages serve as a quiet sanctuary where my truest voice can freely resonate.",
+              "ja": "結局のところ、インクの染みたこれらのページは、私の最も素直な声がのびのびと響き渡る静かな聖域なのです。",
+              "audio": "data/audio/2026-12-24/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261224-un-interim-secretary-general",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Nouveau chef par interim a l'ONU",
+          "titleJa": "国連の新しい暫定トップ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'Assemblee generale de l'ONU a nomme Catherine Pollard.",
+              "ja": "国連総会はキャサリン・ポラードを任命しました。",
+              "audio": "data/audio/2026-12-24/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Elle devient secretaire generale par interim pour deux mois.",
+              "ja": "彼女は2ヶ月間、暫定事務総長に就任します。",
+              "audio": "data/audio/2026-12-24/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Elle remplace Antonio Guterres au debut de l'annee prochaine.",
+              "ja": "彼女は来年初めにアントニオ・グテーレスの後任となります。",
+              "audio": "data/audio/2026-12-24/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette decision fait suite a l'absence d'un accord permanent.",
+              "ja": "この決定は、常任の合意が得られなかったことに続くものです。",
+              "audio": "data/audio/2026-12-24/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261224-un-interim-secretary-general",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Catherine Pollard nommee secretaire generale par interim de l'ONU",
+          "titleJa": "キャサリン・ポラードが国連の暫定事務総長に就任",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Mercredi dernier, l'Assemblee generale de l'ONU a choisi Catherine Pollard comme secretaire generale par interim.",
+              "ja": "先週の水曜日、国連総会はキャサリン・ポラードを暫定事務総長として選びました。",
+              "audio": "data/audio/2026-12-24/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le Conseil de securite n'ayant pas pu designer un nouveau dirigeant permanent, ce choix a ete confirme.",
+              "ja": "安全保障理事会が新しい常任指導者を指名できなかったため、この選択が確認されました。",
+              "audio": "data/audio/2026-12-24/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La diplomate guyanienne prendra ses fonctions du premier janvier au vingt-huit fevrier 2027.",
+              "ja": "ガイアナ出身の外交官である彼女は、2027年1月1日から2月28日まで職務を務めます。",
+              "audio": "data/audio/2026-12-24/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle succedera ainsi au dirigeant sortant d'origine portugaise, Antonio Guterres.",
+              "ja": "こうして彼女は、ポルトガル出身の退任する指導者アントニオ・グテーレスの後を継ぐことになります。",
+              "audio": "data/audio/2026-12-24/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261224-un-interim-secretary-general",
+          "date": "2026-12-24",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Nomination de Catherine Pollard a la tete de l'organisation internationale",
+          "titleJa": "国際機関のトップにキャサリン・ポラードが指名される",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261223-assembl%C3%A9e-g%C3%A9n%C3%A9rale-onu-nomme-catherine-pollard-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim-antonio-guterres",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Faute d'avoir pu designer un succedeur permanent, l'Assemblee generale des Nations unies a devolu a Catherine Pollard la charge de secretaire generale par interim.",
+              "ja": "常任の後継者を指名できなかったため、国際連合総会はキャサリン・ポラードに暫定事務総長の職責を委ねました。",
+              "audio": "data/audio/2026-12-24/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette designation ratifie ainsi la proposition formulee au prealable par le Conseil de securite confronte a une impasse politique.",
+              "ja": "この指名は、政治的行き詰まりに直面した安全保障理事会によって事前に提示された提案を追認するものです。",
+              "audio": "data/audio/2026-12-24/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Emblematique de l'experience diplomatique guyanienne, elle exercera son mandat interimaire entre le premier janvier et la fin du mois de fevrier 2027.",
+              "ja": "ガイアナの外交経験を象徴する彼女は、2027年1月1日から2月末まで暫定的な任期を務める予定です。",
+              "audio": "data/audio/2026-12-24/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Elle aura la lourde tache de succeder au diplomate portugais sortant, Antonio Guterres, durant cette periode de transition.",
+              "ja": "彼女はこの移行期間中、退任するポルトガル人外交官アントニオ・グテーレスの後任という重責を担うことになります。",
+              "audio": "data/audio/2026-12-24/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261224-digital-detox-morning",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un matin sans écran",
+          "titleJa": "画面のない朝",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, j'ai décidé de laisser mon téléphone dans une autre pièce.",
+              "ja": "今朝、私はスマートフォンを別の部屋に置いておくことに決めました。",
+              "audio": "data/audio/2026-12-24/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sur la table de la cuisine, une tasse de chocolat chaud dégage une douce vapeur.",
+              "ja": "台所のテーブルの上では、一杯のホットチョコレートが優しい湯気を立てています。",
+              "audio": "data/audio/2026-12-24/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Par la fenêtre, je regarde la lumière grise de décembre caresser les toits de Paris.",
+              "ja": "窓から、12月の灰色の光がパリの屋根を優しく撫でるのを見つめます。",
+              "audio": "data/audio/2026-12-24/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sans aucune notification, le temps semble enfin reprendre son rythme naturel.",
+              "ja": "通知音のない世界では、時間がついに本来の自然なリズムを取り戻したように感じられます。",
+              "audio": "data/audio/2026-12-24/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261224-digital-detox-morning",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La parenthèse silencieuse",
+          "titleJa": "静寂のひととき",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En éteignant mon smartphone dès le lever du jour, j'offre à mon esprit un espace de respiration bienvenu.",
+              "ja": "夜明けとともにスマートフォンを消すことで、私は自分の心に歓迎すべき呼吸の空間を与えています。",
+              "audio": "data/audio/2026-12-24/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "La bise hivernale tambourine doucement contre les vitres pendant que je savoure mon café encore fumant.",
+              "ja": "湯気の立つコーヒーを味わっている間、冬の冷たい風が窓ガラスを優しく叩きます。",
+              "audio": "data/audio/2026-12-24/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le monde virtuel peut bien attendre, absorbé que je suis par la contemplation de ce décor matinal.",
+              "ja": "朝の景色に見とれている私にとって、バーチャルな世界なんていくらでも待たせておくことができます。",
+              "audio": "data/audio/2026-12-24/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce petit rituel de déconnexion insuffle une sérénité durable à toute ma journée.",
+              "ja": "この小さなデジタルデトックスの習慣が、一日の終わりまで続く確かな穏やかさを注ぎ込んでくれます。",
+              "audio": "data/audio/2026-12-24/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261224-digital-detox-morning",
+          "date": "2026-12-24",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'éloge de la déconnexion",
+          "titleJa": "接続を断つことの讃歌",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "S'affranchir volontairement du flot incessant des notifications au réveil s'apparente à une forme subtile de résistance intérieure.",
+              "ja": "目覚めとともに途切れない通知の波からあえて解放されることは、内なる抵抗の繊細な形によく似ています。",
+              "audio": "data/audio/2026-12-24/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Tandis que la ville s'éveille sous les frimas de décembre, mon esprit, libéré de toute urgence artificielle, renoue avec la lenteur contemplative.",
+              "ja": "12月の霜の下で街が目覚めゆく中、人工的な急ぎから解放された私の精神は、思索にふけるスローテンポな時間を取り戻します。",
+              "audio": "data/audio/2026-12-24/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Seul le crépitement du bois dans la cheminée vient troubler ce silence précieux, m'invitant à habiter pleinement l'instant présent.",
+              "ja": "暖炉で薪がパチパチと爆ぜる音だけがこの貴重な静けさを破り、今この瞬間に完全に身を置くよう私を誘います。",
+              "audio": "data/audio/2026-12-24/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Puissent ces instants suspendus nous rappeler que la vraie vie se niche toujours hors des sentiers lumineux de nos écrans.",
+              "ja": "こうした宙吊りにされたひとときが、本当の人生はいつも画面の明るい光の外側に宿っているのだということを思い出させてくれますように。",
+              "audio": "data/audio/2026-12-24/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
