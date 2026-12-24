@@ -25,29 +25,24 @@
             {
               "id": 1,
               "text": "Israel has a big vote on Thursday.",
-              "ja": "イスラエルは木曜日に重要な投票を行います。",
-              "audio": "data/audio/2026-12-10/en-news-easy-1.mp3"
+              "ja": "イスラエルは木曜日に重要な投票を行います。"
             },
             {
               "id": 2,
               "text": "Gadi Eisenkot wants to be the new leader.",
-              "ja": "ガディ・アイゼンコット氏が新しい指導者になることを目指しています。",
-              "audio": "data/audio/2026-12-10/en-news-easy-2.mp3"
+              "ja": "ガディ・アイゼンコット氏が新しい指導者になることを目指しています。"
             },
             {
               "id": 3,
               "text": "He made a new deal with a religious party.",
-              "ja": "彼は宗教政党と新しい合意を結びました。",
-              "audio": "data/audio/2026-12-10/en-news-easy-3.mp3"
+              "ja": "彼は宗教政党と新しい合意を結びました。"
             },
             {
               "id": 4,
               "text": "This helps him get more votes to win.",
-              "ja": "これにより、彼は勝利のために多くの票を集めることができます。",
-              "audio": "data/audio/2026-12-10/en-news-easy-4.mp3"
+              "ja": "これにより、彼は勝利のために多くの票を集めることができます。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         },
         "normal": {
           "id": "en-news-normal-20261210-israel-political-coalition",
@@ -69,29 +64,24 @@
             {
               "id": 1,
               "text": "The opposition leader is preparing for a crucial confidence vote this week.",
-              "ja": "野党指導者は今週の重要な信任投票に向けて準備を進めています。",
-              "audio": "data/audio/2026-12-10/en-news-normal-1.mp3"
+              "ja": "野党指導者は今週の重要な信任投票に向けて準備を進めています。"
             },
             {
               "id": 2,
               "text": "He needs a simple majority to succeed Prime Minister Benjamin Netanyahu.",
-              "ja": "彼はベンヤミン・ネタニヤフ首相の後任となるために過半数の賛成を必要としています。",
-              "audio": "data/audio/2026-12-10/en-news-normal-2.mp3"
+              "ja": "彼はベンヤミン・ネタニヤフ首相の後任となるために過半数の賛成を必要としています。"
             },
             {
               "id": 3,
               "text": "To secure more support, he recently reached an agreement with an ultra-Orthodox party.",
-              "ja": "さらなる支持を確実にするため、彼は最近超正統派政党と合意に達しました。",
-              "audio": "data/audio/2026-12-10/en-news-normal-3.mp3"
+              "ja": "さらなる支持を確実にするため、彼は最近超正統派政党と合意に達しました。"
             },
             {
               "id": 4,
               "text": "This political move helps him expand his coalition ahead of the upcoming election.",
-              "ja": "この政治的な動きにより、彼は次回の投票を前に連立を拡大させることができます。",
-              "audio": "data/audio/2026-12-10/en-news-normal-4.mp3"
+              "ja": "この政治的な動きにより、彼は次回の投票を前に連立を拡大させることができます。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         },
         "hard": {
           "id": "en-news-hard-20261210-israel-political-coalition",
@@ -113,29 +103,24 @@
             {
               "id": 1,
               "text": "With a high-stakes confidence vote scheduled for Thursday, opposition leader Gadi Eisenkot is actively consolidating political support.",
-              "ja": "木曜日に予定されている重大な信任投票を控え、野党指導者のガディ・アイゼンコット氏は政治的支持の固めを急ピッチで進めています。",
-              "audio": "data/audio/2026-12-10/en-news-hard-1.mp3"
+              "ja": "木曜日に予定されている重大な信任投票を控え、野党指導者のガディ・アイゼンコット氏は政治的支持の固めを急ピッチで進めています。"
             },
             {
               "id": 2,
               "text": "To successfully replace Prime Minister Benjamin Netanyahu, he must secure a simple majority in Parliament.",
-              "ja": "ベンヤミン・ネタニヤフ首相の後を継ぐためには、議会で単純過半数を獲得しなければなりません。",
-              "audio": "data/audio/2026-12-10/en-news-hard-2.mp3"
+              "ja": "ベンヤミン・ネタニヤフ首相の後を継ぐためには、議会で単純過半数を獲得しなければなりません。"
             },
             {
               "id": 3,
               "text": "By striking a strategic deal with a key ultra-Orthodox party, Eisenkot has significantly strengthened his negotiating position.",
-              "ja": "主要な超正統派政党との戦略的な合意を取り付けることで、アイゼンコット氏は自身の交渉力を大幅に強化しました。",
-              "audio": "data/audio/2026-12-10/en-news-hard-3.mp3"
+              "ja": "主要な超正統派政党との戦略的な合意を取り付けることで、アイゼンコット氏は自身の交渉力を大幅に強化しました。"
             },
             {
               "id": 4,
               "text": "This expanded coalition represents a crucial step forward as he aims to reshape the country's political landscape.",
-              "ja": "この拡大された連立政権は、同国の政治情勢を刷新することを目指す彼にとって、極めて重要な前進を意味します。",
-              "audio": "data/audio/2026-12-10/en-news-hard-4.mp3"
+              "ja": "この拡大された連立政権は、同国の政治情勢を刷新することを目指す彼にとって、極めて重要な前進を意味します。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         }
       },
       "daily": {
@@ -159,29 +144,24 @@
             {
               "id": 1,
               "text": "I like to take a walk early in the morning.",
-              "ja": "私は早朝に散歩をするのが好きです。",
-              "audio": "data/audio/2026-12-10/en-daily-easy-1.mp3"
+              "ja": "私は早朝に散歩をするのが好きです。"
             },
             {
               "id": 2,
               "text": "People are opening their small shops on the street.",
-              "ja": "通りでは人々が小さな店を開けています。",
-              "audio": "data/audio/2026-12-10/en-daily-easy-2.mp3"
+              "ja": "通りでは人々が小さな店を開けています。"
             },
             {
               "id": 3,
               "text": "An old man is sweeping leaves in front of his house.",
-              "ja": "老人が家の前で落ち葉を掃いています。",
-              "audio": "data/audio/2026-12-10/en-daily-easy-3.mp3"
+              "ja": "老人が家の前で落ち葉を掃いています。"
             },
             {
               "id": 4,
               "text": "These quiet moments show the real life of the town.",
-              "ja": "こうした静かな瞬間が、その街の本当の暮らしを伝えてくれます。",
-              "audio": "data/audio/2026-12-10/en-daily-easy-4.mp3"
+              "ja": "こうした静かな瞬間が、その街の本当の暮らしを伝えてくれます。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         },
         "normal": {
           "id": "en-daily-normal-20261210-discovering-local-life",
@@ -203,29 +183,24 @@
             {
               "id": 1,
               "text": "Stepping away from the main sights often reveals the true heartbeat of a city.",
-              "ja": "主要な観光地から離れると、街の本当の鼓動が見えてくることがよくあります。",
-              "audio": "data/audio/2026-12-10/en-daily-normal-1.mp3"
+              "ja": "主要な観光地から離れると、街の本当の鼓動が見えてくることがよくあります。"
             },
             {
               "id": 2,
               "text": "I wandered down a quiet side street and found a tiny bakery filled with locals.",
-              "ja": "静かな横道を歩いていくと、地元の人々で賑わう小さなパン屋さんを見つけました。",
-              "audio": "data/audio/2026-12-10/en-daily-normal-2.mp3"
+              "ja": "静かな横道を歩いていくと、地元の人々で賑わう小さなパン屋さんを見つけました。"
             },
             {
               "id": 3,
               "text": "The baker greeted regular customers by name while handing them warm paper bags.",
-              "ja": "パン職人は温かい紙袋を渡しながら、常連客の名前を呼んで挨拶していました。",
-              "audio": "data/audio/2026-12-10/en-daily-normal-3.mp3"
+              "ja": "パン職人は温かい紙袋を渡しながら、常連客の名前を呼んで挨拶していました。"
             },
             {
               "id": 4,
               "text": "Watching this simple daily routine made me feel connected to the place.",
-              "ja": "この何気ない日常のルーティンを見ていると、その場所とつながっているような気持ちになりました。",
-              "audio": "data/audio/2026-12-10/en-daily-normal-4.mp3"
+              "ja": "この何気ない日常のルーティンを見ていると、その場所とつながっているような気持ちになりました。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         },
         "hard": {
           "id": "en-daily-hard-20261210-discovering-local-life",
@@ -247,29 +222,24 @@
             {
               "id": 1,
               "text": "Traveling truly begins the moment you drift away from the well-trodden tourist paths.",
-              "ja": "旅が本当に始まるのは、よく踏み固められた観光客の道からそれた瞬間です。",
-              "audio": "data/audio/2026-12-10/en-daily-hard-1.mp3"
+              "ja": "旅が本当に始まるのは、よく踏み固められた観光客の道からそれた瞬間です。"
             },
             {
               "id": 2,
               "text": "Peeking into a neighborhood courtyard, I watched neighbors exchanging friendly morning greetings over garden fences.",
-              "ja": "近所の中庭をのぞき見ると、隣人同士が庭のフェンス越しに親しげな朝の挨拶を交わしていました。",
-              "audio": "data/audio/2026-12-10/en-daily-hard-2.mp3"
+              "ja": "近所の中庭をのぞき見ると、隣人同士が庭のフェンス越しに親しげな朝の挨拶を交わしていました。"
             },
             {
               "id": 3,
               "text": "Such fleeting glimpses into ordinary routines offer a deeper sense of belonging than any famous landmark.",
-              "ja": "そうしたありふれた日常の一コマは、どんな有名なランドマークよりも深い所属感をもたらしてくれます。",
-              "audio": "data/audio/2026-12-10/en-daily-hard-3.mp3"
+              "ja": "そうしたありふれた日常の一コマは、どんな有名なランドマークよりも深い所属感をもたらしてくれます。"
             },
             {
               "id": 4,
               "text": "By sharing these quiet spaces, we realize that human warmth remains remarkably familiar across the globe.",
-              "ja": "こうした静かな空間を分かち合うことで、世界中どこへ行っても人間の温かさは変わらないのだと実感します。",
-              "audio": "data/audio/2026-12-10/en-daily-hard-4.mp3"
+              "ja": "こうした静かな空間を分かち合うことで、世界中どこへ行っても人間の温かさは変わらないのだと実感します。"
             }
-          ],
-          "audioVoice": "Jenny (en-US)"
+          ]
         }
       }
     },
@@ -295,29 +265,24 @@
             {
               "id": 1,
               "text": "Le paludisme est une maladie très grave qui continue de progresser.",
-              "ja": "マラリアは拡大し続けている非常に深刻な病気です。",
-              "audio": "data/audio/2026-12-10/fr-news-easy-1.mp3"
+              "ja": "マラリアは拡大し続けている非常に深刻な病気です。"
             },
             {
               "id": 2,
               "text": "L'Organisation mondiale de la santé a publié un nouveau rapport important.",
-              "ja": "世界保健機関（WHO）が重要な新しい報告書を発表しました。",
-              "audio": "data/audio/2026-12-10/fr-news-easy-2.mp3"
+              "ja": "世界保健機関（WHO）が重要な新しい報告書を発表しました。"
             },
             {
               "id": 3,
               "text": "En 2025, près de deux cent quatre-vingt-sept millions de personnes ont été touchées.",
-              "ja": "2025年には、約2億8,700万人が感染しました。",
-              "audio": "data/audio/2026-12-10/fr-news-easy-3.mp3"
+              "ja": "2025年には、約2億8,700万人が感染しました。"
             },
             {
               "id": 4,
               "text": "Le continent africain reste le plus touché par cette terrible épidémie.",
-              "ja": "アフリカ大陸はこの恐ろしい流行によって最も深刻な打撃を受け続けています。",
-              "audio": "data/audio/2026-12-10/fr-news-easy-4.mp3"
+              "ja": "アフリカ大陸はこの恐ろしい流行によって最も深刻な打撃を受け続けています。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         },
         "normal": {
           "id": "fr-news-normal-20261210-malaria-cases-increase",
@@ -339,29 +304,24 @@
             {
               "id": 1,
               "text": "Un récent rapport de l'Organisation mondiale de la santé révèle une augmentation inquiétante du paludisme.",
-              "ja": "世界保健機関の最近の報告書は、マラリアの懸念すべき増加を明らかにしています。",
-              "audio": "data/audio/2026-12-10/fr-news-normal-1.mp3"
+              "ja": "世界保健機関の最近の報告書は、マラリアの懸念すべき増加を明らかにしています。"
             },
             {
               "id": 2,
               "text": "L'année dernière, la maladie a frappé environ deux cent quatre-vingt-sept millions d'individus à travers le planeta.",
-              "ja": "昨年、この病気は世界中で約2億8,700万人に襲いかかりました。",
-              "audio": "data/audio/2026-12-10/fr-news-normal-2.mp3"
+              "ja": "昨年、この病気は世界中で約2億8,700万人に襲いかかりました。"
             },
             {
               "id": 3,
               "text": "Cela représente neuf millions de cas supplémentaires par rapport à l'année précédente.",
-              "ja": "これは前年と比較して900万件の増加を意味しています。",
-              "audio": "data/audio/2026-12-10/fr-news-normal-3.mp3"
+              "ja": "これは前年と比較して900万件の増加を意味しています。"
             },
             {
               "id": 4,
               "text": "L'Afrique concentre à elle seule la grande majorité des cas et des décès mondiaux.",
-              "ja": "アフリカだけでも、世界全体の症例と死亡者の大半を占めています。",
-              "audio": "data/audio/2026-12-10/fr-news-normal-4.mp3"
+              "ja": "アフリカだけでも、世界全体の症例と死亡者の大半を占めています。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         },
         "hard": {
           "id": "fr-news-hard-20261210-malaria-cases-increase",
@@ -383,29 +343,24 @@
             {
               "id": 1,
               "text": "Le dernier bilan dressé par l'Organisation mondiale de la santé met en lumière une recrudescence préoccupante du paludisme.",
-              "ja": "世界保健機関がまとめた最新の評価は、マラリアの憂慮すべき再流行に光を当てています。",
-              "audio": "data/audio/2026-12-10/fr-news-hard-1.mp3"
+              "ja": "世界保健機関がまとめた最新の評価は、マラリアの憂慮すべき再流行に光を当てています。"
             },
             {
               "id": 2,
               "text": "Ayant touché près de deux cent quatre-vingt-sept millions de personnes en 2025, ce fléau témoigne d'une propagation persistante.",
-              "ja": "2025年には約2億8,700万人に影響を与えたこの厄災は、その持続的な感染拡大を物語っています。",
-              "audio": "data/audio/2026-12-10/fr-news-hard-2.mp3"
+              "ja": "2025年には約2億8,700万人に影響を与えたこの厄災は、その持続的な感染拡大を物語っています。"
             },
             {
               "id": 3,
               "text": "Cette hausse de neuf millions de cas par rapport à l'exercice précédent souligne l'urgence d'une mobilisation internationale.",
-              "ja": "前年度と比較して900万件増加したことは、国際的な動員の緊急性を浮き彫りにしています。",
-              "audio": "data/audio/2026-12-10/fr-news-hard-3.mp3"
+              "ja": "前年度と比較して900万件増加したことは、国際的な動員の緊急性を浮き彫りにしています。"
             },
             {
               "id": 4,
               "text": "Alors que l'Afrique demeure l'épicentre incontesté de cette crise, les défis sanitaires s'avèrent plus complexes que jamais.",
-              "ja": "アフリカはこの危機の紛れもない震源地であり続ける一方、保健上の課題はこれまでになく複雑になっています。",
-              "audio": "data/audio/2026-12-10/fr-news-hard-4.mp3"
+              "ja": "アフリカはこの危機の紛れもない震源地であり続ける一方、保健上の課題はこれまでになく複雑になっています。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         }
       },
       "daily": {
@@ -429,29 +384,24 @@
             {
               "id": 1,
               "text": "Ce matin, je vais au marché pour acheter des légumes de saison.",
-              "ja": "今朝、私は旬の野菜を買うためにマルシェに行きます。",
-              "audio": "data/audio/2026-12-10/fr-daily-easy-1.mp3"
+              "ja": "今朝、私は旬の野菜を買うためにマルシェに行きます。"
             },
             {
               "id": 2,
               "text": "Le poireau et le potiron brillent sous le beau soleil froid.",
-              "ja": "ポロネギとかぼちゃが冷たい青空の下で輝いています。",
-              "audio": "data/audio/2026-12-10/fr-daily-easy-2.mp3"
+              "ja": "ポロネギとかぼちゃが冷たい青空の下で輝いています。"
             },
             {
               "id": 3,
               "text": "Je prépare une soupe chaude avec beaucoup de patience dans ma cuisine.",
-              "ja": "私は台所でたっぷりと時間をかけて温かいスープを作ります。",
-              "audio": "data/audio/2026-12-10/fr-daily-easy-3.mp3"
+              "ja": "私は台所でたっぷりと時間をかけて温かいスープを作ります。"
             },
             {
               "id": 4,
               "text": "Ce simple plat apporte un grand réconfort à toute la famille.",
-              "ja": "このシンプルな料理が家族みんなに大きな心地よさをもたらします。",
-              "audio": "data/audio/2026-12-10/fr-daily-easy-4.mp3"
+              "ja": "このシンプルな料理が家族みんなに大きな心地よさをもたらします。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         },
         "normal": {
           "id": "fr-daily-normal-20261210-winter-market-soup",
@@ -473,29 +423,24 @@
             {
               "id": 1,
               "text": "Dès les premières lueurs de décembre, nos paniers s'emplissent de racines parfumées et de courges généreuses.",
-              "ja": "12月の薄明かりが差す頃から、私たちのカゴは香り豊かな根菜やボリュームのあるかぼちゃで満たされます。",
-              "audio": "data/audio/2026-12-10/fr-daily-normal-1.mp3"
+              "ja": "12月の薄明かりが差す頃から、私たちのカゴは香り豊かな根菜やボリュームのあるかぼちゃで満たされます。"
             },
             {
               "id": 2,
               "text": "Sur le comptoir de la cuisine, chaque ingrédient raconte une belle histoire de terroir et de saison.",
-              "ja": "キッチンのカウンターの上では、それぞれの食材が土地と季節の美しい物語を語りかけてくれます。",
-              "audio": "data/audio/2026-12-10/fr-daily-normal-2.mp3"
+              "ja": "キッチンのカウンターの上では、それぞれの食材が土地と季節の美しい物語を語りかけてくれます。"
             },
             {
               "id": 3,
               "text": "En faisant mijoter doucement ce velouté, la maison se réchauffe de parfums douillets et familiers.",
-              "ja": "このポタージュをゆっくりと煮込むうちに、家中が心地よく懐かしい香りで温まります。",
-              "audio": "data/audio/2026-12-10/fr-daily-normal-3.mp3"
+              "ja": "このポタージュをゆっくりと煮込むうちに、家中が心地よく懐かしい香りで温まります。"
             },
             {
               "id": 4,
               "text": "Autour de cette table modeste, le temps suspend son vol pour savourer l'instant présent.",
-              "ja": "慎ましい食卓を囲みながら、私たちは今この瞬間を味わうために時を忘れます。",
-              "audio": "data/audio/2026-12-10/fr-daily-normal-4.mp3"
+              "ja": "慎ましい食卓を囲みながら、私たちは今この瞬間を味わうために時を忘れます。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         },
         "hard": {
           "id": "fr-daily-hard-20261210-winter-market-soup",
@@ -517,29 +462,24 @@
             {
               "id": 1,
               "text": "Alors que le givre matinal enlace les étals du marché, la quête des produits bruts s'apparente à un rituel poétique.",
-              "ja": "朝の霜がマルシェの屋台を包み込む頃、素材を求める探求はまるで詩的な儀式のように感じられます。",
-              "audio": "data/audio/2026-12-10/fr-daily-hard-1.mp3"
+              "ja": "朝の霜がマルシェの屋台を包み込む頃、素材を求める探求はまるで詩的な儀式のように感じられます。"
             },
             {
               "id": 2,
               "text": "En choisissant des légumes oubliés avec soin, on renoue instinctivement avec une tradition culinaire intemporelle.",
-              "ja": "忘れ去られた野菜を慎重に選ぶことで、私たちは本能的に時代を超越した料理の伝統と再び結ばれます。",
-              "audio": "data/audio/2026-12-10/fr-daily-hard-2.mp3"
+              "ja": "忘れ去られた野菜を慎重に選ぶことで、私たちは本能的に時代を超越した料理の伝統と再び結ばれます。"
             },
             {
               "id": 3,
               "text": "Sous l'effet d'une cuisson lente et maîtrisée, ces simples trésors de la terre se métamorphosent en un nectar réconfortant.",
-              "ja": "じっくりと火を通す丁寧な調理によって、大地の素朴な宝物たちが心安らぐ極上の味わいへと姿を変えます。",
-              "audio": "data/audio/2026-12-10/fr-daily-hard-3.mp3"
+              "ja": "じっくりと火を通す丁寧な調理によって、大地の素朴な宝物たちが心安らぐ極上の味わいへと姿を変えます。"
             },
             {
               "id": 4,
               "text": "Déguster ce potage fumant au cœur de l'hiver insuffle une paix durable à notre quotidien effréné.",
-              "ja": "冬真っ只中に湯気の立つこのスープを味わうことは、慌ただしい日常に確かな安らぎを吹き込んでくれます。",
-              "audio": "data/audio/2026-12-10/fr-daily-hard-4.mp3"
+              "ja": "冬真っ只中に湯気の立つこのスープを味わうことは、慌ただしい日常に確かな安らぎを吹き込んでくれます。"
             }
-          ],
-          "audioVoice": "Denise (fr-FR)"
+          ]
         }
       }
     }

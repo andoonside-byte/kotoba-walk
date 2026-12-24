@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T06:30:17+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261225-ukraine-russia-truce",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Ukraine Truce Continues",
+          "titleJa": "ウクライナの休戦が続く",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The leaders of Ukraine and Russia say a truce is holding well.",
+              "ja": "ウクライナとロシアの指導者は、休戦が順調に続いていると述べています。",
+              "audio": "data/audio/2026-12-25/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The Ukrainian president stated that the situation is calm in most sectors.",
+              "ja": "ウクライナの大統領は、ほとんどの地域で状況が落ち着いていると述べました。",
+              "audio": "data/audio/2026-12-25/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The Russian president noted that minor violations have no big consequence.",
+              "ja": "ロシアの大統領は、小さな違反は大きな影響をもたないと指摘しました。",
+              "audio": "data/audio/2026-12-25/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Both sides and their allies now want to extend this agreement.",
+              "ja": "双方とその同盟国は現在、この合意の延長を求めています。",
+              "audio": "data/audio/2026-12-25/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261225-ukraine-russia-truce",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Ukraine and Russia Report Stable Truce",
+          "titleJa": "ウクライナとロシアが安定した休戦を報告",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Top leaders from Ukraine and Russia report that their current truce is largely holding.",
+              "ja": "ウクライナとロシアのトップ指導者は、現在の休戦おおむね維持されていると報告しています。",
+              "audio": "data/audio/2026-12-25/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The Ukrainian leader mentioned that the ground situation remains calm across most sectors.",
+              "ja": "ウクライナの指導者は、地上の状況がほとんどの地域で平穏なままであると言及しました。",
+              "audio": "data/audio/2026-12-25/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Meanwhile, the Russian counterpart acknowledged minor violations but dismissed them as insignificant.",
+              "ja": "一方、ロシア側の指導者は軽微な違反を認めつつも、大した影響はないと退けました。",
+              "audio": "data/audio/2026-12-25/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "As a result, Ukraine and its international allies are calling for an extension of the pause.",
+              "ja": "その結果、ウクライナとその国際的な同盟国は、戦闘休止の延長を求めています。",
+              "audio": "data/audio/2026-12-25/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261225-ukraine-russia-truce",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Leaders Press for Truce Extension Amid Stable Conditions",
+          "titleJa": "安定した状況下で休戦延長を求める指導者たち",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Both Ukrainian and Russian officials have confirmed that the fragile truce is holding across the front lines.",
+              "ja": "ウクライナおよびロシアの当局者は、このもろい休戦が前線全体で維持されていることを確認しました。",
+              "audio": "data/audio/2026-12-25/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "While the Ukrainian president highlighted that most sectors remain remarkably calm, negotiations for a lasting peace continue.",
+              "ja": "ウクライナ大統領はほとんどの地域が依然として非常に平穏であると強調する一方で、永続的な平和に向けた交渉が続いています。",
+              "audio": "data/audio/2026-12-25/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The Russian leader downplayed occasional minor infractions, asserting they bore no significant consequence on the overall agreement.",
+              "ja": "ロシアの指導者は時折起きる軽微な違反を軽視し、それが全体的な合意に重大な影響を及ぼすことはないと主張しました。",
+              "audio": "data/audio/2026-12-25/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Consequently, Kyiv and its Western allies are actively urging an extension to build upon these encouraging developments.",
+              "ja": "結果として、キーウと西側同盟国は、こうした前向きな進展をさらに発展させるべく、休戦の延長を強く働きかけています。",
+              "audio": "data/audio/2026-12-25/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261225-tidy-desk-stationery",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Clean Desk",
+          "titleJa": "すっきりとしたデスク",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Every morning, I clean my small wooden desk.",
+              "ja": "毎朝、私は小さな木の机をきれいに片付けます。",
+              "audio": "data/audio/2026-12-25/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "A tidy desk helps me start the day with calm energy.",
+              "ja": "すっきりした机は、穏やかな気持ちで一日のスタートを切る助けになります。",
+              "audio": "data/audio/2026-12-25/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I always choose a smooth black pen for my notebook.",
+              "ja": "ノートには、いつも書き味のなめらかな黒いペンを選びます。",
+              "audio": "data/audio/2026-12-25/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Writing with a favorite pen makes simple notes feel special.",
+              "ja": "お気に入りのペンで書くだけで、何気ないメモも特別なものに感じられます。",
+              "audio": "data/audio/2026-12-25/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261225-tidy-desk-stationery",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Morning Desk Routine",
+          "titleJa": "朝のデスクルーティン",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Taking five minutes to tidy my workspace sets a peaceful tone for the morning.",
+              "ja": "仕事場を片付けるのに5分かけるだけで、朝の穏やかな雰囲気が整います。",
+              "audio": "data/audio/2026-12-25/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I keep only my favorite notebook and a reliable pen on the wooden surface.",
+              "ja": "木製のテーブルの上には、お気に入りのノートと頼れるペンだけを置いています。",
+              "audio": "data/audio/2026-12-25/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Selecting the right stationery for the day brings a quiet sense of satisfaction.",
+              "ja": "その日にぴったりの文房具を選ぶことは、静かな満足感をもたらしてくれます。",
+              "audio": "data/audio/2026-12-25/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple morning ritual clears my mind and prepares me for the tasks ahead.",
+              "ja": "このシンプルな朝のルーティンが心をすっきりさせ、これからのタスクへの準備を整えてくれます。",
+              "audio": "data/audio/2026-12-25/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261225-tidy-desk-stationery",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Art of Desk Organization",
+          "titleJa": "デスク整理の美学",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Curating a clutter-free workspace each morning has become a cherished daily ritual of mine.",
+              "ja": "毎朝ごちゃつきのないワークスペースを整えることは、私の大切な日課となっています。",
+              "audio": "data/audio/2026-12-25/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By clearing away unnecessary items, I create a physical and mental space dedicated to focused thought.",
+              "ja": "不要なものを片付けることで、集中した思考のための物理的および精神的な空間を作り出しています。",
+              "audio": "data/audio/2026-12-25/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Deliberately choosing a well-crafted pen and crisp paper elevates the act of writing into something truly enjoyable.",
+              "ja": "こだわりのペンと上質な紙を意識して選ぶことで、書くという行為が心から楽しいものへと昇華されます。",
+              "audio": "data/audio/2026-12-25/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, these thoughtful micro-habits transform an ordinary routine into a moment of genuine mindfulness.",
+              "ja": "突き詰めれば、こうした細やかな習慣の積み重ねが、日常のルーティンを純粋なマインドフルネスのひとときに変えてくれるのです。",
+              "audio": "data/audio/2026-12-25/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261225-trump-cuba-intervention",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Trump et Cuba",
+          "titleJa": "トランプ氏とキューバについて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Donald Trump a parle d une possible intervention militaire americaine a Cuba.",
+              "ja": "ドナルド・トランプ氏は、アメリカ軍によるキューバへの軍事介入の可能性について言及しました。",
+              "audio": "data/audio/2026-12-25/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il a declare qu il prendrait cette decision dans les prochaines semaines.",
+              "ja": "同氏は、今後数週間のうちにこの決定を下すと述べました。",
+              "audio": "data/audio/2026-12-25/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les Etats Unis augmentent actuellement leur pression politique sur l ile communiste.",
+              "ja": "アメリカ合衆国は現在、共産主義の島国に対する政治的圧力を強めています。",
+              "audio": "data/audio/2026-12-25/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette situation politique internationale inquiete de nombreux observateurs a travers le monde.",
+              "ja": "この国際的な政治情勢は、世界中の多くの観察者たちの懸念を呼んでいます。",
+              "audio": "data/audio/2026-12-25/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261225-trump-cuba-intervention",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Intervention militaire envisagee a Cuba",
+          "titleJa": "キューバへの軍事介入の検討",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le president americain Donald Trump a annonce qu il deciderait bientot d une eventuelle action militaire contre Cuba.",
+              "ja": "アメリカのドナルド・トランプ大統領は、キューバに対する軍事行動の可能性について間もなく決定を下すと発表しました。",
+              "audio": "data/audio/2026-12-25/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "S exprimant ce jeudi, il a precise que cette decision importante interviendrait au cours des prochaines semaines.",
+              "ja": "今週木曜日に発言した同大統領は、この重大な決定は今後数週間のうちに行われるだろうと明言しました。",
+              "audio": "data/audio/2026-12-25/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette declaration survient alors que Washington intensifie considerablement sa pression economique et diplomatique sur le regime cubain.",
+              "ja": "この発言は、ワシントンがキューバ政権に対する経済的および外交的圧力を大幅に強化している最中に行われました。",
+              "audio": "data/audio/2026-12-25/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les tensions croissantes entre les deux pays suscitent de vives inquietudes au sein de la communaute internationale.",
+              "ja": "両国間の高まる緊張は、国際社会に強い懸念を引き起こしています。",
+              "audio": "data/audio/2026-12-25/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261225-trump-cuba-intervention",
+          "date": "2026-12-25",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Menace d intervention americaine a Cuba",
+          "titleJa": "キューバに対する米国の軍事介入の脅威",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/am%C3%A9riques/20261224-trump-d%C3%A9cidera-dans-les-prochaines-semaines-d-une-%C3%A9ventuelle-intervention-militaire-contre-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Interroge sur la situation geopolitique actuelle, Donald Trump a fait savoir qu il statuerait prochainement sur une intervention militaire visant Cuba.",
+              "ja": "現在の地政学的情勢について問われたドナルド・トランプ氏は、キューバを標的とした軍事介入について近く裁定を下す意向を明らかにしました。",
+              "audio": "data/audio/2026-12-25/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Soulignant la gravite de la situation, le locataire de la Maison Blanche a fixe l echeance a quelques semaines seulement.",
+              "ja": "事態の深刻さを強調しつつ、ホワイトハウスの主はその期限をわずか数週間以内と定見しました。",
+              "audio": "data/audio/2026-12-25/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Alors que l administration americaine accroit methodiquement son emprise coercitive sur l Etat insulaire, les speculations vont bon train.",
+              "ja": "米国政府がこの島国に対する威圧的な影響力を計画的に強める中、さまざまな憶測が飛び交っています。",
+              "audio": "data/audio/2026-12-25/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il appartiendra aux autorites de decider si cette escalade verbale se traduira par des actes concrets aux consequences imprevisibles.",
+              "ja": "この言葉のエスカレーションが予測不可能な結果を伴う具体的な行動へと発展するかどうかは、当局の判断に委ねられることになります。",
+              "audio": "data/audio/2026-12-25/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261225-december-tea-ceremony",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un moment de calme",
+          "titleJa": "静かなるひととき",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin arrive doucement sur les toits parisiens de ce mois de decembre.",
+              "ja": "12月のパリの屋根の上に、朝が静かに訪れます。",
+              "audio": "data/audio/2026-12-25/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prepare une tasse de the chaud dans ma cuisine silencieuse.",
+              "ja": "静まり返ったキッチンで、温かいお茶の準備をします。",
+              "audio": "data/audio/2026-12-25/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "La vapeur monte lentement et embaume toute la piece.",
+              "ja": "湯気がゆっくりと立ち上り、部屋全体に香りが広がります。",
+              "audio": "data/audio/2026-12-25/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite pause me donne de lenergie pour toute la journee.",
+              "ja": "このささやかなひと休みが、一日を過ごすエネルギーをくれます。",
+              "audio": "data/audio/2026-12-25/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261225-december-tea-ceremony",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Lart de savourer linstant",
+          "titleJa": "瞬間を味わう芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Tandis que la ville seveille sous une froide clarte hivernale, je me recupere autour de ma tasse de the.",
+              "ja": "冷たい冬の光の中で街が目覚めるころ、私はお茶のカップを囲んで自分を取り戻します。",
+              "audio": "data/audio/2026-12-25/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le simple geste de verser leau chaude devient un veritable rituel de transition.",
+              "ja": "お湯を注ぐという何気ない動作が、心に切り替えをもたらす確かな儀式となります。",
+              "audio": "data/audio/2026-12-25/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque gorgée me reconnecte aux choses essentielles et efface le tumulte du dehors.",
+              "ja": "一口飲むごとに本質的なものへと立ち返り、外のざわめきが消えていきます。",
+              "audio": "data/audio/2026-12-25/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces instants suspendus transforment une simple matinee en un refuge de paix interieure.",
+              "ja": "この宙に浮いたような瞬間が、なんてことのない朝を内面的な安らぎの隠れ家へと変えてくれます。",
+              "audio": "data/audio/2026-12-25/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261225-december-tea-ceremony",
+          "date": "2026-12-25",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "La poetique du premier breuvage",
+          "titleJa": "最初の飲み物が織りなす詩学",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Au cur de lhiver, alors que le givre dessine ses arabesques sur les vitres, le premier the du matin agit tel un baume souverain.",
+              "ja": "冬の真っただ中、窓ガラスに霜が唐草模様を描く頃、朝最初の一杯のお茶は、まさにとっておきの軟膏のように心地よく作用します。",
+              "audio": "data/audio/2026-12-25/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce recueillement necessaire dessine une frontiere etanche entre le tourbillon exterieur et la serenite interieure.",
+              "ja": "この欠くことのできない内省の時間が、外側の喧騒と内側の静穏の間にしっかりと境界線を引いてくれます。",
+              "audio": "data/audio/2026-12-25/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En humant les notes vegetales et epicees, les pensees eparses se structurent et retrouvent leur clarte originelle.",
+              "ja": "植物やスパイスのノートを深く吸い込むにつれ、散らばっていた思考が形を整え、本来の明晰さを取り戻していくのです。",
+              "audio": "data/audio/2026-12-25/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Semblable a une partition silencieuse, cette parenthise quotidienne accorde notre esprit aux harmonies subtiles de la saison.",
+              "ja": "物言わぬ楽譜のように、この日常の括弧たるひとときは、私たちの心をこの季節の繊細な調和へとチューニングしてくれます。",
+              "audio": "data/audio/2026-12-25/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
