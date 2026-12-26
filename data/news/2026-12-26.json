@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T09:58:33+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261226-kyiv-missile-attack",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Russia Attacks Kyiv",
+          "titleJa": "ロシアがキーウを攻撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russia launched a new missile attack on Kyiv today.",
+              "ja": "ロシアは本日、キーウへの新たなミサイル攻撃を開始しました。",
+              "audio": "data/audio/2026-12-26/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This happened after the short Christmas ceasefire ended.",
+              "ja": "これは、クリスマスの短期停戦が終了した後に発生しました。",
+              "audio": "data/audio/2026-12-26/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The city mayor reported many loud explosions in the streets.",
+              "ja": "市の市長は、街で多くの大きな爆発があったと報告しました。",
+              "audio": "data/audio/2026-12-26/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "He asked all local residents to stay in safe shelters.",
+              "ja": "彼はすべての地域住民に安全な避難所に留まるよう求めました。",
+              "audio": "data/audio/2026-12-26/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261226-kyiv-missile-attack",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Missile Strikes Hit Kyiv After Ceasefire",
+          "titleJa": "停戦終了後にキーウをミサイル攻撃が直撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russia carried out a series of missile strikes on Kyiv following the expiration of the Christmas ceasefire.",
+              "ja": "クリスマス停戦の期限切れに伴い、ロシアはキーウに対して一連のミサイル攻撃を実行しました。",
+              "audio": "data/audio/2026-12-26/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Kyiv Mayor Vitaly Klitschko reported hearing several powerful explosions across the capital city.",
+              "ja": "キーウのビタリー・クリチコ市長は、首都全体で数回の強力な爆発音が聞こえたと報告しました。",
+              "audio": "data/audio/2026-12-26/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Local authorities have strongly urged all citizens to remain inside secure bomb shelters.",
+              "ja": "地元の当局は、すべての市民に対して安全な防空壕の中に留まるよう強く促しています。",
+              "audio": "data/audio/2026-12-26/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Emergency services are currently working in the affected areas to assess any potential damage.",
+              "ja": "緊急サービスチームが現在、被害の可能性を評価するために被災地で活動しています。",
+              "audio": "data/audio/2026-12-26/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261226-kyiv-missile-attack",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Renewed Hostilities in Kyiv Following Ceasefire Expiration",
+          "titleJa": "停戦期限切れを受けてキーウで戦闘が再開",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Russia initiated a severe missile assault on Kyiv shortly after the temporary Christmas truce officially expired.",
+              "ja": "一時的なクリスマスの休戦期間が正式に満了した直後、ロシアはキーウに対する激しいミサイル攻撃を開始しました。",
+              "audio": "data/audio/2026-12-26/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Mayor Vitaly Klitschko confirmed multiple explosions rocking the metropolis as air raid sirens wailed.",
+              "ja": "空襲警報が鳴り響く中、首都を揺るがす複数の爆発があったことをビタリー・クリチコ市長が確認しました。",
+              "audio": "data/audio/2026-12-26/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Facing imminent danger, municipal officials urgently instructed residents to seek immediate refuge in designated shelters.",
+              "ja": "差し迫った危険に直面し、市の当局者らは住民に対し、指定された避難所へ直ちに逃げ込むよう指示しました。",
+              "audio": "data/audio/2026-12-26/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This escalation underscores the fragile nature of diplomatic truces amidst the ongoing prolonged conflict.",
+              "ja": "今回の情勢悪化は、長期化する紛争の最中における外交的休戦の非常に危うい本質を浮き彫りにしています。",
+              "audio": "data/audio/2026-12-26/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261226-local-life-travel-discovery",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Small Discovery",
+          "titleJa": "小さな発見",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Traveling is fun because you can see new towns.",
+              "ja": "旅をすると、新しい町を見ることができるので楽しいです。",
+              "audio": "data/audio/2026-12-26/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Yesterday I walked down a quiet street in the morning.",
+              "ja": "昨日、私は朝の静かな通りを歩きました。",
+              "audio": "data/audio/2026-12-26/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I saw an old woman watering bright red flowers by her door.",
+              "ja": "ドアのそばで鮮やかな赤い花に水をやっているおばあさんを見かけました。",
+              "audio": "data/audio/2026-12-26/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "That simple moment made me feel the warmth of local life.",
+              "ja": "その何げない一瞬で、地元の暮らしの温かさが感じられました。",
+              "audio": "data/audio/2026-12-26/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261226-local-life-travel-discovery",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Local Life",
+          "titleJa": "地元の暮らしに触れる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "One of the best parts of traveling is experiencing the rhythm of everyday life in a new place.",
+              "ja": "旅の醍醐味の一つは、新しい場所で日々の暮らしのリズムを体験することです。",
+              "audio": "data/audio/2026-12-26/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "While wandering through a residential neighborhood, I stopped by a small corner bakery.",
+              "ja": "住宅街をぶらぶら歩いていると、小さな角のパン屋さんに立ち寄りました。",
+              "audio": "data/audio/2026-12-26/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The baker smiled and handed me a warm loaf that had just come out of the oven.",
+              "ja": "パン職人は笑顔で、オーブンから出たばかりの温かいパンを手渡してくれました。",
+              "audio": "data/audio/2026-12-26/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Such unscripted encounters give us a true sense of belonging wherever we go.",
+              "ja": "こうした筋書きのない出会いこそが、どこへ行っても本当の温もりを感じさせてくれます。",
+              "audio": "data/audio/2026-12-26/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261226-local-life-travel-discovery",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "The Pulse of Neighborhoods",
+          "titleJa": "街の鼓動を感じて",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Beyond the famous monuments and crowded tourist spots lies the quiet heartbeat of a destination.",
+              "ja": "有名な記念碑や混雑した観光地の向こう側に、旅先の静かな鼓動が息づいています。",
+              "audio": "data/audio/2026-12-26/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Strolling through an unfamiliar neighborhood at dawn allows you to witness the genuine rhythm of local routines.",
+              "ja": "夜明けの慣れない街並みを散策すると、地元の人々の飾らない日常の営みを目の当たりにすることができます。",
+              "audio": "data/audio/2026-12-26/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Observing a shopkeeper sweeping his porch or neighbors exchanging greetings over the fence brings a profound sense of connection.",
+              "ja": "店主が店の前を掃き清めていたり、近所の住民がフェンス越しに挨拶をかわしているのを見ると、深い絆のようなものが感じられます。",
+              "audio": "data/audio/2026-12-26/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These fleeting, ordinary moments often linger in our memories long after the journey has ended.",
+              "ja": "こうした束の間の日常の一コマこそが、旅が終わったあとも長く心に残るものです。",
+              "audio": "data/audio/2026-12-26/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261226-wembanyama-spurs-knicks-win",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Victoire des Spurs contre les Knicks",
+          "titleJa": "スパーズがニックスに勝利",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Les San Antonio Spurs ont gagné leur match de basket contre les New York Knicks vendredi.",
+              "ja": "金曜日、サンアントニオ・スパーズがニューヨーク・ニックスとのバスケットボールの試合に勝利しました。",
+              "audio": "data/audio/2026-12-26/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ce match important a eu lieu pendant la grande fête de Noël de la ligue américaine.",
+              "ja": "この重要な試合は、アメリカリーグの盛大なクリスマスの日に開催されました。",
+              "audio": "data/audio/2026-12-26/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les joueurs de New York sont bien revenus au score vers la fin de la rencontre.",
+              "ja": "ニューヨークの選手たちは試合終盤に素晴らしい追い上げを見せました。",
+              "audio": "data/audio/2026-12-26/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Mais le jeune joueur Victor Wembanyama a assuré la belle victoire de son équipe texane.",
+              "ja": "しかし、若い選手のヴィクター・ウェンバンヤマがテキサスチームの素晴らしい勝利を決定づけました。",
+              "audio": "data/audio/2026-12-26/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261226-wembanyama-spurs-knicks-win",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Wembanyama et les Spurs prennent leur revanche",
+          "titleJa": "ウェンバンヤマとスパーズが雪辱を果たす",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Vendredi dernier, les San Antonio Spurs ont triomphé des New York Knicks lors du traditionnel Christmas Day.",
+              "ja": "先週の金曜日、恒例のクリスマス・デイにおいて、サンアントニオ・スパーズがニューヨーク・ニックスを下して勝利しました。",
+              "audio": "data/audio/2026-12-26/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Malgré une belle égalisation des New-Yorkais à quelques minutes du terme, l'équipe texane a su garder son avantage.",
+              "ja": "試合終了数分前にニューヨーク勢による見事な同点劇があったものの、テキサスチームはリードを守り抜きました。",
+              "audio": "data/audio/2026-12-26/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le prodige Victor Wembanyama a brillamment scellé l'écart pour offrir la victoire à ses supporters.",
+              "ja": "天才プレイヤーのヴィクター・ウェンバンヤマが鮮やかに点差を広げ、サポーターたちに勝利をもたらしました。",
+              "audio": "data/audio/2026-12-26/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette belle performance permet à la franchise de prendre une revanche éclatante après sa défaite en finale.",
+              "ja": "この見事なパフォーマンスにより、チームは決勝戦での敗北の雪辱を華々しく果たすことができました。",
+              "audio": "data/audio/2026-12-26/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261226-wembanyama-spurs-knicks-win",
+          "date": "2026-12-26",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Les Spurs et Wembanyama s'imposent face aux Knicks",
+          "titleJa": "スパーズとウェンバンヤマがニックスを下し勝利を掴む",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/sports/20261225-nba-wembanyama-et-les-spurs-prennent-leur-revanche-face-aux-knicks",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "À l'occasion du prestigieux Christmas Day, les San Antonio Spurs ont conjuré le sort en s'imposant face aux New York Knicks.",
+              "ja": "名誉あるクリスマス・デイの折に、サンアントニオ・スパーズはニューヨーク・ニックスを下してジンクスを打破しました。",
+              "audio": "data/audio/2026-12-26/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Bien que l'adversaire ait recollé au score à l'approche du terme, la formation texane n'a pas fléchi dans les moments décisifs.",
+              "ja": "終盤に差し掛かる頃に相手チームに同点に追いつかれたものの、テキサスのチームは勝負所でも揺らぎませんでした。",
+              "audio": "data/audio/2026-12-26/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Inarrêtable, Victor Wembanyama a asséné les actions cruciales pour annihiler les derniers espoirs new-yorkais.",
+              "ja": "止まることを知らないヴィクター・ウェンバンヤマが決定的なプレイを繰り出し、ニューヨークの最後の望みを断ち切りました。",
+              "audio": "data/audio/2026-12-26/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette revanche hautement symbolique efface l'amertume de la finale perdue six mois plus tôt par la franchise.",
+              "ja": "この極めて象徴的な雪辱戦は、半年前にチームが味わった決勝敗退の苦い思いを払拭するものです。",
+              "audio": "data/audio/2026-12-26/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261226-winter-root-vegetables",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un repas simple d'hiver",
+          "titleJa": "冬のシンプルな食事",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce matin, je vais au marché pour acheter des légumes de saison.",
+              "ja": "今朝、私は旬の野菜を買いにマルシェへ向かいます。",
+              "audio": "data/audio/2026-12-26/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le marchand propose de jolies carottes et des navets bien frais.",
+              "ja": "八百屋の店先には、きれいなニンジンやとても新鮮なカブが並んでいます。",
+              "audio": "data/audio/2026-12-26/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "De retour à la maison, je prépare une soupe chaude avec ces produits.",
+              "ja": "家に戻ると、私はこれらの食材を使って温かいスープを準備します。",
+              "audio": "data/audio/2026-12-26/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette cuisine simple apporte beaucoup de douceur en cette saison froide.",
+              "ja": "この素朴な料理が、寒い季節にたくさんの優しさをもたらしてくれます。",
+              "audio": "data/audio/2026-12-26/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261226-winter-root-vegetables",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La magie des légumes d'hiver",
+          "titleJa": "冬野菜が織りなす魔法",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le froid de décembre m'invite à cuisiner de bons plats mijotés aux saveurs authentiques.",
+              "ja": "12月の寒さが、私を本格的な味わいの美味しい煮込み料理へと誘います。",
+              "audio": "data/audio/2026-12-26/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sur l'étal du marché de quartier, les légumes racines affichent des couleurs chaleureuses.",
+              "ja": "近所のマルシェの店先では、根菜たちが温かみのある彩りを見せています。",
+              "audio": "data/audio/2026-12-26/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je laisse doucement rôtir les panais et les pommes de terre avec un filet d'huile d'olive.",
+              "ja": "私はオリーブオイルを回しかけ、パースニップとジャガイモをゆっくりとローストします。",
+              "audio": "data/audio/2026-12-26/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel culinaire transforme la cuisine en un refuge parfumé et réconfortant.",
+              "ja": "この料理のルーティンが、キッチンを香りのよい癒しの隠れ家へと変えてくれます。",
+              "audio": "data/audio/2026-12-26/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261226-winter-root-vegetables",
+          "date": "2026-12-26",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Poésie de la table hivernale",
+          "titleJa": "冬の食卓が奏でる詩情",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Au cœur de l'hiver, la cuisine se fait l'écho d'une nature assoupie mais généreuse.",
+              "ja": "冬の真ん中で、台所はうたた寝しているかのように豊饒な自然のこだまを響かせます。",
+              "audio": "data/audio/2026-12-26/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En arpentant les travées du marché matinal, on redécouvre la noblesse discrète des produits bruts.",
+              "ja": "朝のマルシェの通路を歩きながら、私たちは素朴な食材が持つ控えめな気高さを再発見します。",
+              "audio": "data/audio/2026-12-26/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Loin des artifices, un simple gratin de courges dorées au four suffit à réchauffer les âmes.",
+              "ja": "小細工を抜きにして、オーブンで黄金色に焼いたカボチャのグラタン一つで、心は十分に温まります。",
+              "audio": "data/audio/2026-12-26/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ainsi se perpétue cette tradition domestique où chaque repas devient un hymne à la simplicité.",
+              "ja": "こうして、それぞれの食事がシンプルさへの賛歌となる家庭の伝統が受け継がれていくのです。",
+              "audio": "data/audio/2026-12-26/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
