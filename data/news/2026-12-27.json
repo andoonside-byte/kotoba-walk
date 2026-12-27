@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T09:26:19+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261227-israel-hezbollah-strike",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Israel Targets Hezbollah Commander",
+          "titleJa": "イスラエルがヒズボラの司令官を標的に",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Israel says it hit a top military leader of Hezbollah.",
+              "ja": "イスラエルは、ヒズボラの最高軍事指導者を攻撃したと発表しました。",
+              "audio": "data/audio/2026-12-27/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This big attack happened in an air strike today.",
+              "ja": "この大きな攻撃は、本日の空爆で行われました。",
+              "audio": "data/audio/2026-12-27/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "It is the biggest attack since the new leader took power.",
+              "ja": "これは、新しい指導者が政権を握って以来、最大の攻撃です。",
+              "audio": "data/audio/2026-12-27/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "People around the world are watching this situation closely.",
+              "ja": "世界中の人々がこの状況を注意深く見守っています。",
+              "audio": "data/audio/2026-12-27/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261227-israel-hezbollah-strike",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Major Israeli Air Strike Targets Hezbollah Leader",
+          "titleJa": "イスラエル軍による大規模空爆がヒズボラ司令官を直撃",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Israel announced that its military forces targeted a top commander of Hezbollah in a recent air strike.",
+              "ja": "イスラエルは、軍が最新の空爆でヒズボラの最高司令官を標的にしたと発表しました。",
+              "audio": "data/audio/2026-12-27/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This military action is considered the most significant attack against the group in recent weeks.",
+              "ja": "この軍事行動は、ここ数週間で同グループに対する最も重大な攻撃とみなされています。",
+              "audio": "data/audio/2026-12-27/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The strike comes shortly after Gadi Eisenkot became prime minister earlier this month.",
+              "ja": "この攻撃は、ガディ・アイゼンコットが今月初めに首相に就任した直後に行われました。",
+              "audio": "data/audio/2026-12-27/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "International observers are concerned that tensions in the region will continue to escalate rapidly.",
+              "ja": "国際的なオブザーバーたちは、地域の緊張が急速に高まり続けることを懸念しています。",
+              "audio": "data/audio/2026-12-27/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261227-israel-hezbollah-strike",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "High-Stakes Israeli Strike Targets Top Hezbollah Commander",
+          "titleJa": "緊迫する中東情勢、イスラエル軍がヒズボラ最高司令官を標的に大規模空爆",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "In a decisive escalation of hostilities, Israel confirmed that its air strike successfully targeted a top military commander of Hezbollah.",
+              "ja": "敵対行為の決定的なエスカレーションにおいて、イスラエルは空爆によってヒズボラの最高軍事司令官の標的化に成功したと確認しました。",
+              "audio": "data/audio/2026-12-27/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Marking a critical turning point, this operation constitutes the most substantial assault on the group since Prime Minister Gadi Eisenkot assumed office.",
+              "ja": "重大な転換点となるこの作戦は、ガディ・アイゼンコット首相が就任して以来、同グループに対する最も実質的な攻撃となります。",
+              "audio": "data/audio/2026-12-27/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Defense officials emphasized that the strategic strike was carefully calculated to disrupt ongoing militant operations in the region.",
+              "ja": "防衛当局者らは、この戦略的打撃が地域における過激派の継続的な活動を混乱させるために綿密に計算されたものであると強調しました。",
+              "audio": "data/audio/2026-12-27/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "As diplomatic channels struggle to de-escalate the conflict, global leaders remain deeply apprehensive about the looming threat of broader regional instability.",
+              "ja": "外交ルートが紛争の緊張緩和に苦慮する中、世界の指導者たちは、広範囲に及ぶ地域的混乱という差し迫った脅威について深く懸念し続けています。",
+              "audio": "data/audio/2026-12-27/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261227-morning-housework-music",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Music for Morning Chores",
+          "titleJa": "朝の家事を楽しくする音楽",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I like to listen to my favorite radio station while cleaning the house.",
+              "ja": "家を掃除しているとき、お気に入りのラジオ局を聴くのが好きです。",
+              "audio": "data/audio/2026-12-27/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "A cheerful song makes washing the dishes much more fun.",
+              "ja": "明るい曲がかかると、お皿洗いがずっと楽しくなります。",
+              "audio": "data/audio/2026-12-27/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "My cat sits by the window and listens to the gentle jazz with me.",
+              "ja": "愛猫が窓辺に座り、私と一緒に優しいジャズを聴いています。",
+              "audio": "data/audio/2026-12-27/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Good music turns simple chores into a peaceful morning moment.",
+              "ja": "良い音楽があれば、簡単な家事も穏やかな朝のひとときに変わります。",
+              "audio": "data/audio/2026-12-27/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261227-morning-housework-music",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Soundtrack of My Morning Routine",
+          "titleJa": "私の朝のルーティンを彩るサウンドトラック",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Turning on a cozy morning podcast helps me start the day with a smile.",
+              "ja": "心地よい朝のポッドキャストをつけると、笑顔で一日を始めることができます。",
+              "audio": "data/audio/2026-12-27/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The rhythm of the host's voice matches the steady pace of sweeping the floors.",
+              "ja": "パーソナリティの声のテンポが、床を掃く一定のリズムとぴったり合います。",
+              "audio": "data/audio/2026-12-27/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "As the coffee maker begins to brew, soft acoustic melodies fill the kitchen.",
+              "ja": "コーヒーメーカーが豆を淹れ始めると、柔らかいアコースティックのメロディがキッチンを満たします。",
+              "audio": "data/audio/2026-12-27/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This simple audio background transforms routine tasks into a comforting ritual.",
+              "ja": "このささやかな音楽や声の背景が、日課の作業を心安らぐ儀式に変えてくれます。",
+              "audio": "data/audio/2026-12-27/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261227-morning-housework-music",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Melodies for Daily Housework",
+          "titleJa": "日々の家事を彩るメロディ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Accompanying my morning chores with a curated broadcast turns mundane tasks into a sensory delight.",
+              "ja": "朝の家事に厳選されたラジオ番組を添えることで、何気ない作業が感覚的な喜びに変わります。",
+              "audio": "data/audio/2026-12-27/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The gentle banter of the morning hosts provides pleasant company while I organize the kitchen.",
+              "ja": "朝のパーソナリティたちの穏やかなおしゃべりは、キッチンを片付ける間、心地よい話し相手となってくれます。",
+              "audio": "data/audio/2026-12-27/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Steeped in familiar tunes, the winter sunlight streams through the windowpane as I wipe down the counters.",
+              "ja": "なじみ深い曲に包まれながら、カウンターを拭き上げる私の横を、冬の陽光が窓ガラスから差し込みます。",
+              "audio": "data/audio/2026-12-27/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "By blending purposeful housework with uplifting audio, the entire room resonates with a quiet warmth.",
+              "ja": "意味のある家事と心を高揚させる音声を組み合わせることで、部屋全体が静かな温もりに包まれます。",
+              "audio": "data/audio/2026-12-27/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261227-gaza-strikes-hamas-leader",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Neuf morts dans des frappes à Gaza",
+          "titleJa": "ガザ地区の空爆で9人が死亡",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un dirigeant du Hamas a été tué samedi lors de frappes israéliennes à Gaza.",
+              "ja": "土曜日、ガザ地区におけるイスラエルの空爆でハマスの指導者が殺害されました。",
+              "audio": "data/audio/2026-12-27/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Neuf autres personnes ont perdu la vie, incluant également un enfant.",
+              "ja": "子ども1人を含め、他の9人の人々も命を落としました。",
+              "audio": "data/audio/2026-12-27/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette tragédie survient malgré le cessez-le-feu qui est actuellement en vigueur.",
+              "ja": "この悲劇は、現在発効している停戦合意にもかかわらず発生しました。",
+              "audio": "data/audio/2026-12-27/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le nouveau Premier ministre israélien affirme que son pays restera longtemps dans la région.",
+              "ja": "イスラエルの新しい首相は、自国がその地域に長く留まると主張しています。",
+              "audio": "data/audio/2026-12-27/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261227-gaza-strikes-hamas-leader",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Frappes israéliennes à Gaza malgré la trêve",
+          "titleJa": "休戦にもかかわらずガザで続くイスラエルの空爆",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un important dirigeant du Hamas a succombé à des frappes menées par Israël dans la bande de Gaza.",
+              "ja": "ガザ地区におけるイスラエル軍の空爆により、ハマスの高官が命を落としました。",
+              "audio": "data/audio/2026-12-27/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le bilan total s'élève à dix victimes, parmi lesquelles figurent plusieurs civils et un enfant.",
+              "ja": "全体の死者数は10人に上り、その中には複数の民間人と子ども1人が含まれています。",
+              "audio": "data/audio/2026-12-27/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ces attaques persistent en dépit du cessez-le-feu censé stabiliser la situation sur place.",
+              "ja": "これらの攻撃は、現地情勢を安定させるはずの停戦合意に反して続いています。",
+              "audio": "data/audio/2026-12-27/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le chef du gouvernement israélien a récemment rappelé que ses troupes ne quitteraient pas la zone prochainement.",
+              "ja": "イスラエル政府の首脳は最近、自軍が近い将来にその地域から撤退することはないと改めて表明しました。",
+              "audio": "data/audio/2026-12-27/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261227-gaza-strikes-hamas-leader",
+          "date": "2026-12-27",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Escalade meurtrière à Gaza : un haut responsable du Hamas abattu",
+          "titleJa": "ガザにおける致命的な緊張激化：ハマスの高官が殺害される",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261226-gaza-neuf-morts-dans-frappes-isra%C3%A9liennes-dont-dirigeant-hamas-guerre-gadi-eisenkot",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un haut responsable du Hamas a péri samedi dans de nouvelles frappes israéliennes ciblant la bande de Gaza.",
+              "ja": "ガザ地区を標的にしたイスラエル軍による新たな空爆により、土曜日にハマスの高官が命を失いました。",
+              "audio": "data/audio/2026-12-27/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le drame a fait au total dix morts, incluant un mineur, fragilisant davantage le fragile cessez-le-feu.",
+              "ja": "この惨事により未成年者を含む計10人が死亡し、脆弱な停戦状態を一段と揺るがすことになりました。",
+              "audio": "data/audio/2026-12-27/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette recrudescence de violence survient alors que les accords de trêve volent en éclats face aux réalités du terrain.",
+              "ja": "この暴力の再燃は、現地の現実を前に停戦合意が完全に崩れ去る中で起きています。",
+              "audio": "data/audio/2026-12-27/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Le Premier ministre israélien a d'ailleurs signifié que l'armée maintiendrait sa présence dans l'enclave pour une durée indéterminée.",
+              "ja": "さらに、イスラエル首相は軍が不特定の期間にわたって飛び地への駐留を維持する意向であることを明確に示しました。",
+              "audio": "data/audio/2026-12-27/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261227-winter-park-stroll",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La promenade d'hiver",
+          "titleJa": "冬の散歩",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, j'aime marcher dans le parc près de chez moi.",
+              "ja": "朝、私は自宅近くの公園を歩くのが好きです。",
+              "audio": "data/audio/2026-12-27/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les arbres n'ont plus de feuilles et le sol est blanc de givre.",
+              "ja": "木々には葉がなく、地面は霜で白くなっています。",
+              "audio": "data/audio/2026-12-27/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je bois un chocolat chaud en regardant les oiseaux.",
+              "ja": "鳥たちを眺めながら、ホットチョコレートを飲みます。",
+              "audio": "data/audio/2026-12-27/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette petite promenade me donne beaucoup d'énergie pour la journée.",
+              "ja": "このちょっとした散歩が、一日のためのたくさんのエネルギーをくれます。",
+              "audio": "data/audio/2026-12-27/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261227-winter-park-stroll",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Les secrets du parc en hiver",
+          "titleJa": "冬の公園の秘密",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Quand le froid s'installe, le parc municipal revet une atmosphere de paisible solitude.",
+              "ja": "寒さが本格的になると、市営公園は穏やかな孤独の雰囲気に包まれます。",
+              "audio": "data/audio/2026-12-27/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prends le temps d'observer la lumiere pale qui traverse les branches endormies.",
+              "ja": "眠っている枝の間を通り抜ける淡い光を、私は時間をかけて観察します。",
+              "audio": "data/audio/2026-12-27/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Quelques passants saluent d'un signe de tete en souriant sous leurs echarpes en laine.",
+              "ja": "何人かの通行人が、ウールのマフラーの下で微笑みながら会釈を交わします。",
+              "audio": "data/audio/2026-12-27/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces moments de calme matinal offrent une pause bienvenue dans le rythme de la semaine.",
+              "ja": "こうした朝の静けさのひとときは、一週間のリズムの中に嬉しい小休止を与えてくれます。",
+              "audio": "data/audio/2026-12-27/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261227-winter-park-stroll",
+          "date": "2026-12-27",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'elegance discrete d'une matinee hivernale",
+          "titleJa": "冬の朝の控えめなエレガンス",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "S'attarder le matin le long des allees givrees revele une beaute que la foule estivale dissimule.",
+              "ja": "霜柱の立つ小道に沿って朝のひとときを過ごすことは、夏の喧騒が隠してしまう美しさを明らかにします。",
+              "audio": "data/audio/2026-12-27/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Sous les pas, le gravier craque tandis que le souffle s'eleve en legers nuages blancs dans l'air vif.",
+              "ja": "足元では砂利が鳴り、澄んだ空気の中では自分の息が白い小さな雲となって立ち上ります。",
+              "audio": "data/audio/2026-12-27/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Loin de l'agitation urbaine, chaque coin de verdure endormie invite a une contemplation interieure.",
+              "ja": "都会のざわめきから離れ、眠る緑の隅々は内省的な鑑賞へと誘ってくれます。",
+              "audio": "data/audio/2026-12-27/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette deambulation solitaire insuffle une serenite profonde qui accompagne durablement le reste de la journee.",
+              "ja": "この孤独な散策は深い穏やかさを吹き込み、その後の残りの一日を長く支えてくれるのです。",
+              "audio": "data/audio/2026-12-27/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
