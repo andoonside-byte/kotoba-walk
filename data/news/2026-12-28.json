@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:45:31+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261228-serbia-student-election-victory",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Students Win Election in Serbia",
+          "titleJa": "セルビアで学生たちが選挙に勝利",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A student group won a big victory in Serbia.",
+              "ja": "セルビアで学生グループが大きな勝利を収めました。",
+              "audio": "data/audio/2026-12-28/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Radomir Saicic ran for president as their candidate.",
+              "ja": "ラドミル・サイチッチ氏が彼らの候補として大統領選に出馬しました。",
+              "audio": "data/audio/2026-12-28/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "He got eighty-three percent of the vote in early counts.",
+              "ja": "初期の開票結果で、彼は得票率の83パーセントを獲得しました。",
+              "audio": "data/audio/2026-12-28/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Many people are very happy about this new change.",
+              "ja": "多くの人々はこの新しい変化をとても喜んでいます。",
+              "audio": "data/audio/2026-12-28/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261228-serbia-student-election-victory",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Student Movement Triumphs in Serbian Election",
+          "titleJa": "セルビアの大統領選で学生運動が勝利を収める",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Serbia has seen a major political shift after a student movement declared victory.",
+              "ja": "学生運動が勝利を宣言したことで、セルビアには大きな政治的転換が訪れました。",
+              "audio": "data/audio/2026-12-28/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The presidential candidate backed by the students secured an overwhelming majority.",
+              "ja": "学生たちが支持した大統領候補が、圧倒的な多数の票を獲得しました。",
+              "audio": "data/audio/2026-12-28/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Preliminary data from independent pollsters shows he won over eighty percent support.",
+              "ja": "独立系世論調査機関の初期データによると、同氏は8割以上の支持を獲得しました。",
+              "audio": "data/audio/2026-12-28/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This unexpected result marks a historic moment for the country's young voters.",
+              "ja": "この予想外の結果は、同国の若い有権者にとって歴史的な瞬間となります。",
+              "audio": "data/audio/2026-12-28/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261228-serbia-student-election-victory",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Student-Led Coalition Claims Landslide Victory in Serbian Presidential Race",
+          "titleJa": "セルビア大統領選で学生主導の連合が地すべり的勝利を宣言",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A prominent student-led movement has decisively claimed victory in the latest presidential election in Serbia.",
+              "ja": "セルビアで行われた最新の大統領選において、著名な学生主導の運動が決定的な勝利を宣言しました。",
+              "audio": "data/audio/2026-12-28/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Carried by a wave of public discontent, candidate Radomir Saicic dominated the polls from the beginning.",
+              "ja": "世間の不満の波に乗る形で、候補者のラドミル・サイチッチ氏が最初から世論調査をリードしました。",
+              "audio": "data/audio/2026-12-28/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "According to preliminary figures released by election monitors, he captured an astounding eighty-three percent of the ballots.",
+              "ja": "選挙監視団が発表した速報値によれば、同氏は驚異的な83パーセントの票を獲得しました。",
+              "audio": "data/audio/2026-12-28/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Political analysts suggest this unprecedented triumph will fundamentally reshape the nation's political landscape.",
+              "ja": "政治アナリストたちは、この前例のない勝利が国の政治情勢を根本から塗り替えるだろうと指摘しています。",
+              "audio": "data/audio/2026-12-28/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261228-winter-soup-and-wellness",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Warm Soup for Winter",
+          "titleJa": "冬の温かいスープ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter cold days make me want warm food every morning.",
+              "ja": "冬の寒い日は、毎朝温かい食べ物が食べたくなります。",
+              "audio": "data/audio/2026-12-28/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to cook a simple vegetable soup in my kitchen.",
+              "ja": "キッチンでシンプルな野菜スープを作るのが好きです。",
+              "audio": "data/audio/2026-12-28/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Carrots and potatoes taste very sweet when they are hot.",
+              "ja": "ニンジンもジャガイモも、温かいととても甘い味がします。",
+              "audio": "data/audio/2026-12-28/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This warm soup helps my body stay healthy all day.",
+              "ja": "この温かいスープは、一日中体を健康に保つのに役立ちます。",
+              "audio": "data/audio/2026-12-28/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261228-winter-soup-and-wellness",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "A Cozy Bowl of Morning Soup",
+          "titleJa": "朝の心地よいスープのボウル",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "When the winter frost arrives, my morning routine naturally shifts toward warming foods.",
+              "ja": "冬の霜が降りる季節になると、私の朝のルーティンは自然と温まる食べ物へとシフトします。",
+              "audio": "data/audio/2026-12-28/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Simmering a pot of homemade vegetable soup fills the kitchen with a comforting aroma.",
+              "ja": "自家製野菜スープを鍋で煮込むと、心地よい香りがキッチンいっぱいに広がります。",
+              "audio": "data/audio/2026-12-28/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I always add some seasonal root vegetables because they provide gentle energy for the day.",
+              "ja": "一日のための優しいエネルギーをくれるので、いつも季節の根菜を加えます。",
+              "audio": "data/audio/2026-12-28/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Sipping this hot broth slowly helps me wake up peacefully and protects me from the cold.",
+              "ja": "この熱いスープをゆっくりとすする時間は、穏やかに目覚めさせてくれ、寒さからも守ってくれます。",
+              "audio": "data/audio/2026-12-28/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261228-winter-soup-and-wellness",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Nurturing the Body with Winter Broths",
+          "titleJa": "冬のスープで体を慈しむ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "As winter temperatures drop and seasonal fatigue sets in, prioritizing inner wellness becomes essential.",
+              "ja": "冬の気温が下がり季節性の疲労が蓄積するにつれて、内側からのウェルネスを優先することが不可欠になります。",
+              "audio": "data/audio/2026-12-28/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I find great comfort in preparing a nourishing pot of slow-cooked vegetable broth at dawn.",
+              "ja": "夜明けにじっくり煮込んだ滋養あふれる野菜スープを準備することに、大きな心地よさを感じています。",
+              "audio": "data/audio/2026-12-28/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "By incorporating nutrient-dense root vegetables, each bowl delivers both sustained vitality and deep warmth.",
+              "ja": "栄養価の高い根菜を取り入れることで、どのボウルからも持続的な活力と深い温もりが得られます。",
+              "audio": "data/audio/2026-12-28/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Taking time to savor this steaming remedy anchors my morning and shields me against the winter chill.",
+              "ja": "湯気立つこの温かな救済を味わう時間を取ることで、朝の心が落ち着き、冬の寒さから身を守ることができます。",
+              "audio": "data/audio/2026-12-28/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261228-trump-chip-export-law",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Trump et les puces électroniques",
+          "titleJa": "トランプ大統領と半導体",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Congrès américain a voté une nouvelle loi sur les puces d'intelligence artificielle.",
+              "ja": "米国議会は人工知能向け半導体に関する新しい法案を可決しました。",
+              "audio": "data/audio/2026-12-28/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Donald Trump a déclaré dimanche qu'il ne signerait pas ce texte officiel.",
+              "ja": "ドナルド・トランプ大統領は日曜日、この公式文書には署名しないと宣言しました。",
+              "audio": "data/audio/2026-12-28/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cependant, il a choisi de laisser entrer cette loi en vigueur sans opposition.",
+              "ja": "しかし、彼は反対せずにこの法律を発効させることを選びました。",
+              "audio": "data/audio/2026-12-28/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il pense que cette décision est dangereuse pour la sécurité du pays.",
+              "ja": "彼は、この決定が国の安全保障にとって危険であると考えています。",
+              "audio": "data/audio/2026-12-28/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261228-trump-chip-export-law",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Restrictions sur les exportations de puces",
+          "titleJa": "半導体輸出制限",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le Congrès a adopté presque à l'unanimité un projet de loi durcissant l'exportation de puces avancées.",
+              "ja": "議会は、高度な半導体の輸出を厳格化する法案をほぼ満場一致で可決しました。",
+              "audio": "data/audio/2026-12-28/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Bien que le président ait refusé de signer le document, il a décidé de ne pas y opposer son veto.",
+              "ja": "大統領はその書類への署名を拒否したものの、拒否権を行使しないことを決めました。",
+              "audio": "data/audio/2026-12-28/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Donald Trump qualifie cette mesure de très nuisible pour la sécurité nationale des États-Unis.",
+              "ja": "ドナルド・トランプ氏は、この措置は米国の国家安全保障にとって非常に有害であると評しています。",
+              "audio": "data/audio/2026-12-28/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il affirme également que cela pourrait gravement endommager les relations diplomatiques avec Pékin.",
+              "ja": "彼はまた、これが北京との外交関係に深刻な損害を与える可能性があると主張しています。",
+              "audio": "data/audio/2026-12-28/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261228-trump-chip-export-law",
+          "date": "2026-12-28",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Puces électroniques : l'arbitrage ambigu de la Maison-Blanche",
+          "titleJa": "半導体：ホワイトハウスの曖昧な裁定",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/%C3%A9co-tech/20261227-ia-restriction-exportation-puces-trump-ne-signera-pas-loi-mais-laissera-entrer-en-vigueur-chine",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En dépit du vote quasi unanime du Congrès renforçant le contrôle des exportations de semi-conducteurs, l'exécutif a adopté une position singulière.",
+              "ja": "半導体の輸出管理を強化する議会のほぼ満場一致の投票にもかかわらず、行政府は異例の姿勢をとりました。",
+              "audio": "data/audio/2026-12-28/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Refusant d'apposer sa signature sur le texte législatif, le chef de l'État a néanmoins choisi de le laisser s'appliquer sans entrave.",
+              "ja": "立法文書への署名を拒否した国家元首であったが、それにもかかわらず、何らの妨げもなしにそれを施行させる道を選びました。",
+              "audio": "data/audio/2026-12-28/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Qualifiant la législation d'extrêmement préjudiciable pour la souveraineté, le président redoute des répercussions fâcheuses.",
+              "ja": "この法律を国家主権にとって極めて有害なものと位置づけ、大統領は不都合な影響を懸念しています。",
+              "audio": "data/audio/2026-12-28/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Il redoute par-dessus tout que cette initiative ne vienne fragiliser irrémédiablement le dialogue stratégique avec la Chine.",
+              "ja": "彼は何よりも、この主導権が中国との戦略的対話を回復不能なまでに弱体化させるのではないかと恐れています。",
+              "audio": "data/audio/2026-12-28/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261228-evening-relaxation-ritual",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "La douce routine du soir",
+          "titleJa": "心地よい夜のルーティン",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le soir arrive doucement sur les toits de Paris et apporte un peu de calme.",
+              "ja": "パリの屋根々に静かに夜が訪れ、穏やかさをもたらします。",
+              "audio": "data/audio/2026-12-28/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prépare une tisane chaude avec un peu de miel et de citron.",
+              "ja": "少しのハチミツとレモンを入れて、温かいハーブティーを淹れます。",
+              "audio": "data/audio/2026-12-28/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je lis un bon livre dans mon fauteuil près de la lampe.",
+              "ja": "ランプのそばの心地よい椅子に座り、良い本を読みます。",
+              "audio": "data/audio/2026-12-28/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette habitude simple me aide à dormir profondément toute la nuit.",
+              "ja": "このシンプルな習慣が、夜の間ずっと深く眠るのを助けてくれます。",
+              "audio": "data/audio/2026-12-28/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261228-evening-relaxation-ritual",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Vers une nuit paisible",
+          "titleJa": "安らかな眠りへ向かって",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque la ville s'apaise, je prends le temps de ralentir mon propre rythme.",
+              "ja": "街が静まり返る頃、私は自分自身のペースをゆっくり落とす時間を大切にしています。",
+              "audio": "data/audio/2026-12-28/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Dans la cuisine, je fais infuser quelques feuilles de verveine aux notes douces.",
+              "ja": "台所で、優しい香りのするクマツヅラの葉をゆっくりとお湯に浸します。",
+              "audio": "data/audio/2026-12-28/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Éloigné des écrans lumineux, mon esprit vagabonde au fil des pages d'un roman.",
+              "ja": "明るい画面から離れ、私の心は小説のページをめくりながら彷徨います。",
+              "audio": "data/audio/2026-12-28/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rituel nocturne prépare délicatement mon corps à un sommeil réparateur.",
+              "ja": "この夜の儀式が、疲れた体を修復するための眠りへと優しく導いてくれます。",
+              "audio": "data/audio/2026-12-28/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261228-evening-relaxation-ritual",
+          "date": "2026-12-28",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art de l'apaisement nocturne",
+          "titleJa": "夜の平穏を演出する芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dès que le crépuscule enveloppe les boulevards parisiens, s'établit une parenthèse de sérénité indispensable.",
+              "ja": "パリの大通りを薄暮が包み込むやいなや、不可欠な平穏のひとときが訪れます。",
+              "audio": "data/audio/2026-12-28/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En faisant infuser des plantes odorantes, l'on instaure un prélude olfactif propice au lâcher-prise.",
+              "ja": "香り高い植物を煎じることで、思考を手放すのにふさわしい芳香の序曲が生まれます。",
+              "audio": "data/audio/2026-12-28/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Se tourner vers la lecture analogique permet de dissoudre les tensions accumulées au fil de la journée.",
+              "ja": "紙の本を読むことに立ち返ることで、日々のうちに蓄積された緊張感を溶かすことができます。",
+              "audio": "data/audio/2026-12-28/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette transition intime entre l'effervescence diurne et le repos garantit une nuit profondément régénératrice.",
+              "ja": "日中の喧騒と休息のあいだにあるこの密やかな移行こそが、深く心身を癒やす夜を保証してくれます。",
+              "audio": "data/audio/2026-12-28/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
