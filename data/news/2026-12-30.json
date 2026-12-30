@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T10:48:12+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261230-un-meeting-cuba-strike",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "US Under Fire Over Cuba Attack",
+          "titleJa": "アメリカのキューバ攻撃、国連で批判を浴びる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United States recently launched a military strike against Cuba.",
+              "ja": "アメリカは最近、キューバに対して軍事攻撃を行いました。",
+              "audio": "data/audio/2026-12-30/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "China and Russia strongly criticized this action at the United Nations.",
+              "ja": "中国とロシアは、国連でこの行動を強く非難しました。",
+              "audio": "data/audio/2026-12-30/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The UN chief said the attack broke international law.",
+              "ja": "国連事務総長は、この攻撃が国際法に違反したと述べました。",
+              "audio": "data/audio/2026-12-30/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "However, the United States defended its attack during the meeting.",
+              "ja": "しかし、アメリカはその会合の場で攻撃を正当化しました。",
+              "audio": "data/audio/2026-12-30/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261230-un-meeting-cuba-strike",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Global Backlash Against US Strike on Cuba",
+          "titleJa": "アメリカのキューバ攻撃に対する世界の反発",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United Nations held an emergency meeting following a US military strike in Cuba.",
+              "ja": "国連は、アメリカによるキューバでの軍事攻撃を受けて緊急会合を開催しました。",
+              "audio": "data/audio/2026-12-30/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "During the session, China and Russia expressed fierce criticism regarding the operation.",
+              "ja": "そのセッションの最中、中国とロシアはこの作戦に対して猛烈な批判を表明しました。",
+              "audio": "data/audio/2026-12-30/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "UN Secretary General António Guterres accused Washington of breaching international law.",
+              "ja": "国連のグテーレス事務総長は、ワシントンが国際法に違反したと非難しました。",
+              "audio": "data/audio/2026-12-30/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Despite heavy global criticism, American officials firmly defended their military action.",
+              "ja": "世界からの激しい批判にもかかわらず、アメリカの当局者たちは自国の軍事行動を毅然と擁護しました。",
+              "audio": "data/audio/2026-12-30/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261230-un-meeting-cuba-strike",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Emergency UN Session Over Controversial US Strike in Cuba",
+          "titleJa": "キューバへの米軍攻撃をめぐり国連で緊急会合",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "An emergency UN meeting was convened after the United States carried out a controversial military strike against Cuba.",
+              "ja": "アメリカがキューバに対して物議を醸す軍事攻撃を実行したことを受け、国連の緊急会合が招集されました。",
+              "audio": "data/audio/2026-12-30/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Representing the opposition, China and Russia vocalized intense condemnation during the high-stakes diplomatic session.",
+              "ja": "反対派を代表して、中国とロシアはその緊迫した外交の場で激しい非難の声を上げました。",
+              "audio": "data/audio/2026-12-30/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Furthermore, UN Secretary General António Guterres formally accused Washington of violating established international law.",
+              "ja": "さらに、グテーレス国連事務総長は、ワシントンが確立された国際法に違反していると正式に非難しました。",
+              "audio": "data/audio/2026-12-30/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "In response to the mounting international pressure, US representatives robustly defended the necessity of the military operation.",
+              "ja": "高まる国際的な圧力に対し、アメリカの代表者たちは軍事作戦の必要性を力強く擁護しました。",
+              "audio": "data/audio/2026-12-30/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261230-discovering-new-neighborhood-views",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A New View on My Bike",
+          "titleJa": "自転車で見つけた新しい風景",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Today I decided to ride my bicycle along a different street.",
+              "ja": "今日はいつもとは違う道を自転車で走ることにしました。",
+              "audio": "data/audio/2026-12-30/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I noticed a small community garden full of green plants.",
+              "ja": "緑の植物がたくさんある小さなコミュニティガーデンに気づきました。",
+              "audio": "data/audio/2026-12-30/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "An old wooden bench stood quietly under a big tree.",
+              "ja": "大きな木の下に、古い木製のベンチが静かに置かれていました。",
+              "audio": "data/audio/2026-12-30/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Slow travel helps me see the hidden beauty of my town.",
+              "ja": "ゆっくりとした移動のおかげで、町の隠れた美しさがよく見えてきます。",
+              "audio": "data/audio/2026-12-30/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261230-discovering-new-neighborhood-views",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Finding Fresh Scenery on Two Wheels",
+          "titleJa": "2つの車輪で見つける新鮮な景色",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stepping away from my usual driving route completely transformed my morning commute.",
+              "ja": "いつもの運転ルートを変えただけで、朝の通勤時間がすっかり生まれ変わりました。",
+              "audio": "data/audio/2026-12-30/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Pedaling slowly allowed me to catch the rich aroma of roasted coffee beans from a corner shop.",
+              "ja": "ゆっくりとペダルを漕いだおかげで、街角のショップから漂う焙煎コーヒーの豊かな香りに気づくことができました。",
+              "audio": "data/audio/2026-12-30/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I spotted a colorful mural painted on the side of a brick bakery.",
+              "ja": "レンガ造りのパン屋さんの壁に描かれた、色鮮やかな壁画を見つけました。",
+              "audio": "data/audio/2026-12-30/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Riding at a gentle pace always reveals wonderful details I usually miss in a rush.",
+              "ja": "ゆっくりとしたペースで走ると、急いでいるときには見落としてしまう素敵なディテールがいつも見えてきます。",
+              "audio": "data/audio/2026-12-30/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261230-discovering-new-neighborhood-views",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Unveiling Hidden Neighborhood Gems",
+          "titleJa": "隠れた近所の宝石を発見する",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Trading the familiar car window for a bicycle handlebar instantly recalibrated my relationship with the surrounding neighborhood.",
+              "ja": "見慣れた車の窓を自転車のハンドルに持ち替えたことで、周囲の街との関係が瞬く間に新鮮なものになりました。",
+              "audio": "data/audio/2026-12-30/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Navigating the quieter backstreets on a crisp morning exposes architectural nuances and seasonal changes that vehicular traffic simply obscures.",
+              "ja": "肌寒い朝に静かな裏道を巡ることで、車の交通量によって見えなくなっていた建築の妙や季節の移り変わりがくっきりと浮かび上がります。",
+              "audio": "data/audio/2026-12-30/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I paused briefly beside a sunlit pocket park where elderly neighbors were exchanging cheerful morning greetings.",
+              "ja": "陽光差し込む小さなポケットパークのそばで少し足を止めると、近所のお年寄りたちが明るい朝の挨拶を交わしていました。",
+              "audio": "data/audio/2026-12-30/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "This deliberate shift toward slow mobility continues to remind me that genuine wonder often resides just around the corner.",
+              "ja": "ゆっくりとした移動への意識的なシフトは、本当の驚きや発見がすぐ身近な曲がり角に潜んでいることを思い出させてくれます。",
+              "audio": "data/audio/2026-12-30/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261230-congo-opposition-figures-released",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Deux opposants libérés au Congo",
+          "titleJa": "コンゴで野党の有力政治家2人が釈放される",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Mardi au Congo, deux opposants importants ont retrouvé la liberté.",
+              "ja": "火曜日、コンゴで野党の重要な政治家2人が自由を取り戻しました。",
+              "audio": "data/audio/2026-12-30/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ils avaient passé de nombreuses années en prison depuis leur condamnation.",
+              "ja": "彼らは有罪判決を受けて以来、長年を刑務所で過ごしていました。",
+              "audio": "data/audio/2026-12-30/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Leur avocat a annoncé qu'ils ont bénéficié d'une grâce présidentielle.",
+              "ja": "彼らの弁護人は、彼らが大統領恩赦を受けたことを発表しました。",
+              "audio": "data/audio/2026-12-30/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette décision surprend et réjouit leurs familles ainsi que leurs partisans.",
+              "ja": "この決定は、家族や支持者たちを驚かせ、そして喜ばせています。",
+              "audio": "data/audio/2026-12-30/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261230-congo-opposition-figures-released",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Libération surprise de figures de l'opposition au Congo-Brazzaville",
+          "titleJa": "コンゴ・ブラザビルで野党有力者の電撃的釈放",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'ancien chef d'état-major Mokoko et l'ex-ministre Okombi Salissa ont été libérés ce mardi.",
+              "ja": "元参謀総長のモココ氏と元大臣のオコンビ・サリッサ氏が今週火曜日に釈放されました。",
+              "audio": "data/audio/2026-12-30/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Condamnés à vingt ans de réclusion par le passé, ils purgaient de lourdes peines.",
+              "ja": "過去に禁錮20年の判決を受けていた彼らは、重い刑期に服していました。",
+              "audio": "data/audio/2026-12-30/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Selon leur conseil juridique, cette libération fait suite à une mesure de grâce présidentielle.",
+              "ja": "弁護団によれば、今回の釈放は大統領による恩赦措置に伴うものだということです。",
+              "audio": "data/audio/2026-12-30/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cet événement politique majeur insuffle un nouvel espoir parmi leurs sympathisants.",
+              "ja": "この重大な政治的出来事は、支持者たちの間に新たな希望を吹き込んでいます。",
+              "audio": "data/audio/2026-12-30/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261230-congo-opposition-figures-released",
+          "date": "2026-12-30",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Congo-Brazzaville : élargissement de Jean-Marie Michel Mokoko et André Okombi Salissa",
+          "titleJa": "コンゴ共和国：ジャン＝マリー・ミシェル・モココ氏とアンドレ・オコンビ・サリッサ氏の釈放",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/afrique/20261230-congo-brazzaville-deux-figures-opposition-jean-marie-michel-mokoko-okombi-andre-okombi-salissa-liberees-sassou-guesso-prison",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Incarcérés depuis plusieurs années à la suite de procès controversés, deux irréductibles opposants congolais ont enfin recouvre la liberté ce mardi.",
+              "ja": "物議を醸した裁判の結果、長年投獄されていたコンゴの譲れない野党指導者2人が、ついに今週火曜日に自由の身となりました。",
+              "audio": "data/audio/2026-12-30/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ayant écopé de peines de vingt ans d'emprisonnement en 2018 et 2019, leur détention symbolisait les tensions politiques persistantes dans le pays.",
+              "ja": "2018年と2019年に懲役20年の判決を言い渡されていた彼らの拘留は、国内に燻り続ける政治的緊張を象徴していました。",
+              "audio": "data/audio/2026-12-30/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "D'après les déclarations corroborées par leurs avocats, cette mesure d'apaisement découlerait directement d'une grâce accordée par le chef de l'État.",
+              "ja": "弁護士らによって裏付けられた発言によると、この懐柔策は国家元首によって与えられた恩赦に直接起因している模様です。",
+              "audio": "data/audio/2026-12-30/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Quoiqu'inattendu, ce dénouement suscite de vives réactions au sein de la classe politique, ouvrant potentiellement la voie à un dialogue national.",
+              "ja": "予期せぬものではあったものの、この結末は政治家層の間で激しい反応を呼び起こし、国民対話への道を潜在的に切り開くものとなっています。",
+              "audio": "data/audio/2026-12-30/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261230-saturday-market-stroll",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Le charme du marché de quartier",
+          "titleJa": "近所のマルシェの魅力",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le samedi matin, j'aime visiter le petit marché de mon quartier.",
+              "ja": "土曜日の朝、私は近所の小さなマルシェに行くのが好きです。",
+              "audio": "data/audio/2026-12-30/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Les marchands disposent des fruits frais et des fromages sur leurs tables.",
+              "ja": "商使たちはテーブルの上に新鮮な果物やチーズを並べています。",
+              "audio": "data/audio/2026-12-30/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je discute souvent avec le boulanger pour choisir mon pain croustillant.",
+              "ja": "私はパリッとしたパンを選ぶために、よくパン屋さんとおしゃべりをします。",
+              "audio": "data/audio/2026-12-30/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette promenade matinale apporte toujours une touche de douceur à ma journée.",
+              "ja": "この朝の散歩は、いつも一日に優しさを添えてくれます。",
+              "audio": "data/audio/2026-12-30/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261230-saturday-market-stroll",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Flânerie gourmande au marché",
+          "titleJa": "マルシェでの美食のそぞろ歩き",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque le week-end arrive, la place du village s'anime au rythme des étals colorés.",
+              "ja": "週末が訪れると、色とりどりの屋台のリズムに合わせて村の広場が活気づきます。",
+              "audio": "data/audio/2026-12-30/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "On prend le temps de saluer les producteurs locaux et de goûter leurs délicieuses spécialités.",
+              "ja": "私たちは地元の生産者に挨拶をし、美味しい特産品を味わうゆったりとした時間を過ごします。",
+              "audio": "data/audio/2026-12-30/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Un bouquet de fleurs de saison et quelques herbes fraîches complètent mon panier.",
+              "ja": "季節の花束といくつかの新鮮なハーブが、私のかごの中身をいっぱいにしてくれます。",
+              "audio": "data/audio/2026-12-30/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces petits rituels simples transforment une matinée ordinaire en un moment suspendu.",
+              "ja": "こうした些細な習慣が、何気ない朝の時間を特別なひとときに変えてくれます。",
+              "audio": "data/audio/2026-12-30/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261230-saturday-market-stroll",
+          "date": "2026-12-30",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art de vivre au fil des étals",
+          "titleJa": "屋台の間を巡る暮らしの芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Dès l'aurore, le marché de quartier déploie sa fresque sensorielle où se mêlent effluves de pain chaud et couleurs chatoyantes.",
+              "ja": "夜明けとともに、近所のマルシェは焼きたてのパンの香りときらめく色彩が入り混じる五感の絵巻物を広げます。",
+              "audio": "data/audio/2026-12-30/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Chaque échange avec les artisans perpétue une tradition séculaire d'authenticité et de partage.",
+              "ja": "職人たちとの交わされる一言一言が、本物であることと分かち合いの何世紀も続く伝統を継承しています。",
+              "audio": "data/audio/2026-12-30/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "En arpentant ces allées animées, on redécouvre la saveur exquise des choses simples et du temps retrouvé.",
+              "ja": "活気ある通路を歩きながら、私たちはささやかなものや取り戻された時間の絶妙な味わいを再発見します。",
+              "audio": "data/audio/2026-12-30/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce rendez-vous hebdomadaire demeure une halte privilégiée, nourrissant autant l'esprit que les gourmandises du foyer.",
+              "ja": "この週に一度の約束は、精神をも家庭の美食と同じように満たしてくれる、かけがえのない立ち寄り場所であり続けます。",
+              "audio": "data/audio/2026-12-30/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
