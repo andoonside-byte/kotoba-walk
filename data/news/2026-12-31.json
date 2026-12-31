@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T10:32:38+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20261231-ukraine-russia-ceasefire",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "New ceasefire starts",
+          "titleJa": "新しい停戦が始まる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A new ceasefire between Ukraine and Russia has started.",
+              "ja": "ウクライナとロシアの間で、新しい停戦が始まりました。",
+              "audio": "data/audio/2026-12-31/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This is a special New Year truce for forty-eight hours.",
+              "ja": "これは48日間の特別な新年の休戦です。",
+              "audio": "data/audio/2026-12-31/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "It will continue until the evening of January first.",
+              "ja": "それは1月1日の夕方まで続きます。",
+              "audio": "data/audio/2026-12-31/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Both sides stopped fighting after many deadly attacks.",
+              "ja": "多くの致命的な攻撃の後、双方は戦闘を停止しました。",
+              "audio": "data/audio/2026-12-31/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20261231-ukraine-russia-ceasefire",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Second short ceasefire begins",
+          "titleJa": "2回目の短期停戦が開始",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A second forty-eight-hour ceasefire has officially begun between Ukraine and Russia.",
+              "ja": "ウクライナとロシアの間で、2回目となる48時間の停戦が公式に始まりました。",
+              "audio": "data/audio/2026-12-31/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This New Year truce is planned to stay in place until January first.",
+              "ja": "この新年の休戦は、1月1日まで維持される予定です。",
+              "audio": "data/audio/2026-12-31/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The peaceful pause follows a series of deadly strikes from both sides.",
+              "ja": "この平和的な一時休止は、双方による一連の致命的な攻撃に続くものです。",
+              "audio": "data/audio/2026-12-31/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "People are hoping that this brief break will reduce tensions during the holiday.",
+              "ja": "人々は、この短い休止期間が祝祭日の緊張を和らげることを期待しています。",
+              "audio": "data/audio/2026-12-31/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20261231-ukraine-russia-ceasefire",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Ukraine and Russia enter truce",
+          "titleJa": "ウクライナとロシアが休戦へ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A second forty-eight-hour ceasefire between Ukraine and Russia has officially taken effect.",
+              "ja": "ウクライナとロシアの間における2回目の48時間停戦が公式に発効しました。",
+              "audio": "data/audio/2026-12-31/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Intended as a New Year truce, the agreement is scheduled to remain active until the evening of January first.",
+              "ja": "新年の休戦として意図されたこの合意は、1月1日の夕方まで有効な状態を維持する予定です。",
+              "audio": "data/audio/2026-12-31/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "This temporary halt in hostilities follows a wave of deadly strikes launched by both belligerents.",
+              "ja": "敵対行為におけるこの一時的な休止は、双方の交戦国によって引き起こされた一連の致命的な攻撃に続くものです。",
+              "audio": "data/audio/2026-12-31/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Observers remain cautious about whether this brief respite can pave the way for lasting peace talks.",
+              "ja": "観察者らは、この短い休息が恒久的な和平交渉への道を開くことができるかについて、依然として慎重な見方を崩していません。",
+              "audio": "data/audio/2026-12-31/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20261231-evening-digital-detox",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Quiet Evening Without Screens",
+          "titleJa": "画面のない静かな夜",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "I put my smartphone in another room after dinner.",
+              "ja": "夕食後、私はスマートフォンを別の部屋に置きました。",
+              "audio": "data/audio/2026-12-31/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The house is very quiet and peaceful tonight.",
+              "ja": "今夜の家の中はとても静かで穏やかです。",
+              "audio": "data/audio/2026-12-31/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I drink warm herbal tea and read a paper book.",
+              "ja": "温かいハーブティーを飲みながら、紙の本を読んでいます。",
+              "audio": "data/audio/2026-12-31/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "My mind feels calm and I am ready to sleep well.",
+              "ja": "心が落ち着き、ぐっすり眠れそうです。",
+              "audio": "data/audio/2026-12-31/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20261231-evening-digital-detox",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Stepping Away from the Screen",
+          "titleJa": "画面から少し離れて",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Setting my phone aside for a few hours brings a welcome sense of calm to my evening.",
+              "ja": "数時間スマートフォンを脇に置くだけで、夜の時間に心地よい穏やかさがもたらされます。",
+              "audio": "data/audio/2026-12-31/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Instead of checking notifications, I focus on the gentle sound of rain tapping against the window.",
+              "ja": "通知を確認する代わりに、窓をたたく優しい雨の音に耳を傾けています。",
+              "audio": "data/audio/2026-12-31/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Holding a heavy ceramic mug filled with chamomile tea warms both my hands and my spirits.",
+              "ja": "カモミールティーが入った重いマグカップを両手で包み込むと、心まで温かくなります。",
+              "audio": "data/audio/2026-12-31/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "These quiet moments offline help me transition smoothly from a busy day to a restful night.",
+              "ja": "こうしたオフラインの静かな時間が、忙しい一日から安らかな夜へのスムーズな切り替えを助けてくれます。",
+              "audio": "data/audio/2026-12-31/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20261231-evening-digital-detox",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Rediscovering the Art of Unplugging",
+          "titleJa": "デジタルデトックスという贅沢な時間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Silencing my notifications and placing my device out of sight has become my favorite evening ritual.",
+              "ja": "通知を切り、デバイスを視界に入れないようにすることが、私のお気に入りの夜のルーティンになりました。",
+              "audio": "data/audio/2026-12-31/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Free from the constant hum of digital noise, I find myself tuning into the subtle textures of my immediate surroundings.",
+              "ja": "デジタルノイズの絶え間ないざわめきから解放されると、身の回りの細やかな手触りに意識が向くようになります。",
+              "audio": "data/audio/2026-12-31/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "The simple act of steeping loose-leaf tea and turning the pages of a novel grounds me in the physical world.",
+              "ja": "茶葉からお茶をいれ、小説のページをめくるという単純な動作が、私を現実の確かな世界へと引き戻してくれます。",
+              "audio": "data/audio/2026-12-31/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cultivating this intentional pause allows my thoughts to settle organically before the arrival of a new day.",
+              "ja": "こうした意図的な余白をつくることで、新しい一日を迎える前に、思考が自然と落ち着いていくのです。",
+              "audio": "data/audio/2026-12-31/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20261231-usa-cuba-flights-restart",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Vers une reprise des vols entre les États-Unis et Cuba",
+          "titleJa": "アメリカとキューバ間の飛行機再開へ向けて",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "La situation des voyages entre les États-Unis et Cuba montre enfin des signes positifs.",
+              "ja": "アメリカとキューバの間の旅行状況に、ようやく明るい兆しが見え始めている。",
+              "audio": "data/audio/2026-12-31/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Des vols charter ont repris et certains avions américains traversent de nouveau le ciel cubain.",
+              "ja": "チャーター便が再開され、一部のアメリカ機が再びキューバの上空を飛行している。",
+              "audio": "data/audio/2026-12-31/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cependant, beaucoup de voyageurs attendent encore de pouvoir rentrer chez eux.",
+              "ja": "しかし、多くの旅行者が依然として帰国のめどを待っている状態である。",
+              "audio": "data/audio/2026-12-31/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les journalistes suivent cette évolution avec attention pour informer les familles.",
+              "ja": "ジャーナリストたちは家族に情報を届けるため、この動きを注意深く見守っている。",
+              "audio": "data/audio/2026-12-31/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20261231-usa-cuba-flights-restart",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Premiers signaux encourageants pour les liaisons aériennes USA-Cuba",
+          "titleJa": "米・キューバ間の航空路線に最初の心強い兆候",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "De légères améliorations apparaissent dans le secteur du transport aérien entre Washington et La Havane.",
+              "ja": "ワシントンとハバナ間の航空輸送部門において、わずかな改善が見られ始めている。",
+              "audio": "data/audio/2026-12-31/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Même si la reprise des vols charter redonne de l'espoir, de grandes incertitudes demeurent pour les passagers.",
+              "ja": "チャーター便の再開が希望を与えているものの、乗客にとっては大きな不確実性が残ったままである。",
+              "audio": "data/audio/2026-12-31/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Des milliers de personnes restent pour l'instant bloquées sur l'île en attendant des solutions concrètes.",
+              "ja": "具体的な解決策を待つ間、何千人もの人々が今のところ島内に足止めされたままである。",
+              "audio": "data/audio/2026-12-31/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les observateurs locaux constatent néanmoins une volonté progressive de normaliser la situation.",
+              "ja": "それでも現地のオブザーバーたちは、事態を正常化しようとする段階的な意志を確認している。",
+              "audio": "data/audio/2026-12-31/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20261231-usa-cuba-flights-restart",
+          "date": "2026-12-31",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Perspectives d'ouverture dans le ciel cubano-américain",
+          "titleJa": "キューバ・アメリカ間の空路における開放への展望",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20261231-premiers-pas-vers-une-r%C3%A9ouverture-des-vols-entre-les-%C3%A9tats-unis-et-cuba",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Bien que la prudence reste de mise, de timides signaux annoncent une possible détente dans le ciel cubano-américain.",
+              "ja": "慎重さが求められるものの、控えめな兆候はキューバ・アメリカ間の空路における雪解けの可能性を告げている。",
+              "audio": "data/audio/2026-12-31/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "La reprise récente des vols charter et le survol de l'espace aérien témoignent d'une transition diplomatique délicate.",
+              "ja": "最近のチャーター便の再開と領空の飛行は、デリケートな外交的移行期を物語っている。",
+              "audio": "data/audio/2026-12-31/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Néanmoins, des milliers de passagers demeurent pris au piège de l'insularité, guettant la moindre opportunité de départ.",
+              "ja": "それにもかかわらず、何千人もの乗客が島国という孤立状態に捕らわれたまま、わずかな出国チャンスを待ちわびている。",
+              "audio": "data/audio/2026-12-31/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Les correspondants sur place soulignent que le chemin vers un rétablissement complet des liaisons sera encore long.",
+              "ja": "現地特派員らは、路線網の完全な回復までの道のりが依然として険しいことを強調している。",
+              "audio": "data/audio/2026-12-31/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20261231-greenery-winter-home",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Le vert à la maison",
+          "titleJa": "家の中の緑",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "En hiver, j'aime ajouter des plantes vertes dans mon salon parisien.",
+              "ja": "冬になると、パリの自宅のリビングに観葉植物を置くのが好きです。",
+              "audio": "data/audio/2026-12-31/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Cette petite touche de nature apporte une belle lumière à la pièce.",
+              "ja": "このちょっとした自然のタッチが、部屋に美しい光をもたらしてくれます。",
+              "audio": "data/audio/2026-12-31/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Je choisis des fougères résistantes qui demandent peu d'entretien.",
+              "ja": "手入れがあまり要らない丈夫なシダ植物を選んでいます。",
+              "audio": "data/audio/2026-12-31/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Arroser ces belles feuilles est devenu mon petit rituel matinal préféré.",
+              "ja": "これらの美しい葉に水をやることは、今や私のお気に入りの朝の小さな日課となりました。",
+              "audio": "data/audio/2026-12-31/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20261231-greenery-winter-home",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Un souffle de nature chez soi",
+          "titleJa": "自宅で感じる自然の息吹",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque la grisaille hivernale s'installe sur la ville, je redécore mon intérieur avec des feuillages généreux.",
+              "ja": "冬のどんよりとした曇り空が街を包み込む頃、私は豊かな葉っぱたちで室内を模様替えします。",
+              "audio": "data/audio/2026-12-31/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Le marché du quartier propose toujours de superbes eucalyptus aux parfums subtils et vivifiants.",
+              "ja": "近所のマルシェには、いつも繊細で心地よい香りを放つ見事なユーカリが並んでいます。",
+              "audio": "data/audio/2026-12-31/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Prendre soin de ces végétaux me permet de cultiver une parenthèse de sérénité avant le tumulte de la journée.",
+              "ja": "こうした植物たちの世話をすることは、一日の喧騒の前に静けさのひとときを育む助けとなります。",
+              "audio": "data/audio/2026-12-31/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces touches de chlorophylle transforment mon studio en un refuge chaleureux et profondément apaisant.",
+              "ja": "これらの緑の彩りが、私のワンルームを温かく、心底落ち着く隠れ家へと変えてくれます。",
+              "audio": "data/audio/2026-12-31/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20261231-greenery-winter-home",
+          "date": "2026-12-31",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art d'inviter la chlorophylle au cœur de l'hiver",
+          "titleJa": "真冬のただ中に緑を招き入れる芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Face à la torpeur des matins d'hiver, parsemer son espace de vie de plantes luxuriantes insuffle une vitalité inestimable.",
+              "ja": "冬の朝の気だるさに対抗して、生活空間に豊かな植物を点在させることは、計り知れない活力を吹き込んでくれます。",
+              "audio": "data/audio/2026-12-31/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En chinant de superbes spécimens botaniques au marché de mon quartier, je cherche à recréer un îlot de biodiversité intime.",
+              "ja": "近所のマルシェで見事な植物の標本を見つけ出しながら、私は自分だけの親密な生物多様性の島を再構築しようと試みています。",
+              "audio": "data/audio/2026-12-31/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'attention quotidienne portée à ces feuillages s'apparente à une méditation silencieuse, ancrant l'esprit dans l'instant présent.",
+              "ja": "日々これらの葉に注がれる心遣いは、精神を現在の一瞬にしっかりと根付かせる、静かなる瞑想のようです。",
+              "audio": "data/audio/2026-12-31/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ainsi, la nature s'invite avec élégance au foyer, métamorphosant chaque pièce en un sanctuaire de quiétude et de renouveau.",
+              "ja": "こうして自然が優雅に我が家へと招き入れられ、あらゆる部屋が静穏と再生の聖域へと変貌を遂げるのです。",
+              "audio": "data/audio/2026-12-31/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
