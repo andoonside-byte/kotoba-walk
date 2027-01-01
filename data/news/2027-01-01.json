@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01T10:49:13+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20270101-trump-raises-auto-tariffs",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "US raises car taxes",
+          "titleJa": "アメリカが自動車の税金を引き上げ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United States recently raised taxes on cars from Canada.",
+              "ja": "アメリカは最近、カナダからの自動車に対する税金を引き上げました。",
+              "audio": "data/audio/2027-01-01/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This sudden change is part of a growing trade war.",
+              "ja": "この突然の変化は、拡大する貿易戦争の一部です。",
+              "audio": "data/audio/2027-01-01/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Canada is very unhappy about these new vehicle costs.",
+              "ja": "カナダはこの新しい車両コストについて非常に不満を持っています。",
+              "audio": "data/audio/2027-01-01/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Experts worry this will hurt the North American auto industry.",
+              "ja": "専門家たちは、これが北米の自動車産業に打撃を与えるのではないかと心配しています。",
+              "audio": "data/audio/2027-01-01/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20270101-trump-raises-auto-tariffs",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "US increases auto tariffs on Canada",
+          "titleJa": "アメリカ、カナダに対する自動車関税を引き上げ",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "The United States has decided to increase import taxes on Canadian vehicles in a trade dispute.",
+              "ja": "アメリカは貿易摩擦の中で、カナダ製車両に対する輸入税を引き上げることを決定しました。",
+              "audio": "data/audio/2027-01-01/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This decision marks a significant escalation in ongoing trade tensions between the two neighbors.",
+              "ja": "この決定は、両隣国間で続く貿易緊張の大きなエスカレーションを示しています。",
+              "audio": "data/audio/2027-01-01/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Automakers on both sides of the border are now facing unexpected financial pressure.",
+              "ja": "国境の両側の自動車メーカーは現在、予期せぬ財政的プレッシャーに直面しています。",
+              "audio": "data/audio/2027-01-01/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Analysts warn that these new levies could seriously disrupt the entire regional supply chain.",
+              "ja": "アナリストたちは、これらの新しい関税が地域全体のサプライチェーンを深刻に混乱させる可能性があると警告しています。",
+              "audio": "data/audio/2027-01-01/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20270101-trump-raises-auto-tariffs",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Trump escalates trade war with Canadian auto tariffs",
+          "titleJa": "トランプ氏、カナダへの自動車関税で貿易戦争をエスカレート",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "In a notable escalation of regional trade hostilities, Washington has implemented steep tariffs on Canadian automobiles.",
+              "ja": "地域的な貿易対立の顕著な激化に伴い、ワシントンはカナダ産自動車に対して急激な関税を発動しました。",
+              "audio": "data/audio/2027-01-01/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "This aggressive policy shift threatens to destabilize deeply integrated cross-border manufacturing partnerships.",
+              "ja": "この攻撃的な政策転換は、深く統合された国境を越えた製造パートナーシップを不安定にする恐れがあります。",
+              "audio": "data/audio/2027-01-01/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Industry leaders caution that higher border taxes will inevitably drive up vehicle prices for everyday consumers.",
+              "ja": "業界のリーダーたちは、国境税の上昇が一般消費者にとっての自動車価格の引き上げを不可避的に招くと警告しています。",
+              "audio": "data/audio/2027-01-01/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Consequently, experts fear severe turbulence within the world's second-largest automotive market after China.",
+              "ja": "その結果、専門家たちは中国に次ぐ世界第2位の自動車市場において深刻な混乱が生じることを懸念しています。",
+              "audio": "data/audio/2027-01-01/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20270101-local-bakery-weekend-stroll",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "A Weekend Bakery Walk",
+          "titleJa": "週末のパン屋さん歩き",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Saturday morning is a great time to visit the local bakery.",
+              "ja": "土曜日の朝は、地元のパン屋さんを訪れるのに素晴らしい時間です。",
+              "audio": "data/audio/2027-01-01/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "The warm air smells like fresh bread and sweet cinnamon.",
+              "ja": "温かい空気には、焼きたてのパンと甘いシナモンの香りが漂っています。",
+              "audio": "data/audio/2027-01-01/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I always buy a soft roll and a hot coffee.",
+              "ja": "私はいつも柔らかいロールパンと温かいコーヒーを買います。",
+              "audio": "data/audio/2027-01-01/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Walking home in the cool morning air feels wonderful.",
+              "ja": "涼しい朝の空気の中を歩いて帰るのは、とても気持ちがいいです。",
+              "audio": "data/audio/2027-01-01/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20270101-local-bakery-weekend-stroll",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Morning Strolls Through the Neighborhood Market",
+          "titleJa": "近所のマーケットを巡る朝の散歩",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "On crisp winter mornings, taking a gentle stroll to the neighborhood bakery is my favorite weekend ritual.",
+              "ja": "肌寒い冬の朝、近所のパン屋さんまでゆっくりお散歩するのが、私のお気に入りの週末の習慣です。",
+              "audio": "data/audio/2027-01-01/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Friendly bakers greet regulars by name while pulling golden pastries straight from the oven.",
+              "ja": "気さくなパン職人たちが、オーブンから焼き上がったばかりの黄金色のペストリーを取り出しながら、常連客の名前を呼びます。",
+              "audio": "data/audio/2027-01-01/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "I love choosing a warm sourdough loaf and watching the gentle hustle of the community start to wake up.",
+              "ja": "私は温かいサワードウのパンを選び、地域の人々が目覚めていく穏やかな賑わいを見るのが好きです。",
+              "audio": "data/audio/2027-01-01/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Carrying the paper bag of treats back home makes the whole weekend feel bright and full of promise.",
+              "ja": "美味しいものが詰まった紙袋を抱えて家路につくだけで、週末全体が明るく希望に満ちたものに感じられます。",
+              "audio": "data/audio/2027-01-01/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20270101-local-bakery-weekend-stroll",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Rediscovering the Charm of Local Artisans",
+          "titleJa": "地元の職人たちの魅力再発見",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Venturing out into the frosty morning air to visit the weekend farmers market offers a delightful antidote to a busy week.",
+              "ja": "凍てつくような朝の空気に踏み出し、週末のファーマーズマーケットに足を運ぶことは、忙しい一週間に対する楽しい癒しとなります。",
+              "audio": "data/audio/2027-01-01/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Indie bakeries and artisan stalls line the quiet street, filling the atmosphere with the rich aroma of roasted coffee and toasted grains.",
+              "ja": "小さな独立系のパン屋や職人の店が静かな通りに並び、ローストされたコーヒーや香ばしい穀物の豊かな香りで雰囲気が満たされます。",
+              "audio": "data/audio/2027-01-01/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Exchanging pleasantries with the vendors who pour their passion into every loaf transforms a simple errand into a meaningful connection.",
+              "ja": "すべてのパンに情熱を注ぐ出店者たちと言葉を交わすことで、単なる買い物が意味のある交流へと変わります。",
+              "audio": "data/audio/2027-01-01/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Returning home with a basket full of rustic goods grounds me in the simple pleasures of the neighborhood rhythm.",
+              "ja": "素朴な品々でいっぱいのカゴを持って帰宅すると、近所の生活リズムが持つ素朴な喜びを実感できます。",
+              "audio": "data/audio/2027-01-01/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20270101-ukraine-russia-prisoner-exchange",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Échange de prisonniers entre l'Ukraine et la Russie",
+          "titleJa": "ウクライナとロシアの間で捕虜交換が行われました",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "L'Ukraine et la Russie ont échangé de nombreux prisonniers de guerre.",
+              "ja": "ウクライナとロシアは多くの戦争捕虜を交換しました。",
+              "audio": "data/audio/2027-01-01/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Au total, trois cent cinquante personnes ont retrouvé la liberté jeudi.",
+              "ja": "木曜日に合計350人が自由を取り戻しました。",
+              "audio": "data/audio/2027-01-01/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cet événement fait partie d'un grand accord annoncé au mois de novembre.",
+              "ja": "この出来事は11月に発表された大規模な合意の一部です。",
+              "audio": "data/audio/2027-01-01/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Au total, plus de trois mille personnes sont concernées par cette opération.",
+              "ja": "全体で3,000人以上の人々がこの作戦の対象となっています。",
+              "audio": "data/audio/2027-01-01/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20270101-ukraine-russia-prisoner-exchange",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Nouvel échange de prisonniers entre Kiev et Moscou",
+          "titleJa": "キエフとモスクワの間で再び捕虜交換を実施",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Un nouveau transfert de prisonniers de guerre a eu lieu entre Kiev et Moscou.",
+              "ja": "キエフとモスクワの間で、新たな戦争捕虜の身柄引き渡しが行われました。",
+              "audio": "data/audio/2027-01-01/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Jeudi, chaque camp a libéré trois cent cinquante détenus dans le cadre de cet accord.",
+              "ja": "木曜日、この合意の一環として双方の陣営がそれぞれ350人の拘束者を解放しました。",
+              "audio": "data/audio/2027-01-01/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette initiative s'inscrit dans un vaste processus humanitaire annoncé dès le mois de novembre.",
+              "ja": "この取り組みは、11月すでに発表されていた広範な人道プロセスの一環です。",
+              "audio": "data/audio/2027-01-01/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "En tout, ce programme global prévoit le retour de trois mille quatre cent quatre personnes.",
+              "ja": "全体として、この包括的プログラムでは合計3,404人の帰還が予定されています。",
+              "audio": "data/audio/2027-01-01/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20270101-ukraine-russia-prisoner-exchange",
+          "date": "2027-01-01",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Vaste échange de prisonniers entre l'Ukraine et la Russie",
+          "titleJa": "ウクライナとロシアの間で大規模な捕虜交換が進行中",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/europe/20261231-nouvel-%C3%A9change-350-prisonniers-guerre-entre-ukraine-russie",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Une nouvelle opération d'envergure concernant des prisonniers de guerre s'est déroulée entre l'Ukraine et la Russie.",
+              "ja": "ウクライナとロシアの間で、戦争捕虜に関する新たな大規模作戦が実施されました。",
+              "audio": "data/audio/2027-01-01/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Ayant eu lieu jeudi, cet échange mutuel a permis la libération de trois cent cinquante individus de part et d'autre.",
+              "ja": "木曜日に行われたこの相互交換により、双方はそれぞれ350人の解放を実現させました。",
+              "audio": "data/audio/2027-01-01/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette étape cruciale concrétise l'accord de grande envergure initialement divulgué au cours du mois de novembre.",
+              "ja": "この極めて重要な段階は、11月に最初に公表された大規模な合意を具体化するものです。",
+              "audio": "data/audio/2027-01-01/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Au terme de ce processus, ce sont au total trois mille quatre cent quatre personnes qui auront regagné leur patrie.",
+              "ja": "このプロセスの終了時には、総計3,404人が祖国へ帰還することになります。",
+              "audio": "data/audio/2027-01-01/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20270101-warm-winter-soup",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Une soupe chaude en hiver",
+          "titleJa": "冬の温かいスープ",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Le matin, l air froid arrive vite dans la cuisine parisienne.",
+              "ja": "朝になると、パリのキッチンにはあっという間に冷たい空気が流れ込んできます。",
+              "audio": "data/audio/2027-01-01/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prepare une soupe simple avec des legumes du marche.",
+              "ja": "私はマルシェの野菜を使ってシンプルなスープを作ります。",
+              "audio": "data/audio/2027-01-01/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L odeur des carottes et des poireaux rechauffe toute la piece.",
+              "ja": "ニンジンとポアロネギの香りが部屋全体を温めてくれます。",
+              "audio": "data/audio/2027-01-01/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Boire ce bol chaud me donne de l energie pour la journee.",
+              "ja": "この温かい一杯を飲むと、一日のエネルギーが湧いてきます。",
+              "audio": "data/audio/2027-01-01/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20270101-warm-winter-soup",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Le rituels des soupes d hiver",
+          "titleJa": "冬のスープがもたらす習慣",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Au cœur de l hiver, le corps reclame naturellement des plats reconfortants et chauds.",
+              "ja": "冬の真ん中、体は自然と心安らぐ温かい料理を求めています。",
+              "audio": "data/audio/2027-01-01/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Je prends le temps de mijoter un bouillon parfume avec des racines de saison.",
+              "ja": "私は時間をかけて、季節の根菜を使った香り高いスープを煮込みます。",
+              "audio": "data/audio/2027-01-01/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Cette vapeur parfumée qui s'échappe de la casserole apaise instantanément l'esprit.",
+              "ja": "鍋から立ち上る香ばしい湯気が、心を一瞬にして落ち着かせてくれます。",
+              "audio": "data/audio/2027-01-01/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Savourer ce moment de calme avant la cohue de la journee est un veritable bonheur.",
+              "ja": "一日の喧騒の前にこの静寂のひとときを味わうのは、本当に幸せなことです。",
+              "audio": "data/audio/2027-01-01/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20270101-warm-winter-soup",
+          "date": "2027-01-01",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L alchimie des bouillons chaleureux",
+          "titleJa": "温かなスープが織りなす錬金術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Lorsque les gelees matinales s installent durablement, la recherche d un reconfort gustatif devient essentielle.",
+              "ja": "朝の凍てつく寒さが居座るようになると、味わい深い温もりを求めることが不可欠になります。",
+              "audio": "data/audio/2027-01-01/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En faisant mijoter lentement des legumes oublies, on redecouvre les saveurs authentiques d antan.",
+              "ja": "忘れ去られがちな伝統野菜をコトコトと煮込むことで、昔ながらの確かな味わいが蘇ります。",
+              "audio": "data/audio/2027-01-01/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Chaque cuilleree de ce veloute chaud insuffle une vitalite nouvelle face au frimas de janvier.",
+              "ja": "この温かなポタージュの一口一口が、1月の厳寒に立ち向かう新たな活力を吹き込んでくれます。",
+              "audio": "data/audio/2027-01-01/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ce simple rituel culinaire transforme la grisaille exterieure en une parenthere de douceur infinie.",
+              "ja": "このシンプルな料理の習慣は、外の灰色の景色を無限の優しさに満ちたひとときに変えてくれます。",
+              "audio": "data/audio/2027-01-01/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
