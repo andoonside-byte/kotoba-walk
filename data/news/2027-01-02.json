@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 2,
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T10:51:29+09:00",
+  "articles": {
+    "en": {
+      "news": {
+        "easy": {
+          "id": "en-news-easy-20270102-kashmir-avalanche-rescue",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Villagers Dig for Avalanche Survivors",
+          "titleJa": "村人たちが雪崩の生存者を救うため必死の救助活動",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A huge avalanche hit a small village in Kashmir.",
+              "ja": "カシミールの小さな村に巨大な雪崩が直撃しました。",
+              "audio": "data/audio/2027-01-02/en-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Roads were closed and phones did not work.",
+              "ja": "道路は通行止めになり、携帯電話も使えませんでした。",
+              "audio": "data/audio/2027-01-02/en-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Local people had to look for survivors alone.",
+              "ja": "地元の住民たちは自分たちだけで生存者を探さなければなりませんでした。",
+              "audio": "data/audio/2027-01-02/en-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "They dug through the thick snow for many days.",
+              "ja": "彼らは何日もの間、厚い雪を懸命に掘り起こしました。",
+              "audio": "data/audio/2027-01-02/en-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-news-normal-20270102-kashmir-avalanche-rescue",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Kashmir Residents Search for Avalanche Survivors",
+          "titleJa": "カシミールの住民、孤立したなか雪崩の生存者捜索",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "A massive avalanche struck a remote community in Kashmir, trapping many people.",
+              "ja": "カシミールのへき地の集落を大規模な雪崩が襲い、多くの人々が閉じ込められました。",
+              "audio": "data/audio/2027-01-02/en-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Communication networks went down and heavy snow blocked all the main roads.",
+              "ja": "通信網が遮断され、大雪ですべての主要道路がふさがれてしまいました。",
+              "audio": "data/audio/2027-01-02/en-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Without outside help, villagers had to start rescue operations on their own.",
+              "ja": "外部からの支援がない中、村人たちは自分たちの手で救助活動を開始せざるを得ませんでした。",
+              "audio": "data/audio/2027-01-02/en-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "They spent days digging through the deep snow to find their missing neighbors.",
+              "ja": "彼らは行方不明となった近所の人々を見つけるため、何日もかけて深い雪を掘り進めました。",
+              "audio": "data/audio/2027-01-02/en-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-news-hard-20270102-kashmir-avalanche-rescue",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "Villagers Led Desperate Days-Long Search After Kashmir Avalanche",
+          "titleJa": "孤立無援のなか雪崩の生存者を掘り続けたカシミールの村人たち",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "BBC News",
+          "sourceUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Stricken by a catastrophic avalanche, a vulnerable mountain village in Kashmir was left entirely isolated.",
+              "ja": "壊滅的な雪崩に見舞われたカシミールの脆弱な山村は、完全に孤立した状態に置かれました。",
+              "audio": "data/audio/2027-01-02/en-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Because mobile networks collapsed and roads remained impassable, professional rescue teams could not reach the area.",
+              "ja": "携帯電話網が崩壊し道路が通行不能のままだったため、専門の救助隊はその地域にたどり着くことができませんでした。",
+              "audio": "data/audio/2027-01-02/en-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Taking matters into their own hands, courageous local residents initiated desperate search efforts for their trapped loved ones.",
+              "ja": "事態を自らの手で打開すべく、勇敢な地元住民たちは閉じ込められた愛する人々を求め、必死の捜索活動を開始しました。",
+              "audio": "data/audio/2027-01-02/en-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Working tirelessly for days, they used basic tools to dig through tons of snow in the freezing cold.",
+              "ja": "凍てつく寒さの中、何日も休むことなく働き続け、簡素な道具を使って何トンもの雪をかき分けました。",
+              "audio": "data/audio/2027-01-02/en-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "en-daily-easy-20270102-greenery-in-winter-rooms",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A1-A2",
+          "title": "Winter Greenery",
+          "titleJa": "冬の室内の緑",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Winter days are cold and quiet.",
+              "ja": "冬の日は寒くて静かです。",
+              "audio": "data/audio/2027-01-02/en-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I like to put small green plants in my room.",
+              "ja": "私は部屋に小さな緑の植物を置くのが好きです。",
+              "audio": "data/audio/2027-01-02/en-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "They bring fresh life to the space.",
+              "ja": "それらは空間に新しい生命をもたらしてくれます。",
+              "audio": "data/audio/2027-01-02/en-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Seeing them makes me happy every morning.",
+              "ja": "それらを見ると毎朝幸せな気持ちになります。",
+              "audio": "data/audio/2027-01-02/en-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "normal": {
+          "id": "en-daily-normal-20270102-greenery-in-winter-rooms",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "A2-B1",
+          "title": "Bringing Nature Inside",
+          "titleJa": "自然を室内に取り入れる",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "When the weather outside is gray, bringing nature indoors changes the whole mood of my apartment.",
+              "ja": "外の天気がどんよりしている時、室内に自然を取り入れるとアパート全体の雰囲気がガラリと変わります。",
+              "audio": "data/audio/2027-01-02/en-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "I recently bought a hardy potted fern and placed it near the sunny kitchen window.",
+              "ja": "最近、丈夫な鉢植えのシダを買って、日当たりの良いキッチンの窓辺に置きました。",
+              "audio": "data/audio/2027-01-02/en-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Taking a few moments to water my plants has become a peaceful morning ritual.",
+              "ja": "植物に水をやるために少しの時間を取ることは、穏やかな朝のルーティンになりました。",
+              "audio": "data/audio/2027-01-02/en-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "That touch of vibrant green reminds me that spring will eventually return.",
+              "ja": "その鮮やかな緑のタッチは、いつか必ず春が戻ってくることを思い出させてくれます。",
+              "audio": "data/audio/2027-01-02/en-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        },
+        "hard": {
+          "id": "en-daily-hard-20270102-greenery-in-winter-rooms",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "en",
+          "langCode": "en-US",
+          "langLabel": "英語",
+          "cefr": "B2",
+          "title": "A Botanical Sanctuary",
+          "titleJa": "植物に囲まれた癒しの空間",
+          "placeholder": "聞こえた英文をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Transforming your living space into a botanical sanctuary offers a profound sense of groundedness during the depths of winter.",
+              "ja": "冬の真っ只中に居住空間を植物の聖地へと変えることは、深い安心感をもたらしてくれます。",
+              "audio": "data/audio/2027-01-02/en-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "By scattering various foliage plants and fresh eucalyptus branches around the rooms, you invite both warmth and subtle fragrance inside.",
+              "ja": "部屋のあちこちに様々な観葉植物やユーカリの生枝を配置することで、温もりと繊細な香りを室内に呼び込むことができます。",
+              "audio": "data/audio/2027-01-02/en-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Caring for these living ornaments demands mindful attention, serving as a gentle antidote to the hurried pace of modern life.",
+              "ja": "こうした生きている装飾品を手入れすることは心穏やかな注意を必要とし、現代社会の慌ただしいペースに対する優しい解毒剤となります。",
+              "audio": "data/audio/2027-01-02/en-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ultimately, watching delicate tendrils unfurl against the frosted glass provides a quiet joy that sustains us through the coldest months.",
+              "ja": "結局のところ、霜の降りた窓ガラスを背景に繊細な新芽が広がるのを見つめることは、最も寒い季節を乗り切るための静かな喜びをもたらしてくれます。",
+              "audio": "data/audio/2027-01-02/en-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Jenny (en-US)"
+        }
+      }
+    },
+    "fr": {
+      "news": {
+        "easy": {
+          "id": "fr-news-easy-20270102-trump-justifies-iran-strikes",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Donald Trump explique les attaques en Iran",
+          "titleJa": "ドナルド・トランプ氏がイランへの攻撃を説明する",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Donald Trump a donne de nouvelles raisons pour attaquer l'Iran.",
+              "ja": "ドナルド・トランプ氏はイランを攻撃した新たな理由を挙げた。",
+              "audio": "data/audio/2027-01-02/fr-news-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Il ne parle plus seulement du probleme du nucleaire.",
+              "ja": "彼はもはや核の問題だけについて話しているわけではない。",
+              "audio": "data/audio/2027-01-02/fr-news-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Il mentionne aussi des projets dangereux contre l'Occident.",
+              "ja": "彼はまた、西洋に対する危険な計画についても言及している。",
+              "audio": "data/audio/2027-01-02/fr-news-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces nouvelles explications surprennent beaucoup les journalistes.",
+              "ja": "これらの新たな説明はジャーナリストたちを大いに驚かせている。",
+              "audio": "data/audio/2027-01-02/fr-news-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-news-normal-20270102-trump-justifies-iran-strikes",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "La justification des frappes en Iran par Donald Trump",
+          "titleJa": "ドナルド・トランプ氏によるイラン空爆の正当化",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Pour justifier les recentes frappes, Donald Trump elargit maintenant ses arguments.",
+              "ja": "最近の空爆を正当化するため、ドナルド・トランプ氏は現在、その主張の範囲を広げている。",
+              "audio": "data/audio/2027-01-02/fr-news-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Selon un correspondant a Washington, il ne se focalise plus uniquement sur le nucleaire iranien.",
+              "ja": "ワシントンの特派員によると、彼はもはやイランの核問題だけに焦点を当ててはいない。",
+              "audio": "data/audio/2027-01-02/fr-news-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ilvoque notamment des menaces d'attentats et le developpement d'armes chimiques.",
+              "ja": "彼は特に、テロ攻撃の脅威や化学兵器の開発について言及している。",
+              "audio": "data/audio/2027-01-02/fr-news-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Cette nouvelle communication politique marque un changement net par rapport aux objectifs initiaux.",
+              "ja": "この新たな政治的メッセージの発信は、当初の目標からの明確な変化を示している。",
+              "audio": "data/audio/2027-01-02/fr-news-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-news-hard-20270102-trump-justifies-iran-strikes",
+          "date": "2027-01-02",
+          "theme": "news",
+          "themeLabel": "一般ニュース",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "Nouvelles motivations de Donald Trump concernant les frappes iraniennes",
+          "titleJa": "イラン空爆に関するドナルド・トランプ氏の新たな動機",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "France 24",
+          "sourceUrl": "https://www.france24.com/fr/vid%C3%A9o/20270102-assassinats-de-responsables-et-attaques-chimiques-la-justification-des-frappes-en-iran-par-trump",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Afin de legitimer les dernieres operations militaires, Donald Trump transcende la simple question du nucleaire.",
+              "ja": "最新の軍事作戦を正当化するために、ドナルド・トランプ氏は単純な核の問題を超越している。",
+              "audio": "data/audio/2027-01-02/fr-news-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "En s'appuyant sur ses publications en ligne, il invoque des complots d'assassinat et des perils imminents pour l'Occident.",
+              "ja": "自身のオンライン投稿を基に、彼は暗殺計画や西洋に対する差し迫った危険を持ち出している。",
+              "audio": "data/audio/2027-01-02/fr-news-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Ses declarations integrent des desirs d'atteindre le commerce mondial et la securite du transport maritime.",
+              "ja": "彼の宣言には、世界貿易や海上交通の安全を標的にしようとする意図が組み込まれている。",
+              "audio": "data/audio/2027-01-02/fr-news-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Une telle evolution rhetorique eloigne considerablement les preoccupations actuelles des doctrines de non-proliferation.",
+              "ja": "このような修辞的展開は、現在の懸念を核不拡散のドクトリンから大きく遠ざけている。",
+              "audio": "data/audio/2027-01-02/fr-news-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      },
+      "daily": {
+        "easy": {
+          "id": "fr-daily-easy-20270102-cozy-home-dinner",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "easy",
+          "levelLabel": "やさしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "A2-B1",
+          "title": "Un dîner simple entre amis",
+          "titleJa": "友人たちとの気取らない夕食",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Ce soir, nous préparons un repas chaleureux à la maison avec des amis proches.",
+              "ja": "今夜は、親しい友人たちと自宅で温かな食事の準備をします。",
+              "audio": "data/audio/2027-01-02/fr-daily-easy-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Nous mettons une belle nappe sur la table et posons de simples bougies.",
+              "ja": "テーブルに素敵なクロスをかけ、シンプルなキャンドルを置きます。",
+              "audio": "data/audio/2027-01-02/fr-daily-easy-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Le plat principal embaume toute la cuisine d'un parfum de romarin et de légumes.",
+              "ja": "メインディッシュのローズマリーと野菜の香りがキッチンいっぱいに広がります。",
+              "audio": "data/audio/2027-01-02/fr-daily-easy-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Autour de cette table, nous partageons des rires et des histoires jusqu'à tard.",
+              "ja": "この食卓を囲みながら、私たちは遅くまで笑い声や昔話を分かち合います。",
+              "audio": "data/audio/2027-01-02/fr-daily-easy-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "normal": {
+          "id": "fr-daily-normal-20270102-cozy-home-dinner",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "normal",
+          "levelLabel": "ふつう",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "B1-B2",
+          "title": "Autour d'une table conviviale",
+          "titleJa": "和やかな食卓を囲んで",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Quand le froid s'installe dehors, rien ne vaut une tablée conviviale partagée en toute simplicité.",
+              "ja": "外の寒さが深まるとき、気取らずに分かち合う和やかな食卓ほど素晴らしいものはありません。",
+              "audio": "data/audio/2027-01-02/fr-daily-normal-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Chacun apporte sa contribution gourmande, qu'il s'agisse d'un vin de pays ou d'un dessert fait maison.",
+              "ja": "地元のワインであれ手作りのデザートであれ、誰もが美味しい持ち寄りをしてくれます。",
+              "audio": "data/audio/2027-01-02/fr-daily-normal-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "Les discussions s'animent naturellement au rythme des verres qui s'entrechoquent et des saveurs.",
+              "ja": "グラスが触れ合う音や味わいとともに、会話は自然と弾んでいきます。",
+              "audio": "data/audio/2027-01-02/fr-daily-normal-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Ces moments suspendus autour des plats réchauffent durablement les cœurs en cette saison d'hiver.",
+              "ja": "料理を囲むこうした満ち足りた時間は、この冬の季節に心までじんわりと温めてくれます。",
+              "audio": "data/audio/2027-01-02/fr-daily-normal-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        },
+        "hard": {
+          "id": "fr-daily-hard-20270102-cozy-home-dinner",
+          "date": "2027-01-02",
+          "theme": "daily",
+          "themeLabel": "暮らし・日常",
+          "level": "hard",
+          "levelLabel": "むずかしい",
+          "langPrefix": "fr",
+          "langCode": "fr-FR",
+          "langLabel": "フランス語",
+          "cefr": "C1",
+          "title": "L'art de recevoir sans artifice",
+          "titleJa": "気取らないおもてなしの芸術",
+          "placeholder": "聞こえたフランス語をここに入力してください...",
+          "sourceName": "暮らしのノート（オリジナル）",
+          "sourceUrl": "",
+          "sentences": [
+            {
+              "id": 1,
+              "text": "Recevoir à l'improviste autour d'une cuisine de terroir révèle souvent l'essence même du partage.",
+              "ja": "郷土料理を囲んで突然人々を招くことは、分かち合いの本質そのものを鮮やかに映し出します。",
+              "audio": "data/audio/2027-01-02/fr-daily-hard-1.mp3"
+            },
+            {
+              "id": 2,
+              "text": "Loin des conventions formelles, la table devient le théâtre d'échanges sincères et spontanés.",
+              "ja": "形式張った慣習から離れ、食卓は率直で自然な対話が生まれる舞台となります。",
+              "audio": "data/audio/2027-01-02/fr-daily-hard-2.mp3"
+            },
+            {
+              "id": 3,
+              "text": "L'odeur réconfortante des plats mijotés invite à la paresse et prolonge volontiers la veillée.",
+              "ja": "じっくり煮込まれた料理の心地よい香りがゆったりとした時間を誘い、夜更かしを心地よく長引かせます。",
+              "audio": "data/audio/2027-01-02/fr-daily-hard-3.mp3"
+            },
+            {
+              "id": 4,
+              "text": "Dans ces instants suspendus, la simplicité s'avère être la plus exquise des formes d'hospitalité.",
+              "ja": "こうした満ち足りた瞬間にこそ、シンプルさこそが最も洗練されたおもてなしの形であると実感させられます。",
+              "audio": "data/audio/2027-01-02/fr-daily-hard-4.mp3"
+            }
+          ],
+          "audioVoice": "Denise (fr-FR)"
+        }
+      }
+    }
+  }
+}
